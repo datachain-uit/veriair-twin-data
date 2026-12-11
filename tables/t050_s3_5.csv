@@ -1,0 +1,5 @@
+bandFor case (all accounts and slots cold),Gas
+"D-2, reference of hour(w) - 1 posted","13,598"
+"P2-carry, reference of hour(w) - 1 posted","13,710"
+"P2-carry, only hour(w) - 24 posted (worst case)","72,751"
+"P2-carry, no reference in the span","72,201"

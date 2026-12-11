@@ -1,0 +1,7 @@
+Region,Path,USD as measured,"USD, every wall time 10 ms lower",Ratio to CL-native as measured,"Ratio to CL-native, 10 ms lower"
+Filderstadt (DE),CL-native,0.1068,0.09687,1,1
+Filderstadt (DE),PQ-native-P3,0.1056,0.09567,0.9888,0.9876
+Filderstadt (DE),PQ-native-P3-p100,0.1549,0.145,1.451,1.497
+Hilversum (NL),CL-native,0.08197,0.07416,1,1
+Hilversum (NL),PQ-native-P3,0.08063,0.07283,0.9837,0.982
+Hilversum (NL),PQ-native-P3-p100,0.1178,0.11,1.437,1.483

@@ -1,0 +1,4 @@
+Machine,Role,Hardware
+workstation,all timed CPU measurements of the main tables,"2 x Intel(R) Xeon(R) Platinum 8173M CPU @ 2.00GHz, 56 physical cores, turbo off, governor performance, Ubuntu 24.04.3 LTS, kernel 6.14.0-29-generic"
+one core of the workstation,"device proxy for C1 (constrained-device proxy on x86, not a phone)","1 physical core, SMT sibling idle"
+shared GPU machine,GPU discussion table only,"NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 8 P-cores of Intel(R) Core(TM) Ultra 9 285K (22 Nov 2026)"

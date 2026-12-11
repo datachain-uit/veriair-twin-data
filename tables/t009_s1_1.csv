@@ -1,0 +1,8 @@
+Backend,C1 proof size (bytes),Note
+Groth16 (rapidsnark),256,by construction
+"UltraHonk (bb, EVM target)","8,384",
+Plonky3 (zero knowledge),"101,810",
+Plonky3 without zero knowledge (reference),"52,276",
+ProveKit (Poseidon),"571,513",
+ProveKit (Poseidon2),"571,625",
+"RISC Zero 3.1 (CPU, succinct receipt)","223,610",

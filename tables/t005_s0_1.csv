@@ -1,0 +1,10 @@
+Pipeline,Definition
+P0,"unverified: every posted reading, raw mean, no minimum count"
+P1,"signature-only, the design of existing blockchain air-quality systems: registered credential (open registration, so every Sybil copy is registered) and a signed timestamp, no binding of the location to the registered cell, no plausibility check, no nullifier, no minimum count"
+P1QC,"P1 with non-cryptographic quality control after FILTER steps 1 to 3 (range check, constant-value check over the trailing 8 hours, outlier check against the credential's own last 360 hours at 10 MAD), no proofs and no reference-station data"
+P2,"the verified pipeline of this paper (C1 and C2): credential in the registry, claimed cell equal to the registered cell, reading bound to its window, value range, one contribution per credential and window (nullifier), every accepted value clipped to the public plausibility band, cell published only with at least 3 accepted readings"
+P2-band,"ablation: P2 with the static range [0, vMax] instead of the plausibility band"
+P2-clip,ablation: P2 without any value check (no clipping and no range check)
+P2-reg,ablation: P2 without the registration binding of the cell
+P2-null,ablation: P2 without the nullifier
+P2-carry,P2 with the regional reference of the band carried forward for up to 24 hours

@@ -1,0 +1,4 @@
+Replay speed,Runs,Published windows late (all runs),Reading to verified aggregate p50 (s),p95 (s),Reading to verified alert p50 (s),p95 (s)
+x1,3,0 of 1137,388.5,657.2,468.2,726.4
+x10,3,1107 of 1137,608.7,"1,101","1,415","1,587"
+x60,3,1137 of 1137,808.4,"1,527","1,796","1,885"

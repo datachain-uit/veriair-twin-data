@@ -1,0 +1,19 @@
+Region,Attack (f = 0.1-0.4),"Largest absolute difference P2-carry minus P2, nowcast MAE (ug/m3)","Same, next 24 h MAE","Same, alert F1",Comparisons with P1 or P1QC whose CI sign changes
+Filderstadt (DE),A1_clean,0.000804,0.0007727,0.001413,0
+Filderstadt (DE),A1_hot,0.0008056,0.0007793,0.001407,0
+Filderstadt (DE),A2_k20,0.0003289,0.0003471,0.0008356,0
+Filderstadt (DE),A2_k5,0.0003289,0.0003471,0.0008356,0
+Filderstadt (DE),A3_bias,0.0003289,0.0003471,0.0008356,0
+Filderstadt (DE),A3_spike,0.0001395,0.0001487,0.0002124,0
+Filderstadt (DE),A4_drift,0.0002203,0.0002167,0.0004146,0
+Filderstadt (DE),A5_dev,0.0000421,0.00004035,0,0
+Filderstadt (DE),A5_ext,0.0008363,0.0008059,0.001413,0
+Hilversum (NL),A1_clean,0.0001171,0.0001318,0,0
+Hilversum (NL),A1_hot,0.0001416,0.0001521,0,0
+Hilversum (NL),A2_k20,0.000221,0.0002023,0,0
+Hilversum (NL),A2_k5,0.000221,0.0002023,0,0
+Hilversum (NL),A3_bias,0.0002211,0.0002023,0,0
+Hilversum (NL),A3_spike,0.0002123,0.0002641,0,0
+Hilversum (NL),A4_drift,0.00009739,0.000119,0,0
+Hilversum (NL),A5_dev,0.0003363,0.0002795,0,0
+Hilversum (NL),A5_ext,0.0001233,0.000133,0,0

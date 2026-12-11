@@ -1,0 +1,17 @@
+Region,Rule,Devices exposed by differencing two releases,Devices published,Share exposed,Station-hours with a published value (share),Nowcast MAE against EEA on the covered station-hours (ug/m3)
+Filderstadt (DE),k-anonymity only,79.0,151.0,0.5232,0.4743,3.244
+Filderstadt (DE),Last publication rule,0.0,146.0,0,0.3451,2.088
+Filderstadt (DE),History rule,0.0,146.0,0,0.3451,2.088
+Filderstadt (DE),Parity rule,0.0,146.0,0,0.3451,2.088
+Filderstadt (DE),"7/6 hierarchy, history",0.0,266.0,0,0.4564,1.979
+Filderstadt (DE),"7/6 hierarchy, parity",0.0,266.0,0,0.4564,1.979
+Filderstadt (DE),"7/5 hierarchy, history",0.0,298.0,0,0.64,3.352
+Filderstadt (DE),"7/5 hierarchy, parity",0.0,298.0,0,0.64,3.352
+Hilversum (NL),k-anonymity only,84.0,172.0,0.4884,0.5011,2.461
+Hilversum (NL),Last publication rule,11.0,170.0,0.06471,0.4405,2.384
+Hilversum (NL),History rule,0.0,170.0,0,0.4405,2.384
+Hilversum (NL),Parity rule,0.0,170.0,0,0.4405,2.384
+Hilversum (NL),"7/6 hierarchy, history",0.0,241.0,0,0.5302,2.253
+Hilversum (NL),"7/6 hierarchy, parity",0.0,241.0,0,0.5302,2.253
+Hilversum (NL),"7/5 hierarchy, history",0.0,288.0,0,0.6528,11.85
+Hilversum (NL),"7/5 hierarchy, parity",0.0,288.0,0,0.6528,11.85

@@ -1,0 +1,17 @@
+Region,Ours,Baseline,Hours compared,"Distinct comparisons (every attack except constant injection, every share)","Ours lower, CI below 0",CI includes 0,"Ours higher, CI above 0"
+Filderstadt (DE),P2,P1,pair,40,40,0,0
+Filderstadt (DE),P2,P1,common,40,40,0,0
+Filderstadt (DE),P2,P1QC,pair,40,40,0,0
+Filderstadt (DE),P2,P1QC,common,40,40,0,0
+Filderstadt (DE),P2-loso,P1,pair,40,40,0,0
+Filderstadt (DE),P2-loso,P1,common,40,40,0,0
+Filderstadt (DE),P2-loso,P1QC,pair,40,40,0,0
+Filderstadt (DE),P2-loso,P1QC,common,40,40,0,0
+Hilversum (NL),P2,P1,pair,40,25,15,0
+Hilversum (NL),P2,P1,common,40,25,15,0
+Hilversum (NL),P2,P1QC,pair,40,16,24,0
+Hilversum (NL),P2,P1QC,common,40,16,24,0
+Hilversum (NL),P2-loso,P1,pair,40,25,15,0
+Hilversum (NL),P2-loso,P1,common,40,25,15,0
+Hilversum (NL),P2-loso,P1QC,pair,40,17,23,0
+Hilversum (NL),P2-loso,P1QC,common,40,17,23,0

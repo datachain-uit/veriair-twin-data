@@ -1,0 +1,73 @@
+Season fold,Region,Attack (20 %),Pipeline,"Alert F1 against the honest-sensor median, persistence, 15 ug/m3",sd over seeds
+djf,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P1,0.622,0.0176
+djf,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P1QC,0.6245,0.0194
+djf,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P2,0.7056,0.0093
+djf,Filderstadt (DE),constant 150 ug/m3,P1,0.4007,0.0148
+djf,Filderstadt (DE),constant 150 ug/m3,P1QC,0.6661,0.0121
+djf,Filderstadt (DE),constant 150 ug/m3,P2,0.5851,0.0224
+djf,Filderstadt (DE),no attack,P1,0.754,0.0
+djf,Filderstadt (DE),no attack,P1QC,0.7575,0.0
+djf,Filderstadt (DE),no attack,P2,0.7284,0.0
+djf,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P1,0.6188,0.0133
+djf,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P1QC,0.6201,0.0137
+djf,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P2,0.6011,0.01
+djf,Hilversum (NL),constant 150 ug/m3,P1,0.3934,0.0193
+djf,Hilversum (NL),constant 150 ug/m3,P1QC,0.6455,0.0172
+djf,Hilversum (NL),constant 150 ug/m3,P2,0.4953,0.0225
+djf,Hilversum (NL),no attack,P1,0.7227,0.0
+djf,Hilversum (NL),no attack,P1QC,0.7241,0.0
+djf,Hilversum (NL),no attack,P2,0.6446,0.0
+mam,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P1,0.6163,0.0188
+mam,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P1QC,0.6193,0.0176
+mam,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P2,0.6488,0.0092
+mam,Filderstadt (DE),constant 150 ug/m3,P1,0.2895,0.0143
+mam,Filderstadt (DE),constant 150 ug/m3,P1QC,0.6044,0.0239
+mam,Filderstadt (DE),constant 150 ug/m3,P2,0.4698,0.032
+mam,Filderstadt (DE),no attack,P1,0.6765,0.0
+mam,Filderstadt (DE),no attack,P1QC,0.6805,0.0
+mam,Filderstadt (DE),no attack,P2,0.6665,0.0
+mam,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P1,0.5804,0.0127
+mam,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P1QC,0.5895,0.0127
+mam,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P2,0.6759,0.0052
+mam,Hilversum (NL),constant 150 ug/m3,P1,0.2639,0.025
+mam,Hilversum (NL),constant 150 ug/m3,P1QC,0.5889,0.0303
+mam,Hilversum (NL),constant 150 ug/m3,P2,0.5247,0.0323
+mam,Hilversum (NL),no attack,P1,0.6474,0.0
+mam,Hilversum (NL),no attack,P1QC,0.6584,0.0
+mam,Hilversum (NL),no attack,P2,0.7007,0.0
+jja,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P1,0.4877,0.0272
+jja,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P1QC,0.5074,0.0296
+jja,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P2,0.5858,0.01
+jja,Filderstadt (DE),constant 150 ug/m3,P1,0.166,0.0123
+jja,Filderstadt (DE),constant 150 ug/m3,P1QC,0.4883,0.0384
+jja,Filderstadt (DE),constant 150 ug/m3,P2,0.3082,0.0295
+jja,Filderstadt (DE),no attack,P1,0.573,0.0
+jja,Filderstadt (DE),no attack,P1QC,0.5966,0.0
+jja,Filderstadt (DE),no attack,P2,0.6054,0.0
+jja,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P1,0.1376,0.0077
+jja,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P1QC,0.1411,0.0075
+jja,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P2,0.2844,0.0135
+jja,Hilversum (NL),constant 150 ug/m3,P1,0.0456,0.0047
+jja,Hilversum (NL),constant 150 ug/m3,P1QC,0.1382,0.0299
+jja,Hilversum (NL),constant 150 ug/m3,P2,0.1663,0.0393
+jja,Hilversum (NL),no attack,P1,0.1433,0.0
+jja,Hilversum (NL),no attack,P1QC,0.1462,0.0
+jja,Hilversum (NL),no attack,P2,0.288,0.0
+son,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P1,0.3478,0.0343
+son,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P1QC,0.3781,0.0382
+son,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",P2,0.6145,0.0143
+son,Filderstadt (DE),constant 150 ug/m3,P1,0.0882,0.0088
+son,Filderstadt (DE),constant 150 ug/m3,P1QC,0.34,0.0402
+son,Filderstadt (DE),constant 150 ug/m3,P2,0.3086,0.0685
+son,Filderstadt (DE),no attack,P1,0.4281,0.0
+son,Filderstadt (DE),no attack,P1QC,0.4736,0.0
+son,Filderstadt (DE),no attack,P2,0.6518,0.0
+son,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P1,0.3272,0.0035
+son,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P1QC,0.3352,0.0035
+son,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",P2,0.437,0.0256
+son,Hilversum (NL),constant 150 ug/m3,P1,0.1061,0.0051
+son,Hilversum (NL),constant 150 ug/m3,P1QC,0.3045,0.0408
+son,Hilversum (NL),constant 150 ug/m3,P2,0.2923,0.0637
+son,Hilversum (NL),no attack,P1,0.3653,0.0
+son,Hilversum (NL),no attack,P1QC,0.3756,0.0
+son,Hilversum (NL),no attack,P2,0.4551,0.0

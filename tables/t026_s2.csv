@@ -1,0 +1,4 @@
+Circuit,Size,Clean reps,Prove time including the Groth16 wrap (s),Verify (ms),Proof bytes
+C1,depth=20,10,47.96,25.8,881
+C2,B=256,10,92.83,25.8,"1,137"
+C2,B=4096,10,803.1,25.7,"1,137"

@@ -1,0 +1,8 @@
+"Machine, path","Filderstadt template, spread","Filderstadt, dense","Hilversum, spread","Hilversum, dense"
+"workstation CPU, CL-native","39,570","more than 100,000","52,048","more than 100,000"
+"workstation CPU, PQ-native-P3","89,204","more than 100,000","more than 100,000","more than 100,000"
+"workstation CPU, UH-EVM-L2","8,142","12,704","10,631","20,431"
+"workstation CPU, PQ-native-PK","2,230","4,234","2,963","13,408"
+"workstation CPU, PQ-native-R0",524,595,698,628
+"GPU, RISC Zero C2 + C3","11,661","more than 100,000","15,527","more than 100,000"
+"GPU, Groth16 ICICLE","48,958","more than 100,000","64,907","more than 100,000"

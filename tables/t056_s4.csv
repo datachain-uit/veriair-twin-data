@@ -1,0 +1,25 @@
+Region,Clip rule,Clip C (ug/m3),epsilon per release,Seeds,"Nowcast MAE against EEA (ug/m3), median",MAE of the noisy against the unnoised cell values
+Filderstadt (DE),p999_train,685.4,inf,5,4.288,0.2338
+Filderstadt (DE),p999_train,685.4,5.0,5,16.72,37.51
+Filderstadt (DE),p999_train,685.4,2.0,5,39.28,93.5
+Filderstadt (DE),p999_train,685.4,1.0,5,77.51,186.9
+Filderstadt (DE),p999_train,685.4,0.5,5,154.4,373.7
+Filderstadt (DE),p999_train,685.4,0.1,5,770.8,"1,869"
+Filderstadt (DE),vmax_circuit,"1,000",inf,5,4.359,0
+Filderstadt (DE),vmax_circuit,"1,000",5.0,5,23.61,54.52
+Filderstadt (DE),vmax_circuit,"1,000",2.0,5,56.84,136.3
+Filderstadt (DE),vmax_circuit,"1,000",1.0,5,112.8,272.6
+Filderstadt (DE),vmax_circuit,"1,000",0.5,5,225.1,545.2
+Filderstadt (DE),vmax_circuit,"1,000",0.1,5,"1,125","2,726"
+Hilversum (NL),p999_train,722.8,inf,5,3.987,0.05969
+Hilversum (NL),p999_train,722.8,5.0,5,20.56,34.99
+Hilversum (NL),p999_train,722.8,2.0,5,49.82,87.43
+Hilversum (NL),p999_train,722.8,1.0,5,98.96,174.8
+Hilversum (NL),p999_train,722.8,0.5,5,197.4,349.7
+Hilversum (NL),p999_train,722.8,0.1,5,985.6,"1,748"
+Hilversum (NL),vmax_circuit,"1,000",inf,5,4.023,0
+Hilversum (NL),vmax_circuit,"1,000",5.0,5,28.02,48.38
+Hilversum (NL),vmax_circuit,"1,000",2.0,5,68.69,120.9
+Hilversum (NL),vmax_circuit,"1,000",1.0,5,136.8,241.9
+Hilversum (NL),vmax_circuit,"1,000",0.5,5,273,483.8
+Hilversum (NL),vmax_circuit,"1,000",0.1,5,"1,363","2,419"

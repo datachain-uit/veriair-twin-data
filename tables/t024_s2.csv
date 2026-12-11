@@ -1,0 +1,9 @@
+Region,Transfer of client proofs,PQ client proofs per average sensor-month (GB),"PQ transfer (USD, central)","PQ total (USD, central)","Classical total (USD, central)","Ratio PQ / classical, central",low,high
+Filderstadt (DE),direct-fixed,0.3302,0,0.1056,0.1068,0.9888,0.9781,0.9927
+Filderstadt (DE),direct-mobile,0.3302,0.04291,0.1485,0.1069,1.389,1.571,1.422
+Filderstadt (DE),relay-fixed,0.3302,0.1189,0.2244,0.1071,2.096,3.161,1.735
+Filderstadt (DE),relay-mobile,0.3302,0.1296,0.2352,0.1071,2.196,3.308,1.842
+Hilversum (NL),direct-fixed,0.2836,0,0.08063,0.08197,0.9837,0.9718,0.9881
+Hilversum (NL),direct-mobile,0.2836,0.03685,0.1175,0.08206,1.432,1.634,1.468
+Hilversum (NL),relay-fixed,0.2836,0.1021,0.1827,0.08222,2.222,3.408,1.819
+Hilversum (NL),relay-mobile,0.2836,0.1113,0.1919,0.08225,2.333,3.572,1.938

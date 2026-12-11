@@ -1,0 +1,423 @@
+{
+ "figure": "fig04_privacy_utility",
+ "filters": {
+  "split": "test",
+  "k_min": 3,
+  "pair_scope": "anypair_all",
+  "mitigations": {
+   "none": {
+    "label": "k-anonymity only",
+    "selection": "mitigation none, res 7"
+   },
+   "c_count_lastpub": {
+    "label": "Last publication rule",
+    "selection": "mitigation c_count_lastpub, m 2, res 7"
+   },
+   "c_count_horizon": {
+    "label": "History rule",
+    "selection": "mitigation c_count_horizon, m 2, res 7, rule_horizon_h inf"
+   },
+   "c_count_parity": {
+    "label": "Parity rule",
+    "selection": "mitigation c_count_parity, m 2, res 7"
+   },
+   "hier_7_6": {
+    "label": "7/6 hierarchy, history",
+    "selection": "mitigation hier_frozen_count_horizon, m 2, unit_res_fine 7, unit_res_coarse 6, frozen_theta 0.5, rule_horizon_h inf"
+   },
+   "hier_7_6_parity": {
+    "label": "7/6 hierarchy, parity",
+    "selection": "mitigation hier_frozen_count_parity, m 2, unit_res_fine 7, unit_res_coarse 6, frozen_theta 0.5"
+   },
+   "hier_7_5": {
+    "label": "7/5 hierarchy, history",
+    "selection": "mitigation hier_frozen_count_horizon, m 2, unit_res_fine 7, unit_res_coarse 5, frozen_theta 0.5, rule_horizon_h inf"
+   },
+   "hier_7_5_parity": {
+    "label": "7/5 hierarchy, parity",
+    "selection": "mitigation hier_frozen_count_parity, m 2, unit_res_fine 7, unit_res_coarse 5, frozen_theta 0.5"
+   }
+  },
+  "dp": "dp_laplace has no anypair_all rows (only adjacent / consecutive_pub scopes) and its frac_devices_exposed equals 'none' there (the count-based exposure is unchanged by noise added outside the proof), so DP is not comparable on these axes and is not plotted"
+ },
+ "encoding": "hue = unit layout (grey k-anonymity only, slot 1 res 7 cells, slot 2 frozen hierarchy, hollow = 7/5), marker = rule (square last publication, diamond history, hexagon parity); coincident results nested, label 'identical'",
+ "coincident": [
+  {
+   "region": "de-filderstadt",
+   "keys": [
+    "c_count_lastpub",
+    "c_count_horizon",
+    "c_count_parity"
+   ],
+   "nowcast_coverage_pct": 34.509620628,
+   "devices_exposed_pct": 0.0
+  },
+  {
+   "region": "de-filderstadt",
+   "keys": [
+    "hier_7_6",
+    "hier_7_6_parity"
+   ],
+   "nowcast_coverage_pct": 45.641505025,
+   "devices_exposed_pct": 0.0
+  },
+  {
+   "region": "de-filderstadt",
+   "keys": [
+    "hier_7_5",
+    "hier_7_5_parity"
+   ],
+   "nowcast_coverage_pct": 64.002492794,
+   "devices_exposed_pct": 0.0
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "keys": [
+    "c_count_horizon",
+    "c_count_parity"
+   ],
+   "nowcast_coverage_pct": 44.045936396,
+   "devices_exposed_pct": 0.0
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "keys": [
+    "hier_7_6",
+    "hier_7_6_parity"
+   ],
+   "nowcast_coverage_pct": 53.021201413,
+   "devices_exposed_pct": 0.0
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "keys": [
+    "hier_7_5",
+    "hier_7_5_parity"
+   ],
+   "nowcast_coverage_pct": 65.282685512,
+   "devices_exposed_pct": 0.0
+  }
+ ],
+ "values": [
+  {
+   "region": "de-filderstadt",
+   "key": "none",
+   "label": "k-anonymity only",
+   "mitigation": "none",
+   "res": 7,
+   "m": 0,
+   "rule_horizon_h": null,
+   "unit_res_fine": null,
+   "unit_res_coarse": null,
+   "frozen_theta": null,
+   "n_published": 266526,
+   "n_devices_published": 151.0,
+   "n_devices_exposed": 79.0,
+   "frac_devices_exposed": 0.5231788079470199,
+   "nowcast_coverage": 0.4743320090363792,
+   "nowcast_n_station_hours": 6089,
+   "nowcast_station_hours_ref": 12837,
+   "nowcast_mae": 3.2435867686147595
+  },
+  {
+   "region": "de-filderstadt",
+   "key": "c_count_lastpub",
+   "label": "Last publication rule",
+   "mitigation": "c_count_lastpub",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": null,
+   "unit_res_fine": null,
+   "unit_res_coarse": null,
+   "frozen_theta": null,
+   "n_published": 218087,
+   "n_devices_published": 146.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.3450962062787255,
+   "nowcast_n_station_hours": 4430,
+   "nowcast_station_hours_ref": 12837,
+   "nowcast_mae": 2.088372190478339
+  },
+  {
+   "region": "de-filderstadt",
+   "key": "c_count_horizon",
+   "label": "History rule",
+   "mitigation": "c_count_horizon",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": "inf",
+   "unit_res_fine": null,
+   "unit_res_coarse": null,
+   "frozen_theta": null,
+   "n_published": 218087,
+   "n_devices_published": 146.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.3450962062787255,
+   "nowcast_n_station_hours": 4430,
+   "nowcast_station_hours_ref": 12837,
+   "nowcast_mae": 2.088372190478339
+  },
+  {
+   "region": "de-filderstadt",
+   "key": "c_count_parity",
+   "label": "Parity rule",
+   "mitigation": "c_count_parity",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": null,
+   "unit_res_fine": null,
+   "unit_res_coarse": null,
+   "frozen_theta": null,
+   "n_published": 218087,
+   "n_devices_published": 146.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.3450962062787255,
+   "nowcast_n_station_hours": 4430,
+   "nowcast_station_hours_ref": 12837,
+   "nowcast_mae": 2.088372190478339
+  },
+  {
+   "region": "de-filderstadt",
+   "key": "hier_7_6",
+   "label": "7/6 hierarchy, history",
+   "mitigation": "hier_frozen_count_horizon",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": "inf",
+   "unit_res_fine": 7.0,
+   "unit_res_coarse": 6.0,
+   "frozen_theta": 0.5,
+   "n_published": 366910,
+   "n_devices_published": 266.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.4564150502453844,
+   "nowcast_n_station_hours": 5859,
+   "nowcast_station_hours_ref": 12837,
+   "nowcast_mae": 1.9787167839099025
+  },
+  {
+   "region": "de-filderstadt",
+   "key": "hier_7_6_parity",
+   "label": "7/6 hierarchy, parity",
+   "mitigation": "hier_frozen_count_parity",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": null,
+   "unit_res_fine": 7.0,
+   "unit_res_coarse": 6.0,
+   "frozen_theta": 0.5,
+   "n_published": 366910,
+   "n_devices_published": 266.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.4564150502453844,
+   "nowcast_n_station_hours": 5859,
+   "nowcast_station_hours_ref": 12837,
+   "nowcast_mae": 1.9787167839099025
+  },
+  {
+   "region": "de-filderstadt",
+   "key": "hier_7_5",
+   "label": "7/5 hierarchy, history",
+   "mitigation": "hier_frozen_count_horizon",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": "inf",
+   "unit_res_fine": 7.0,
+   "unit_res_coarse": 5.0,
+   "frozen_theta": 0.5,
+   "n_published": 388883,
+   "n_devices_published": 298.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.6400249279426657,
+   "nowcast_n_station_hours": 8216,
+   "nowcast_station_hours_ref": 12837,
+   "nowcast_mae": 3.351978736747586
+  },
+  {
+   "region": "de-filderstadt",
+   "key": "hier_7_5_parity",
+   "label": "7/5 hierarchy, parity",
+   "mitigation": "hier_frozen_count_parity",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": null,
+   "unit_res_fine": 7.0,
+   "unit_res_coarse": 5.0,
+   "frozen_theta": 0.5,
+   "n_published": 388883,
+   "n_devices_published": 298.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.6400249279426657,
+   "nowcast_n_station_hours": 8216,
+   "nowcast_station_hours_ref": 12837,
+   "nowcast_mae": 3.351978736747586
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "key": "none",
+   "label": "k-anonymity only",
+   "mitigation": "none",
+   "res": 7,
+   "m": 0,
+   "rule_horizon_h": null,
+   "unit_res_fine": null,
+   "unit_res_coarse": null,
+   "frozen_theta": null,
+   "n_published": 216929,
+   "n_devices_published": 172.0,
+   "n_devices_exposed": 84.0,
+   "frac_devices_exposed": 0.4883720930232558,
+   "nowcast_coverage": 0.5010600706713781,
+   "nowcast_n_station_hours": 2836,
+   "nowcast_station_hours_ref": 5660,
+   "nowcast_mae": 2.4612995344135338
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "key": "c_count_lastpub",
+   "label": "Last publication rule",
+   "mitigation": "c_count_lastpub",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": null,
+   "unit_res_fine": null,
+   "unit_res_coarse": null,
+   "frozen_theta": null,
+   "n_published": 157995,
+   "n_devices_published": 170.0,
+   "n_devices_exposed": 11.0,
+   "frac_devices_exposed": 0.0647058823529411,
+   "nowcast_coverage": 0.4404593639575971,
+   "nowcast_n_station_hours": 2493,
+   "nowcast_station_hours_ref": 5660,
+   "nowcast_mae": 2.3838474893088084
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "key": "c_count_horizon",
+   "label": "History rule",
+   "mitigation": "c_count_horizon",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": "inf",
+   "unit_res_fine": null,
+   "unit_res_coarse": null,
+   "frozen_theta": null,
+   "n_published": 157658,
+   "n_devices_published": 170.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.4404593639575971,
+   "nowcast_n_station_hours": 2493,
+   "nowcast_station_hours_ref": 5660,
+   "nowcast_mae": 2.3838474893088084
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "key": "c_count_parity",
+   "label": "Parity rule",
+   "mitigation": "c_count_parity",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": null,
+   "unit_res_fine": null,
+   "unit_res_coarse": null,
+   "frozen_theta": null,
+   "n_published": 157775,
+   "n_devices_published": 170.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.4404593639575971,
+   "nowcast_n_station_hours": 2493,
+   "nowcast_station_hours_ref": 5660,
+   "nowcast_mae": 2.3838474893088084
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "key": "hier_7_6",
+   "label": "7/6 hierarchy, history",
+   "mitigation": "hier_frozen_count_horizon",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": "inf",
+   "unit_res_fine": 7.0,
+   "unit_res_coarse": 6.0,
+   "frozen_theta": 0.5,
+   "n_published": 233169,
+   "n_devices_published": 241.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.5302120141342757,
+   "nowcast_n_station_hours": 3001,
+   "nowcast_station_hours_ref": 5660,
+   "nowcast_mae": 2.252779887658282
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "key": "hier_7_6_parity",
+   "label": "7/6 hierarchy, parity",
+   "mitigation": "hier_frozen_count_parity",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": null,
+   "unit_res_fine": 7.0,
+   "unit_res_coarse": 6.0,
+   "frozen_theta": 0.5,
+   "n_published": 233286,
+   "n_devices_published": 241.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.5302120141342757,
+   "nowcast_n_station_hours": 3001,
+   "nowcast_station_hours_ref": 5660,
+   "nowcast_mae": 2.252779887658282
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "key": "hier_7_5",
+   "label": "7/5 hierarchy, history",
+   "mitigation": "hier_frozen_count_horizon",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": "inf",
+   "unit_res_fine": 7.0,
+   "unit_res_coarse": 5.0,
+   "frozen_theta": 0.5,
+   "n_published": 299010,
+   "n_devices_published": 288.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.6528268551236749,
+   "nowcast_n_station_hours": 3695,
+   "nowcast_station_hours_ref": 5660,
+   "nowcast_mae": 11.851873337928165
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "key": "hier_7_5_parity",
+   "label": "7/5 hierarchy, parity",
+   "mitigation": "hier_frozen_count_parity",
+   "res": 7,
+   "m": 2,
+   "rule_horizon_h": null,
+   "unit_res_fine": 7.0,
+   "unit_res_coarse": 5.0,
+   "frozen_theta": 0.5,
+   "n_published": 299127,
+   "n_devices_published": 288.0,
+   "n_devices_exposed": 0.0,
+   "frac_devices_exposed": 0.0,
+   "nowcast_coverage": 0.6528268551236749,
+   "nowcast_n_station_hours": 3695,
+   "nowcast_station_hours_ref": 5660,
+   "nowcast_mae": 11.851873337928165
+  }
+ ]
+}

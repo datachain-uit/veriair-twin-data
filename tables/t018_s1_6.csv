@@ -1,0 +1,17 @@
+Backend,Cores,Clean reps,Prove time median (s),Speed-up vs one core,Source
+Groth16 (rapidsnark),N0C1,10,11.7,1,thread session
+Groth16 (rapidsnark),N0C8,10,1.577,7.417,thread session
+Groth16 (rapidsnark),N0C28,10,0.7544,15.5,thread session
+Groth16 (rapidsnark),C56,10,0.7182,16.29,thread session
+Plonky3 (zero knowledge),N0C1,30,0.1366,1,thread session
+Plonky3 (zero knowledge),N0C8,30,0.06549,2.085,thread session
+Plonky3 (zero knowledge),N0C28,30,0.06542,2.087,thread session
+Plonky3 (zero knowledge),C56,30,0.09523,1.434,thread session
+"RISC Zero 3.1 (CPU, succinct receipt)",N0C1,10,"2,017",1,thread session
+"RISC Zero 3.1 (CPU, succinct receipt)",N0C8,10,264.7,7.619,thread session
+"RISC Zero 3.1 (CPU, succinct receipt)",N0C28,10,90.55,22.27,thread session
+"RISC Zero 3.1 (CPU, succinct receipt)",C56,30,55.98,36.03,main table
+"UltraHonk (bb, EVM target)",N0C1,10,39.21,1,thread session
+"UltraHonk (bb, EVM target)",N0C8,10,8.599,4.56,thread session
+"UltraHonk (bb, EVM target)",N0C28,10,5.984,6.553,thread session
+"UltraHonk (bb, EVM target)",C56,10,5.732,6.841,thread session

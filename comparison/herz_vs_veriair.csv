@@ -1,0 +1,36 @@
+quantity,scope,herz,veriair,herz_over_veriair,kind,note
+time per event or window (s),N=144 HeRZ on C56 (8 runs); VeriAir C2 B=16 Groth16 rapidsnark C56 (60 reps),0.457844,0.1375,3.32978,derived,"HeRZ fold_s/144 (marginal fold, not verifiable alone) vs one complete, verifiable C2 proof"
+proving time per cell-day (s),N=144 HeRZ on C56 (8 runs); VeriAir C2 B=16 Groth16 rapidsnark C56 (60 reps),351.559,19.8,17.7555,derived,"HeRZ: one complete online run (fold 144 + key load + Decider); VeriAir: 144 x C2 median, no C3"
+proving time per cell-day incl. 24 hourly alerts (s),N=144 HeRZ on C56 (8 runs); VeriAir C2 B=16 Groth16 rapidsnark C56 (60 reps); C3-rule K=144 (60 reps),351.559,26.9547,13.0426,derived,"VeriAir: 144 x C2 + 24 x C3-rule (one alert proof per cell per hour, as the cost model)"
+time per event or window (s),N=144 HeRZ on C56 (8 runs); VeriAir C2 B=32 Groth16 rapidsnark C56 (60 reps),0.457844,0.178295,2.56789,derived,"HeRZ fold_s/144 (marginal fold, not verifiable alone) vs one complete, verifiable C2 proof"
+proving time per cell-day (s),N=144 HeRZ on C56 (8 runs); VeriAir C2 B=32 Groth16 rapidsnark C56 (60 reps),351.559,25.6746,13.6929,derived,"HeRZ: one complete online run (fold 144 + key load + Decider); VeriAir: 144 x C2 median, no C3"
+proving time per cell-day incl. 24 hourly alerts (s),N=144 HeRZ on C56 (8 runs); VeriAir C2 B=32 Groth16 rapidsnark C56 (60 reps); C3-rule K=144 (60 reps),351.559,32.8292,10.7087,derived,"VeriAir: 144 x C2 + 24 x C3-rule (one alert proof per cell per hour, as the cost model)"
+first verifiable result after the window closes (s),N=144 on C56,351.559,0.1375,2556.79,derived,HeRZ verifies only at the end of the batch (complete online); VeriAir C2 B=16 per window
+one proof over 144 windows / events (s),HeRZ N=144 on C56; VeriAir C3-rule K=144 Groth16 C56,351.559,0.298112,1179.28,measured,both: one proof covering a day of one cell; C3 takes the 144 published aggregates as input
+peak memory (MiB),HeRZ online peak N=144 C56; VeriAir max C2 B=32 / C3 K=144 Groth16,29433.4,66.3789,443.415,measured,HeRZ: VmHWM in the online interval (scale_eval); VeriAir: wait4 max RSS of the prover process
+HeRZ Decider time (s),N=144 C56,190.979,missing,,measured,HeRZ only
+HeRZ parameter load time (s),N=144 C56,87.1397,missing,,measured,HeRZ only
+time per event or window (s),N=144 HeRZ on N0C14 (6 runs); VeriAir C2 B=16 Groth16 rapidsnark C56 (60 reps),0.510084,0.1375,3.7097,derived,"HeRZ fold_s/144 (marginal fold, not verifiable alone) vs one complete, verifiable C2 proof"
+proving time per cell-day (s),N=144 HeRZ on N0C14 (6 runs); VeriAir C2 B=16 Groth16 rapidsnark C56 (60 reps),501.322,19.8,25.3193,derived,"HeRZ: one complete online run (fold 144 + key load + Decider); VeriAir: 144 x C2 median, no C3"
+proving time per cell-day incl. 24 hourly alerts (s),N=144 HeRZ on N0C14 (6 runs); VeriAir C2 B=16 Groth16 rapidsnark C56 (60 reps); C3-rule K=144 (60 reps),501.322,26.9547,18.5987,derived,"VeriAir: 144 x C2 + 24 x C3-rule (one alert proof per cell per hour, as the cost model)"
+time per event or window (s),N=144 HeRZ on N0C14 (6 runs); VeriAir C2 B=32 Groth16 rapidsnark C56 (60 reps),0.510084,0.178295,2.86089,derived,"HeRZ fold_s/144 (marginal fold, not verifiable alone) vs one complete, verifiable C2 proof"
+proving time per cell-day (s),N=144 HeRZ on N0C14 (6 runs); VeriAir C2 B=32 Groth16 rapidsnark C56 (60 reps),501.322,25.6746,19.526,derived,"HeRZ: one complete online run (fold 144 + key load + Decider); VeriAir: 144 x C2 median, no C3"
+proving time per cell-day incl. 24 hourly alerts (s),N=144 HeRZ on N0C14 (6 runs); VeriAir C2 B=32 Groth16 rapidsnark C56 (60 reps); C3-rule K=144 (60 reps),501.322,32.8292,15.2706,derived,"VeriAir: 144 x C2 + 24 x C3-rule (one alert proof per cell per hour, as the cost model)"
+first verifiable result after the window closes (s),N=144 on N0C14,501.322,0.1375,3645.98,derived,HeRZ verifies only at the end of the batch (complete online); VeriAir C2 B=16 per window
+one proof over 144 windows / events (s),HeRZ N=144 on N0C14; VeriAir C3-rule K=144 Groth16 C56,501.322,0.298112,1681.66,measured,both: one proof covering a day of one cell; C3 takes the 144 published aggregates as input
+peak memory (MiB),HeRZ online peak N=144 N0C14; VeriAir max C2 B=32 / C3 K=144 Groth16,28937.6,66.3789,435.945,measured,HeRZ: VmHWM in the online interval (scale_eval); VeriAir: wait4 max RSS of the prover process
+HeRZ Decider time (s),N=144 N0C14,190.508,missing,,measured,HeRZ only
+HeRZ parameter load time (s),N=144 N0C14,232.544,missing,,measured,HeRZ only
+HeRZ setup time (s),20261206-225919_herz_setup.C56.csv,154.477,missing,,measured,HeRZ only; VeriAir setup not timed on ws
+HeRZ setup peak memory (MiB),20261206-225919_herz_setup.C56.csv,20193.4,missing,,measured,HeRZ only
+settlement gas per proof (exec),"HeRZ settlement N=144 (REVM, exec only); VeriAir submit_aggregate exec_gas",999661,306674,3.25969,measured,"HeRZ: REVM 19.7 call gas excl. intrinsic; VeriAir: anvil exec gas (Osaka), excl. 21,000 + calldata"
+verifier gas per proof,"HeRZ Decider verifier N=144; VeriAir Groth16 verifier (log 2.4: 248,745)",870885,missing,,measured,"VeriAir verifier-only gas is in the log table b, not in this summary file"
+settlement gas per cell-day,HeRZ 1 settlement; VeriAir 144 submit_aggregate + 24 submit_alert_rule (exec),999661,5.07732e+07,0.0196887,derived,VeriAir publishes every window; HeRZ publishes once per batch
+HeRZ replication N=100 complete online (s),"N0C14, 5 runs",477.456,missing,,measured,"HeRZ only; authors' S1/S2 on 2 x E5-2680 v4, 14 workers"
+HeRZ replication N=100 online peak (MiB),"N0C14, 5 runs",29190.2,missing,,measured,HeRZ only
+HeRZ replication N=500 complete online (s),"N0C14, 5 runs",681.563,missing,,measured,"HeRZ only; authors' S1/S2 on 2 x E5-2680 v4, 14 workers"
+HeRZ replication N=500 online peak (MiB),"N0C14, 5 runs",28702,missing,,measured,HeRZ only
+HeRZ replication N=1000 complete online (s),"N0C14, 5 runs",937.855,missing,,measured,"HeRZ only; authors' S1/S2 on 2 x E5-2680 v4, 14 workers"
+HeRZ replication N=1000 online peak (MiB),"N0C14, 5 runs",29214.1,missing,,measured,HeRZ only
+HeRZ replication N=2000 complete online (s),"N0C14, 5 runs",1449.32,missing,,measured,"HeRZ only; authors' S1/S2 on 2 x E5-2680 v4, 14 workers"
+HeRZ replication N=2000 online peak (MiB),"N0C14, 5 runs",28637.3,missing,,measured,HeRZ only

@@ -1,0 +1,18 @@
+Variant,Backend,Cores,Clean reps,Prove median (ms),Witness median (ms),Constraints
+c3a,Groth16 (rapidsnark),C56,30,309.6,582,"61,694"
+c3a,"UltraHonk (bb, EVM target)",C56,30,"2,303","2,197","210,799"
+c3g,Groth16 (rapidsnark),C56,30,"1,180","1,258","290,863"
+c3g,"UltraHonk (bb, EVM target)",C56,30,"4,634","3,622","424,595"
+c3p,Groth16 (rapidsnark),C56,60,293.9,572,"52,669"
+c3p,Plonky3 without zero knowledge (reference),C56,60,54.73,14.36,256
+c3p,Plonky3 without zero knowledge (reference),N0C1,60,77.27,16.58,256
+c3p,Plonky3 (zero knowledge),C56,60,84.91,14.33,256
+c3p,Plonky3 (zero knowledge),N0C1,60,88.01,16.55,256
+c3p,"UltraHonk (bb, EVM target)",C56,60,"2,131","2,042","186,311"
+c3r,Groth16 (rapidsnark),C56,60,298.1,572.2,"52,536"
+c3r,Plonky3 without zero knowledge (reference),C56,60,54.66,14.34,256
+c3r,Plonky3 without zero knowledge (reference),N0C1,60,45.18,14.99,256
+c3r,Plonky3 (zero knowledge),C56,60,80.02,14.32,256
+c3r,Plonky3 (zero knowledge),N0C1,60,85.76,15,256
+c3r,"RISC Zero 3.1 (CPU, succinct receipt)",C56,30,"17,341",44.97,"262,144"
+c3r,"UltraHonk (bb, EVM target)",C56,60,"2,121","2,034","185,837"

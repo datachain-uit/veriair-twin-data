@@ -1,0 +1,37 @@
+Region,Rule,Span pair scope,Devices published,Devices exposed by any linear combination of the day's releases
+Filderstadt (DE),k-anonymity only,span_1h,151,78
+Filderstadt (DE),k-anonymity only,span_6h,151,79
+Filderstadt (DE),k-anonymity only,span_24h,151,79
+Filderstadt (DE),Last publication rule,span_1h,146,0
+Filderstadt (DE),Last publication rule,span_6h,146,0
+Filderstadt (DE),Last publication rule,span_24h,146,0
+Filderstadt (DE),Parity rule,span_1h,146,0
+Filderstadt (DE),Parity rule,span_6h,146,0
+Filderstadt (DE),Parity rule,span_24h,146,0
+Filderstadt (DE),History rule,span_1h,146,0
+Filderstadt (DE),History rule,span_6h,146,0
+Filderstadt (DE),History rule,span_24h,146,0
+Filderstadt (DE),"7/6 hierarchy, parity rule",span_1h,266,0
+Filderstadt (DE),"7/6 hierarchy, parity rule",span_6h,266,3
+Filderstadt (DE),"7/6 hierarchy, parity rule",span_24h,266,4
+Filderstadt (DE),"7/6 hierarchy, history rule",span_1h,266,0
+Filderstadt (DE),"7/6 hierarchy, history rule",span_6h,266,3
+Filderstadt (DE),"7/6 hierarchy, history rule",span_24h,266,4
+Hilversum (NL),k-anonymity only,span_1h,172,83
+Hilversum (NL),k-anonymity only,span_6h,172,83
+Hilversum (NL),k-anonymity only,span_24h,172,84
+Hilversum (NL),Last publication rule,span_1h,170,4
+Hilversum (NL),Last publication rule,span_6h,170,5
+Hilversum (NL),Last publication rule,span_24h,170,6
+Hilversum (NL),Parity rule,span_1h,170,1
+Hilversum (NL),Parity rule,span_6h,170,1
+Hilversum (NL),Parity rule,span_24h,170,6
+Hilversum (NL),History rule,span_1h,170,1
+Hilversum (NL),History rule,span_6h,170,1
+Hilversum (NL),History rule,span_24h,170,1
+Hilversum (NL),"7/6 hierarchy, parity rule",span_1h,241,0
+Hilversum (NL),"7/6 hierarchy, parity rule",span_6h,241,0
+Hilversum (NL),"7/6 hierarchy, parity rule",span_24h,241,5
+Hilversum (NL),"7/6 hierarchy, history rule",span_1h,241,0
+Hilversum (NL),"7/6 hierarchy, history rule",span_6h,241,0
+Hilversum (NL),"7/6 hierarchy, history rule",span_24h,241,0

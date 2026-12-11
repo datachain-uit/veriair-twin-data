@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the article and the dataset."
+type: dataset
+title: "VeriAir-Twin: data behind the article"
+authors:
+  - family-names: Vo
+    given-names: Khoa Tan
+    orcid: "https://orcid.org/0000-0002-5343-1686"
+    affiliation: "University of Information Technology, Vietnam National University, Ho Chi Minh City"
+  - family-names: Nguyen-Hoang
+    given-names: Tu-Anh
+    orcid: "https://orcid.org/0000-0001-9283-769X"
+    affiliation: "University of Information Technology, Vietnam National University, Ho Chi Minh City"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: ODbL-1.0
+repository: "https://github.com/datachain-uit/veriair-twin-data"
+keywords:
+  - citizen science
+  - air quality
+  - digital twin
+  - zero-knowledge proofs
+  - post-quantum cryptography

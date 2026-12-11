@@ -1,0 +1,31 @@
+Template region,Sensors (scenario level),"Machine, path",Machines needed,USD per sensor-month,Settlement basis,"USD per month, city",USD per resident per year
+Filderstadt (DE),1000,"workstation CPU, CL-native",1,0.1067,template value (spread only),106.7,0.000091
+Filderstadt (DE),1000,"workstation CPU, PQ-native-P3",1,0.1055,template value (spread only),105.5,0.00009
+Filderstadt (DE),1000,"workstation CPU, PQ-native-R0",2,9.639,template value (spread only),"9,639",0.00826
+Filderstadt (DE),1000,"GPU, RISC Zero C2 + C3",1,2.47,template value (spread only),"2,470",0.002116
+Filderstadt (DE),1000,"GPU, Groth16 ICICLE",1,0.05973,template value (spread only),59.73,0.000051
+Filderstadt (DE),10000,"workstation CPU, CL-native",1,0.1483,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"1,483",0.001271
+Filderstadt (DE),10000,"workstation CPU, PQ-native-P3",1,0.1434,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"1,434",0.001229
+Filderstadt (DE),10000,"workstation CPU, PQ-native-R0",27,12.72,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"127,181",0.109
+Filderstadt (DE),10000,"GPU, RISC Zero C2 + C3",2,2.596,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"25,963",0.02225
+Filderstadt (DE),10000,"GPU, Groth16 ICICLE",1,0.08066,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),806.6,0.000691
+Filderstadt (DE),100000,"workstation CPU, CL-native",2,0.0484,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"4,841",0.004148
+Filderstadt (DE),100000,"workstation CPU, PQ-native-P3",1,0.02683,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"2,683",0.002299
+Filderstadt (DE),100000,"workstation CPU, PQ-native-R0",72,4.951,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"495,056",0.4243
+Filderstadt (DE),100000,"GPU, RISC Zero C2 + C3",2,2.217,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"221,735",0.19
+Filderstadt (DE),100000,"GPU, Groth16 ICICLE",1,0.02203,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"2,203",0.001888
+Hilversum (NL),1000,"workstation CPU, CL-native",1,0.08197,template value (spread only),81.97,0.00007
+Hilversum (NL),1000,"workstation CPU, PQ-native-P3",1,0.08063,template value (spread only),80.63,0.000069
+Hilversum (NL),1000,"workstation CPU, PQ-native-R0",2,7.471,template value (spread only),"7,471",0.006403
+Hilversum (NL),1000,"GPU, RISC Zero C2 + C3",1,2.087,template value (spread only),"2,087",0.001789
+Hilversum (NL),1000,"GPU, Groth16 ICICLE",1,0.04607,template value (spread only),46.06,0.000039
+Hilversum (NL),10000,"workstation CPU, CL-native",1,0.06178,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),617.9,0.000529
+Hilversum (NL),10000,"workstation CPU, PQ-native-P3",1,0.05918,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),591.8,0.000507
+Hilversum (NL),10000,"workstation CPU, PQ-native-R0",11,5.839,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"58,394",0.05004
+Hilversum (NL),10000,"GPU, RISC Zero C2 + C3",1,2.017,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"20,168",0.01728
+Hilversum (NL),10000,"GPU, Groth16 ICICLE",1,0.03489,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),348.9,0.000299
+Hilversum (NL),100000,"workstation CPU, CL-native",1,0.03698,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"3,698",0.003169
+Hilversum (NL),100000,"workstation CPU, PQ-native-P3",1,0.02397,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"2,397",0.002054
+Hilversum (NL),100000,"workstation CPU, PQ-native-R0",52,3.847,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"384,720",0.3297
+Hilversum (NL),100000,"GPU, RISC Zero C2 + C3",2,1.905,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"190,529",0.1633
+Hilversum (NL),100000,"GPU, Groth16 ICICLE",1,0.01832,template value x published cell-windows per sensor relative to the template (proof size growth with larger B not modelled),"1,832",0.00157

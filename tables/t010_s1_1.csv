@@ -1,0 +1,6 @@
+"Backend (C1, depth 20, one core)",Prove time per fully active sensor-month (h),"Dynamic energy per sensor-month (kWh, RAPL)",Peak RSS (MB)
+Groth16 (rapidsnark),0.7848,0.03636,14.09
+Plonky3 (zero knowledge),0.07937,0.003299,14.13
+ProveKit (Poseidon),0.9168,0.03947,28.94
+"RISC Zero 3.1 (CPU, succinct receipt)",426.7,19.03,"1,420"
+"UltraHonk (bb, EVM target)",2.134,0.09309,58.09

@@ -1,0 +1,7 @@
+Region,Split,Hours,"Hours without R, D-2","Hours without R, 24 h carry",Outages,Longest outage (h),Outages over 24 h
+Filderstadt (DE),train,5807,0,0,0,0,0
+Filderstadt (DE),val,1488,18,0,1,18,0
+Filderstadt (DE),test,1464,35,12,1,35,1
+Hilversum (NL),train,5807,51,0,29,9,0
+Hilversum (NL),val,1488,182,123,22,146,1
+Hilversum (NL),test,1464,6,0,6,1,0

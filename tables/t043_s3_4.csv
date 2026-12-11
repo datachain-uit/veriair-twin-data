@@ -1,0 +1,9 @@
+Region,Share,"Test windows without R (of 8,784)",Test windows with 3R + 5 > 150,Attacker cell-windows with band top > 150,of these without R,"P2 cell-windows that differ, A6 vs constant",% of published cell-windows,Share of the absolute difference in windows without R,Share where A6 is higher
+Filderstadt (DE),0.1,210,0,194,194,240,0.018,1,0.985
+Filderstadt (DE),0.2,210,0,"2,441","2,441","2,485",0.186,1,0.999
+Filderstadt (DE),0.3,210,0,"4,428","4,428","4,440",0.333,1,0.999
+Filderstadt (DE),0.4,210,0,"7,487","7,487","7,345",0.551,1,0.999
+Hilversum (NL),0.1,36,0,0,0,0,0,,
+Hilversum (NL),0.2,36,0,28,28,28,0.00258,1,1
+Hilversum (NL),0.3,36,0,31,31,31,0.00286,1,1
+Hilversum (NL),0.4,36,0,52,52,52,0.00479,1,1

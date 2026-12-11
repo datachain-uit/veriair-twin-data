@@ -1,0 +1,6 @@
+station_id,station_name,country_code,municipality,lat,lon,n_sc_active,n_ref_active,cov12_median,score,eligible
+BG0050A,"""AMS Hipodruma-Sofia""",BG,,42.68056,23.29679,307,1,0.9835616438356164,280.44657534246574,False
+DEBW042,Bernhausen,DE,Filderstadt,48.67752,9.2294,264,9,1.0,244.91232876712328,True
+NL00547,"""Hilversum-J. Gerardtsweg""",NL,,52.23508,5.18155,232,4,0.9876712328767123,207.24931506849313,True
+DEBE061,Berlin Schildhornstraße,DE,Berlin,52.46361,13.31825,225,17,1.0,203.06849315068493,True
+DENW053,"""Köln-Chorweiler""",DE,,51.01934,6.88464,208,9,0.9712328767123288,168.47945205479454,True

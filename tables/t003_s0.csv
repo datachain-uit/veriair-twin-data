@@ -1,0 +1,3 @@
+Region,Sensors,Ten-minute windows,"Published cells per window, mean (max)","Readings per window, mean (max)",Largest count in one cell-window
+Filderstadt (DE),397,"52,560",31.71 (37),298.1 (328),12
+Hilversum (NL),419,"52,560",25.12 (30),270.1 (289),23

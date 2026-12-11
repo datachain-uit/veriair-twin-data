@@ -1,0 +1,147 @@
+{
+ "figure": "figS3_gas",
+ "filters": {
+  "settlement_run": "meta.json mode == full_b10_k144",
+  "panel_a_ops": [
+   "submit_aggregate",
+   "submit_alert_rule",
+   "submit_alert_model"
+  ],
+  "panel_b": "verify_raw exec_gas_median (c2_b10), r0 verify_exec_gas, sig verify_gas"
+ },
+ "values": [
+  {
+   "panel": "a",
+   "row": "submit_aggregate (C2, B = 1024)",
+   "backend": "groth16-snarkjs",
+   "style": "groth16-rapidsnark",
+   "op": "submit_aggregate",
+   "circuit": "c2_b10",
+   "gas": 334982.0,
+   "gas_min": 334820.0,
+   "gas_max": 334982.0,
+   "n_tx": 5,
+   "proof_bytes": 256.0,
+   "metric": "gas_used_median (whole transaction: 21,000 base + calldata + execution)"
+  },
+  {
+   "panel": "a",
+   "row": "submit_aggregate (C2, B = 1024)",
+   "backend": "ultrahonk-bb",
+   "style": "ultrahonk-bb-evm",
+   "op": "submit_aggregate",
+   "circuit": "c2_b10",
+   "gas": 4503658.0,
+   "gas_min": 4503382.0,
+   "gas_max": 4503730.0,
+   "n_tx": 5,
+   "proof_bytes": 11072.0,
+   "metric": "gas_used_median (whole transaction: 21,000 base + calldata + execution)"
+  },
+  {
+   "panel": "a",
+   "row": "submit_alert_rule (C3-rule, K = 144)",
+   "backend": "groth16-snarkjs",
+   "style": "groth16-rapidsnark",
+   "op": "submit_alert_rule",
+   "circuit": "c3r_k144",
+   "gas": 303279.0,
+   "gas_min": 303279.0,
+   "gas_max": 303279.0,
+   "n_tx": 1,
+   "proof_bytes": 256.0,
+   "metric": "gas_used_median (whole transaction: 21,000 base + calldata + execution)"
+  },
+  {
+   "panel": "a",
+   "row": "submit_alert_rule (C3-rule, K = 144)",
+   "backend": "ultrahonk-bb",
+   "style": "ultrahonk-bb-evm",
+   "op": "submit_alert_rule",
+   "circuit": "c3r_k144",
+   "gas": 4086943.0,
+   "gas_min": 4086943.0,
+   "gas_max": 4086943.0,
+   "n_tx": 1,
+   "proof_bytes": 9536.0,
+   "metric": "gas_used_median (whole transaction: 21,000 base + calldata + execution)"
+  },
+  {
+   "panel": "a",
+   "row": "submit_alert_model (C3-AR, K = 144)",
+   "backend": "groth16-snarkjs",
+   "style": "groth16-rapidsnark",
+   "op": "submit_alert_model",
+   "circuit": "c3a_k144",
+   "gas": 335257.0,
+   "gas_min": 335257.0,
+   "gas_max": 335257.0,
+   "n_tx": 1,
+   "proof_bytes": 256.0,
+   "metric": "gas_used_median (whole transaction: 21,000 base + calldata + execution)"
+  },
+  {
+   "panel": "a",
+   "row": "submit_alert_model (C3-AR, K = 144)",
+   "backend": "ultrahonk-bb",
+   "style": "ultrahonk-bb-evm",
+   "op": "submit_alert_model",
+   "circuit": "c3a_k144",
+   "gas": 4099006.0,
+   "gas_min": 4099006.0,
+   "gas_max": 4099006.0,
+   "n_tx": 1,
+   "proof_bytes": 9536.0,
+   "metric": "gas_used_median (whole transaction: 21,000 base + calldata + execution)"
+  },
+  {
+   "panel": "b",
+   "row": "Groth16 verifier (C2, B = 1024)",
+   "style": "groth16-rapidsnark",
+   "gas": 248745.0,
+   "metric": "exec_gas_median of verify_raw (gas_used - 21,000 - EIP-2028 calldata gas)"
+  },
+  {
+   "panel": "b",
+   "row": "UltraHonk verifier (C2, B = 1024)",
+   "style": "ultrahonk-bb-evm",
+   "gas": 4244710.0,
+   "metric": "exec_gas_median of verify_raw (gas_used - 21,000 - EIP-2028 calldata gas)"
+  },
+  {
+   "panel": "b",
+   "row": "RISC Zero Groth16 verifier (seal 260 B)",
+   "style": "risc0-3.1.0-cpu",
+   "gas": 229467.0,
+   "metric": "verify_exec_gas (gasleft delta around external verify call; cancun, solc 0.8.26)"
+  },
+  {
+   "panel": "b",
+   "row": "ecrecover (secp256k1, precompile)",
+   "style": "sig",
+   "gas": 3400.0,
+   "metric": "verify_gas (gasleft delta around STATICCALL; osaka, solc 0.8.38; EVM precompile)"
+  },
+  {
+   "panel": "b",
+   "row": "P-256 (EIP-7951 precompile)",
+   "style": "sig",
+   "gas": 7306.0,
+   "metric": "verify_gas (gasleft delta around STATICCALL; osaka, solc 0.8.38; EVM precompile)"
+  },
+  {
+   "panel": "b",
+   "row": "Falcon-512 (Solidity, PQ)",
+   "style": "sig_pq",
+   "gas": 3839643.0,
+   "metric": "verify_gas (gasleft delta around external verify call (repo test); osaka, solc 0.8.25; ZKNOX_falcon.verify (NIST round 3))"
+  },
+  {
+   "panel": "b",
+   "row": "ML-DSA-44 (Solidity, PQ)",
+   "style": "sig_pq",
+   "gas": 8128360.0,
+   "metric": "verify_gas (gasleft delta around external verify call (repo test); osaka, solc 0.8.30; ZKNOX_dilithium.verify (FIPS 204))"
+  }
+ ]
+}

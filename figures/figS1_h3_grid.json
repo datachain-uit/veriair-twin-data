@@ -1,0 +1,283 @@
+{
+ "figure": "figS1_h3_grid",
+ "filters": {
+  "split": "test",
+  "res": [
+   7,
+   8,
+   9
+  ],
+  "k_min": [
+   1,
+   3,
+   5,
+   10
+  ]
+ },
+ "values": [
+  {
+   "region": "de-filderstadt",
+   "res": 7,
+   "k_min": 1,
+   "cell_area_km2_h3avg": 5.161293359717191,
+   "frac_readings_suppressed": 0.0,
+   "frac_cell_windows_suppressed": 0.0,
+   "nowcast_coverage": 0.888836955675002,
+   "nowcast_n_stations": 8,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "de-filderstadt",
+   "res": 7,
+   "k_min": 3,
+   "cell_area_km2_h3avg": 5.161293359717191,
+   "frac_readings_suppressed": 0.572488104377026,
+   "frac_cell_windows_suppressed": 0.8038159774642247,
+   "nowcast_coverage": 0.4743320090363792,
+   "nowcast_n_stations": 6,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "de-filderstadt",
+   "res": 7,
+   "k_min": 5,
+   "cell_area_km2_h3avg": 5.161293359717191,
+   "frac_readings_suppressed": 0.8448987887462244,
+   "frac_cell_windows_suppressed": 0.9523779379647876,
+   "nowcast_coverage": 0.2922801277557061,
+   "nowcast_n_stations": 3,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "de-filderstadt",
+   "res": 7,
+   "k_min": 10,
+   "cell_area_km2_h3avg": 5.161293359717191,
+   "frac_readings_suppressed": 0.988645745715474,
+   "frac_cell_windows_suppressed": 0.9979735762588228,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "de-filderstadt",
+   "res": 8,
+   "k_min": 1,
+   "cell_area_km2_h3avg": 0.7373275975944177,
+   "frac_readings_suppressed": 0.0,
+   "frac_cell_windows_suppressed": 0.0,
+   "nowcast_coverage": 0.4898340733816312,
+   "nowcast_n_stations": 6,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "de-filderstadt",
+   "res": 8,
+   "k_min": 3,
+   "cell_area_km2_h3avg": 0.7373275975944177,
+   "frac_readings_suppressed": 0.9411526316884948,
+   "frac_cell_windows_suppressed": 0.9783198502507082,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "de-filderstadt",
+   "res": 8,
+   "k_min": 5,
+   "cell_area_km2_h3avg": 0.7373275975944177,
+   "frac_readings_suppressed": 1.0,
+   "frac_cell_windows_suppressed": 1.0,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "de-filderstadt",
+   "res": 8,
+   "k_min": 10,
+   "cell_area_km2_h3avg": 0.7373275975944177,
+   "frac_readings_suppressed": 1.0,
+   "frac_cell_windows_suppressed": 1.0,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "de-filderstadt",
+   "res": 9,
+   "k_min": 1,
+   "cell_area_km2_h3avg": 0.1053325134272067,
+   "frac_readings_suppressed": 0.0,
+   "frac_cell_windows_suppressed": 0.0,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "de-filderstadt",
+   "res": 9,
+   "k_min": 3,
+   "cell_area_km2_h3avg": 0.1053325134272067,
+   "frac_readings_suppressed": 0.9979810396482676,
+   "frac_cell_windows_suppressed": 0.9992926939011684,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "de-filderstadt",
+   "res": 9,
+   "k_min": 5,
+   "cell_area_km2_h3avg": 0.1053325134272067,
+   "frac_readings_suppressed": 1.0,
+   "frac_cell_windows_suppressed": 1.0,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "de-filderstadt",
+   "res": 9,
+   "k_min": 10,
+   "cell_area_km2_h3avg": 0.1053325134272067,
+   "frac_readings_suppressed": 1.0,
+   "frac_cell_windows_suppressed": 1.0,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 12837
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 7,
+   "k_min": 1,
+   "cell_area_km2_h3avg": 5.161293359717191,
+   "frac_readings_suppressed": 0.0,
+   "frac_cell_windows_suppressed": 0.0,
+   "nowcast_coverage": 0.7477031802120141,
+   "nowcast_n_stations": 3,
+   "nowcast_station_hours_ref": 5660
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 7,
+   "k_min": 3,
+   "cell_area_km2_h3avg": 5.161293359717191,
+   "frac_readings_suppressed": 0.4617829484944438,
+   "frac_cell_windows_suppressed": 0.8036717258106848,
+   "nowcast_coverage": 0.5010600706713781,
+   "nowcast_n_stations": 2,
+   "nowcast_station_hours_ref": 5660
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 7,
+   "k_min": 5,
+   "cell_area_km2_h3avg": 5.161293359717191,
+   "frac_readings_suppressed": 0.641207519588943,
+   "frac_cell_windows_suppressed": 0.9168779922710036,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 5660
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 7,
+   "k_min": 10,
+   "cell_area_km2_h3avg": 5.161293359717191,
+   "frac_readings_suppressed": 0.8111717699602093,
+   "frac_cell_windows_suppressed": 0.976150525372648,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 5660
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 8,
+   "k_min": 1,
+   "cell_area_km2_h3avg": 0.7373275975944177,
+   "frac_readings_suppressed": 0.0,
+   "frac_cell_windows_suppressed": 0.0,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 5660
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 8,
+   "k_min": 3,
+   "cell_area_km2_h3avg": 0.7373275975944177,
+   "frac_readings_suppressed": 0.7637217037010683,
+   "frac_cell_windows_suppressed": 0.9320017091041446,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 5660
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 8,
+   "k_min": 5,
+   "cell_area_km2_h3avg": 0.7373275975944177,
+   "frac_readings_suppressed": 0.8768124631314109,
+   "frac_cell_windows_suppressed": 0.981309996676742,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 5660
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 8,
+   "k_min": 10,
+   "cell_area_km2_h3avg": 0.7373275975944177,
+   "frac_readings_suppressed": 0.9164638482483384,
+   "frac_cell_windows_suppressed": 0.9891440236742574,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 5660
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 9,
+   "k_min": 1,
+   "cell_area_km2_h3avg": 0.1053325134272067,
+   "frac_readings_suppressed": 0.0,
+   "frac_cell_windows_suppressed": 0.0,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 5660
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 9,
+   "k_min": 3,
+   "cell_area_km2_h3avg": 0.1053325134272067,
+   "frac_readings_suppressed": 0.9514764346300976,
+   "frac_cell_windows_suppressed": 0.9896148006659552,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 5660
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 9,
+   "k_min": 5,
+   "cell_area_km2_h3avg": 0.1053325134272067,
+   "frac_readings_suppressed": 0.9683919519191873,
+   "frac_cell_windows_suppressed": 0.9948981526469088,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 5660
+  },
+  {
+   "region": "nl-hilversum-j-gerardtsweg",
+   "res": 9,
+   "k_min": 10,
+   "cell_area_km2_h3avg": 0.1053325134272067,
+   "frac_readings_suppressed": 1.0,
+   "frac_cell_windows_suppressed": 1.0,
+   "nowcast_coverage": 0.0,
+   "nowcast_n_stations": 0,
+   "nowcast_station_hours_ref": 5660
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+Path (C2 / C3 backend),"Busy share of the 600 s window, mean (max window), Filderstadt",Hilversum
+CL-native,0.01003 (0.0117),0.00805 (0.009599)
+UH-EVM-L2,0.04876 (0.05687),0.03941 (0.04706)
+PQ-native-P3,0.00445 (0.005171),0.003561 (0.004217)
+PQ-native-R0,0.7574 (0.8836),0.6 (0.7165)
+PQ-native-PK,0.178 (0.2076),0.1414 (0.1687)

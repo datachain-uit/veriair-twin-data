@@ -1,0 +1,4 @@
+Region id,Country,Centre (EEA station id),Radius (km),Sources,Use
+de-filderstadt,DE,DEBW042,25,sensor.community+eea,"main region (accuracy, attacks, privacy, cost)"
+nl-hilversum-j-gerardtsweg,NL,NL00547,25,sensor.community+eea,"main region (accuracy, attacks, privacy, cost)"
+vn-hcmc,VN,city centre,25,openaq,costed deployment scenario only

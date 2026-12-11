@@ -1,0 +1,21 @@
+Region,Truth,Attacker share,P2 alert F1,P1,P1QC
+Filderstadt (DE),cleanmed,0 (no attack),0.659,0.445,0.481
+Filderstadt (DE),cleanmed,0.1,0.49,0.357,0.373
+Filderstadt (DE),cleanmed,0.2,0.327,0.282,0.29
+Filderstadt (DE),cleanmed,0.3,0.238,0.216,0.22
+Filderstadt (DE),cleanmed,0.4,0.175,0.169,0.172
+Filderstadt (DE),ref,0 (no attack),0.414,0.376,0.405
+Filderstadt (DE),ref,0.1,0.488,0.396,0.418
+Filderstadt (DE),ref,0.2,0.451,0.354,0.374
+Filderstadt (DE),ref,0.3,0.431,0.356,0.371
+Filderstadt (DE),ref,0.4,0.266,0.244,0.248
+Hilversum (NL),cleanmed,0 (no attack),0.48,0.38,0.39
+Hilversum (NL),cleanmed,0.1,0.41,0.317,0.324
+Hilversum (NL),cleanmed,0.2,0.312,0.269,0.274
+Hilversum (NL),cleanmed,0.3,0.237,0.23,0.233
+Hilversum (NL),cleanmed,0.4,0.172,0.178,0.18
+Hilversum (NL),ref,0 (no attack),0.451,0.451,0.451
+Hilversum (NL),ref,0.1,0.451,0.456,0.446
+Hilversum (NL),ref,0.2,0.464,0.469,0.456
+Hilversum (NL),ref,0.3,0.419,0.434,0.417
+Hilversum (NL),ref,0.4,0.351,0.363,0.345

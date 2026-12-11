@@ -1,0 +1,13 @@
+Tool,Version
+circom,2.2.3
+snarkjs,0.7.6
+rapidsnark commit,2921b0eb33369f4d329a6902e97959246b802e6c
+nargo,1.0.0
+bb,6.0.0
+provekit commit,00cbd7daba13e6ee1ee05d0b4a096a9ea0427ac4
+plonky3 revision,0d803737b681774186cd283b1fd2d8e493655c82
+r0vm,3.1.0
+liboqs,0.16.0
+rust,1.100.0
+node,26.13.1
+python,3.12.16

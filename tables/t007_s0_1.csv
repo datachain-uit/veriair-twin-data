@@ -1,0 +1,8 @@
+Model code,Model
+none,no forecast: nowcast rows
+persistence,"alert when the last hour with data reaches the threshold (circuit C3-persistence, code c3p)"
+rule,"alert when the 24-hour mean of the verified aggregates reaches the threshold (circuit C3-rule, code c3r)"
+ar,"AR(24), quantised (circuit C3-AR, code c3a)"
+gru,"GRU with 16 hidden units, quantisation-aware training, integer export (circuit C3-GRU, code c3g)"
+lgbm,"LightGBM, not provable, accuracy reference"
+tsfm,"time-series foundation model Chronos-Bolt, amazon/chronos-bolt-small revision 772f3d2, zero-shot, package chronos-forecasting 2.3.2, not provable, accuracy reference"

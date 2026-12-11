@@ -1,0 +1,17 @@
+Region,Component,"Plonky3 path minus classical, same venue (USD per sensor-month; ratio for total ratio)",Low to high
+Filderstadt (DE),device usd,-0.00373,-0.00245 to -0.004954
+Filderstadt (DE),proving c2_usd,-0.03745,-0.01873 to -0.05618
+Filderstadt (DE),proving c3_usd,-0.01873,-0.009366 to -0.0281
+Filderstadt (DE),proving verify_sig_usd,0.007032,0.003516 to 0.01055
+Filderstadt (DE),settlement usd,0.0008603,0.0004301 to 0.00129
+Filderstadt (DE),storage usd,0.05083,0.02541 to 0.07624
+Filderstadt (DE),total usd,-0.001199,-0.001185 to -0.001158
+Filderstadt (DE),total ratio,0.9888,0.9781 to 0.9927
+Hilversum (NL),device usd,-0.003203,-0.002104 to -0.004254
+Hilversum (NL),proving c2_usd,-0.02892,-0.01446 to -0.04339
+Hilversum (NL),proving c3_usd,-0.01406,-0.007029 to -0.02109
+Hilversum (NL),proving verify_sig_usd,0.006038,0.003019 to 0.009057
+Hilversum (NL),settlement usd,0.0006452,0.0003226 to 0.0009678
+Hilversum (NL),storage usd,0.03817,0.01908 to 0.05725
+Hilversum (NL),total usd,-0.001335,-0.00117 to -0.001453
+Hilversum (NL),total ratio,0.9837,0.9718 to 0.9881

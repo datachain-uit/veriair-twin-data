@@ -1,0 +1,73 @@
+Region,Post-quantum path,Storage tier,Proofs kept (months),Post-quantum USD per sensor-month,Classical USD per sensor-month,Ratio,Break-even retention (months)
+Filderstadt (DE),PQ-native-P3,standard object storage (S3 Standard),1,0.05885,0.1066,0.552,12.3
+Filderstadt (DE),PQ-native-P3,standard object storage (S3 Standard),6,0.08009,0.1067,0.751,12.3
+Filderstadt (DE),PQ-native-P3,standard object storage (S3 Standard),12,0.1056,0.1068,0.989,12.3
+Filderstadt (DE),PQ-native-P3,standard object storage (S3 Standard),24,0.1565,0.1069,1.46,12.3
+Filderstadt (DE),PQ-native-P3,standard object storage (S3 Standard),60,0.3094,0.1073,2.88,12.3
+Filderstadt (DE),PQ-native-P3,standard object storage (S3 Standard),120,0.5643,0.108,5.22,12.3
+Filderstadt (DE),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",1,0.0557,0.1066,0.522,285
+Filderstadt (DE),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",6,0.0557,0.1066,0.522,285
+Filderstadt (DE),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",12,0.0568,0.1066,0.533,285
+Filderstadt (DE),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",24,0.05899,0.1066,0.553,285
+Filderstadt (DE),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",60,0.06557,0.1067,0.615,285
+Filderstadt (DE),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",120,0.07654,0.1067,0.717,285
+Filderstadt (DE),PQ-native-P3,"hybrid (last month standard, older proofs archive)",1,0.05885,0.1066,0.552,263
+Filderstadt (DE),PQ-native-P3,"hybrid (last month standard, older proofs archive)",6,0.05995,0.1066,0.562,263
+Filderstadt (DE),PQ-native-P3,"hybrid (last month standard, older proofs archive)",12,0.06086,0.1066,0.571,263
+Filderstadt (DE),PQ-native-P3,"hybrid (last month standard, older proofs archive)",24,0.06306,0.1067,0.591,263
+Filderstadt (DE),PQ-native-P3,"hybrid (last month standard, older proofs archive)",60,0.06964,0.1067,0.653,263
+Filderstadt (DE),PQ-native-P3,"hybrid (last month standard, older proofs archive)",120,0.08061,0.1067,0.755,263
+Filderstadt (DE),PQ-native-P3-p100,standard object storage (S3 Standard),1,0.07961,0.1066,0.747,4.95
+Filderstadt (DE),PQ-native-P3-p100,standard object storage (S3 Standard),6,0.1139,0.1067,1.07,4.95
+Filderstadt (DE),PQ-native-P3-p100,standard object storage (S3 Standard),12,0.1549,0.1068,1.45,4.95
+Filderstadt (DE),PQ-native-P3-p100,standard object storage (S3 Standard),24,0.2371,0.1069,2.22,4.95
+Filderstadt (DE),PQ-native-P3-p100,standard object storage (S3 Standard),60,0.4837,0.1073,4.51,4.95
+Filderstadt (DE),PQ-native-P3-p100,standard object storage (S3 Standard),120,0.8946,0.108,8.28,4.95
+Filderstadt (DE),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",1,0.07453,0.1066,0.699,115
+Filderstadt (DE),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",6,0.07453,0.1066,0.699,115
+Filderstadt (DE),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",12,0.0763,0.1066,0.716,115
+Filderstadt (DE),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",24,0.07984,0.1066,0.749,115
+Filderstadt (DE),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",60,0.09045,0.1067,0.848,115
+Filderstadt (DE),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",120,0.1081,0.1067,1.01,115
+Filderstadt (DE),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",1,0.07961,0.1066,0.747,92.8
+Filderstadt (DE),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",6,0.08138,0.1066,0.763,92.8
+Filderstadt (DE),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",12,0.08285,0.1066,0.777,92.8
+Filderstadt (DE),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",24,0.08639,0.1067,0.81,92.8
+Filderstadt (DE),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",60,0.097,0.1067,0.909,92.8
+Filderstadt (DE),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",120,0.1147,0.1067,1.07,92.8
+Hilversum (NL),PQ-native-P3,standard object storage (S3 Standard),1,0.04555,0.08187,0.556,12.4
+Hilversum (NL),PQ-native-P3,standard object storage (S3 Standard),6,0.0615,0.08191,0.751,12.4
+Hilversum (NL),PQ-native-P3,standard object storage (S3 Standard),12,0.08063,0.08197,0.984,12.4
+Hilversum (NL),PQ-native-P3,standard object storage (S3 Standard),24,0.1189,0.08207,1.45,12.4
+Hilversum (NL),PQ-native-P3,standard object storage (S3 Standard),60,0.2337,0.08239,2.84,12.4
+Hilversum (NL),PQ-native-P3,standard object storage (S3 Standard),120,0.4251,0.08292,5.13,12.4
+Hilversum (NL),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",1,0.04318,0.08186,0.527,289
+Hilversum (NL),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",6,0.04318,0.08186,0.527,289
+Hilversum (NL),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",12,0.04401,0.08186,0.538,289
+Hilversum (NL),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",24,0.04566,0.08187,0.558,289
+Hilversum (NL),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",60,0.0506,0.08188,0.618,289
+Hilversum (NL),PQ-native-P3,"archive (S3 Glacier Deep Archive, billed at least 6 months)",120,0.05883,0.08191,0.718,289
+Hilversum (NL),PQ-native-P3,"hybrid (last month standard, older proofs archive)",1,0.04555,0.08187,0.556,266
+Hilversum (NL),PQ-native-P3,"hybrid (last month standard, older proofs archive)",6,0.04637,0.08187,0.566,266
+Hilversum (NL),PQ-native-P3,"hybrid (last month standard, older proofs archive)",12,0.04706,0.08187,0.575,266
+Hilversum (NL),PQ-native-P3,"hybrid (last month standard, older proofs archive)",24,0.04871,0.08188,0.595,266
+Hilversum (NL),PQ-native-P3,"hybrid (last month standard, older proofs archive)",60,0.05365,0.08189,0.655,266
+Hilversum (NL),PQ-native-P3,"hybrid (last month standard, older proofs archive)",120,0.06189,0.08192,0.755,266
+Hilversum (NL),PQ-native-P3-p100,standard object storage (S3 Standard),1,0.06123,0.08187,0.748,5.02
+Hilversum (NL),PQ-native-P3-p100,standard object storage (S3 Standard),6,0.08694,0.08191,1.06,5.02
+Hilversum (NL),PQ-native-P3-p100,standard object storage (S3 Standard),12,0.1178,0.08197,1.44,5.02
+Hilversum (NL),PQ-native-P3-p100,standard object storage (S3 Standard),24,0.1795,0.08207,2.19,5.02
+Hilversum (NL),PQ-native-P3-p100,standard object storage (S3 Standard),60,0.3646,0.08239,4.43,5.02
+Hilversum (NL),PQ-native-P3-p100,standard object storage (S3 Standard),120,0.6732,0.08292,8.12,5.02
+Hilversum (NL),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",1,0.05741,0.08186,0.701,117
+Hilversum (NL),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",6,0.05741,0.08186,0.701,117
+Hilversum (NL),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",12,0.05874,0.08186,0.718,117
+Hilversum (NL),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",24,0.06139,0.08187,0.75,117
+Hilversum (NL),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",60,0.06936,0.08188,0.847,117
+Hilversum (NL),PQ-native-P3-p100,"archive (S3 Glacier Deep Archive, billed at least 6 months)",120,0.08264,0.08191,1.01,117
+Hilversum (NL),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",1,0.06123,0.08187,0.748,94.4
+Hilversum (NL),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",6,0.06255,0.08187,0.764,94.4
+Hilversum (NL),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",12,0.06366,0.08187,0.777,94.4
+Hilversum (NL),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",24,0.06632,0.08188,0.81,94.4
+Hilversum (NL),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",60,0.07429,0.08189,0.907,94.4
+Hilversum (NL),PQ-native-P3-p100,"hybrid (last month standard, older proofs archive)",120,0.08757,0.08192,1.07,94.4

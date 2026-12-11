@@ -1,0 +1,8 @@
+Backend,C1 proof size (bytes),Client proof volume sent per fully active sensor-month (MB)
+Groth16 (rapidsnark),256,1.106
+"UltraHonk (bb, EVM target)","8,384",36.22
+Plonky3 (zero knowledge),"101,810",439.8
+Plonky3 without zero knowledge (reference),"52,276",225.8
+ProveKit (Poseidon),"571,513","2,469"
+ProveKit (Poseidon2),"571,625","2,469"
+"RISC Zero 3.1 (CPU, succinct receipt)","223,610",966

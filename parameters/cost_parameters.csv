@@ -1,0 +1,59 @@
+section,parameter,value,source
+deployment,n_sensors,397," (n_sensors, res 7, split all): every Sensor.Community PM sensor of the region"
+deployment,n_cells,31.714,": mean number of published H3 res-7 cells (k_min = 3) per 10-minute window over the 52,560 windows of 11/2025-10/2026"
+deployment,window_s,600,
+deployment,days_per_month,30,
+deployment,alerts_per_cell_per_day,24,scenario: one C3-rule alert proof per published cell per hour (E9 brief 2026-11-19; 4.1 C3 over K = 144 windows)
+deployment,registry_updates_per_month,30,scenario: one registrar root update per day (set_registry_root); not a measurement
+energy,electricity_price,3183.89,"S1: EVN retail tariff from 2026-11-01 (MOIT 2892/QD-BCT, EVN 1305/QD-EVN), other business <= 1 kV, TOU-weighted 24/7 mean; range off-peak..peak; excl. VAT"
+energy,electricity_price_range,"[1880, 5313]","S1: EVN retail tariff from 2026-11-01 (MOIT 2892/QD-BCT, EVN 1305/QD-EVN), other business <= 1 kV, TOU-weighted 24/7 mean; range off-peak..peak; excl. VAT"
+energy,electricity_currency,VND,
+energy,household_price_vnd,2894,
+energy,household_price_vnd_range,"[1901, 3844]",
+energy,eu_household_eur_per_kwh,0.2832,
+energy,eu_household_eur_per_kwh_range,"[0.2832, 0.2896]",
+energy,eu_nonhousehold_eur_per_kwh,0.18,
+energy,eu_nonhousehold_eur_per_kwh_range,"[0.18, 0.1837]",
+energy,vnd_per_usd,25652,"S3: State Bank of Vietnam central rate 25,652 VND/USD on 2026-11-17 (Vietcombank buy 25,540 / sell 25,950)"
+energy,usd_per_eur,1.0968,S4: ECB euro reference rate 1.0968 USD per EUR on 2026-11-18
+energy,gpu_energy_column,energy_gpu_j,
+energy,include_cpu_energy,False,
+hardware,gpu_price_usd,13250,
+hardware,gpu_price_usd_range,"[8565, 13250]",
+hardware,gpu_lifetime_months,60,
+hardware,gpu_allocation,time_share,
+hardware,server_core_hour_usd,0.096,
+hardware,server_core_hour_usd_range,"[0.048, 0.144]",
+gpu_rental,gpu_instance_usd_per_hour,3.36312,
+gpu_rental,gpu_instance_usd_per_hour_range,"[2.69, 3.36312]",
+hcmc,area_km2,6772.59,
+hcmc,population,14002598,
+hcmc,n_reference_stations,7,"S18: VietnamPlus 2026-10-13, HCMC air quality plan 2026-2030: VN_AQI of 1 Jan - 13 Dec 2025 from 7 automatic continuous stations"
+hcmc,sensor_levels,"[1000, 10000, 100000]","scenario: three levels (10^3, 10^4, 10^5 citizen sensors); not a measurement and not a city plan"
+hcmc,template_regions,"[""de-filderstadt"", ""nl-hilversum-j-gerardtsweg""]",
+storage_tiers,retention_months,"[1, 6, 12, 24, 60, 120]",
+storage_tiers,archive_usd_per_gb_month,0.00099,
+storage_tiers,archive_min_months,6,
+storage_tiers,hot_months,1,
+evm,gas_price_gwei,0.848,
+evm,gas_price_gwei_range,"[0.111, 8.169]",
+evm,eth_usd,1801.77,"S7: CoinGecko 2026-11-19 (1,801.77 USD); range = daily closes 2026-10-31..2026-11-18"
+evm,eth_usd_range,"[1768.45, 2423.08]","S7: CoinGecko 2026-11-19 (1,801.77 USD); range = daily closes 2026-10-31..2026-11-18"
+l2,l2_gas_price_gwei,0.005,
+l2,l2_gas_price_gwei_range,"[0.005, 0.005]",
+l2,op_base_fee_scalar,5227,
+l2,op_blob_base_fee_scalar,1014213,
+l2,blob_reserve_ratio,0.0625,
+l2,l2_data_cost_usd_per_byte,2.2463e-07,
+pq_native,n_consortium_nodes,4,"scenario: 2.2, Hyperledger Besu QBFT with 4 validators (city, universities, NGOs)"
+pq_native,node_cpu_cost_usd_per_core_hour,0.096,
+pq_native,storage_usd_per_gb_month,0.023,
+pq_native,storage_usd_per_gb_month_range,"[0.0115, 0.0345]",
+pq_native,retention_months,12,
+pq_native,sig_verify_cores,N0C1,
+sensitivity,delta,0.5,
+compare,evm,"[{""pattern"": ""^risc0-.*-groth16$"", ""gas_backend"": """"}, {""pattern"": ""^groth16"", ""gas_backend"": ""groth16-snarkjs""}, {""pattern"": ""^ultrahonk"", ""gas_backend"": ""ultrahonk-bb""}]",
+transfer,egress_usd_per_gb,0.09,
+transfer,fixed_broadband_usd_per_gb,0.0,
+transfer,mobile_vnd_per_gb,"[625.0, 833.3333333333, 1333.3333333333]",
+transfer,copies,4,

@@ -1,0 +1,14 @@
+Panel,Operation,Backend or scheme,Gas,Calldata or proof bytes
+a,submit_aggregate,groth16-snarkjs,"334,982",256
+a,submit_aggregate,ultrahonk-bb,"4,503,658","11,072"
+a,submit_alert_rule,groth16-snarkjs,"303,279",256
+a,submit_alert_rule,ultrahonk-bb,"4,086,943","9,536"
+a,submit_alert_model,groth16-snarkjs,"335,257",256
+a,submit_alert_model,ultrahonk-bb,"4,099,006","9,536"
+b,"Groth16 verifier (C2, B = 1024)",groth16-rapidsnark,"248,745",
+b,"UltraHonk verifier (C2, B = 1024)",ultrahonk-bb-evm,"4,244,710",
+b,RISC Zero Groth16 verifier (seal 260 B),risc0-3.1.0-cpu,"229,467",
+b,"ecrecover (secp256k1, precompile)",sig,"3,400",
+b,P-256 (EIP-7951 precompile),sig,"7,306",
+b,"Falcon-512 (Solidity, PQ)",sig_pq,"3,839,643",
+b,"ML-DSA-44 (Solidity, PQ)",sig_pq,"8,128,360",

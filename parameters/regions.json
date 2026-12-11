@@ -1,0 +1,722 @@
+{
+ "criteria": {
+  "diversify_country": true,
+  "min_hourly_coverage": 0.7,
+  "min_ref": 3,
+  "min_sensors": 200,
+  "pm_types": [
+   "sds011",
+   "sps30",
+   "pms1003",
+   "pms3003",
+   "pms5003",
+   "pms6003",
+   "pms7003",
+   "hpm",
+   "sen5x"
+  ],
+  "prefer_country": "DE",
+  "radius_km": 25.0,
+  "ranking": [
+   "score desc",
+   "n_ref_active desc",
+   "station_id asc"
+  ],
+  "score": "sum over active sensors of (days with a file in the study window / days)"
+ },
+ "regions": [
+  {
+   "bbox": {
+    "max_lat": 48.902098,
+    "max_lon": 9.569517,
+    "min_lat": 48.452942,
+    "min_lon": 8.889283
+   },
+   "centre": {
+    "lat": 48.67752,
+    "lon": 9.2294,
+    "station_id": "DEBW042"
+   },
+   "country": "DE",
+   "h3_avg_cell_area_km2": {
+    "7": 5.161293359717191,
+    "8": 0.7373275975944177,
+    "9": 0.1053325134272067
+   },
+   "h3_res_candidates": [
+    7,
+    8,
+    9
+   ],
+   "metrics": {
+    "cov12_median": 1.0,
+    "n_ref_active": 9,
+    "n_sc_active": 264,
+    "score": 244.91232876712328
+   },
+   "name": "de-filderstadt",
+   "radius_km": 25.0,
+   "role": "main",
+   "stations": [
+    {
+     "area": "urban",
+     "lat": 48.8088,
+     "lon": 9.22974,
+     "name": "\"Stuttgart Bad Cannstatt\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW013_00005_200",
+       "SPO-DEBW013_00005_210",
+       "SPO.DE_DEBW013_PM1_dataGroup1",
+       "SPO.DE_DEBW013_PM1_dataGroup2"
+      ],
+      "PM2.5": [
+       "SPO-DEBW013_06001_510",
+       "SPO.DE_DEBW013_PM2_dataGroup1",
+       "SPO.DE_DEBW013_PM2_dataGroup2"
+      ]
+     },
+     "station_id": "DEBW013",
+     "type": "background"
+    },
+    {
+     "area": "suburban",
+     "lat": 48.89923,
+     "lon": 9.17279,
+     "name": "\"Ludwigsburg\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW024_00005_100",
+       "SPO-DEBW024_00005_110",
+       "SPO.DE_DEBW024_PM1_dataGroup1",
+       "SPO.DE_DEBW024_PM1_dataGroup2"
+      ],
+      "PM2.5": [
+       "SPO.DE_DEBW024_PM2_dataGroup1"
+      ]
+     },
+     "station_id": "DEBW024",
+     "type": "background"
+    },
+    {
+     "area": "urban",
+     "lat": 48.48889,
+     "lon": 9.20732,
+     "name": "\"Reutlingen\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW027_00005_100",
+       "SPO-DEBW027_00005_110",
+       "SPO.DE_DEBW027_PM1_dataGroup1",
+       "SPO.DE_DEBW027_PM1_dataGroup2"
+      ],
+      "PM2.5": [
+       "SPO.DE_DEBW027_PM2_dataGroup1",
+       "SPO.DE_DEBW027_PM2_dataGroup2"
+      ]
+     },
+     "station_id": "DEBW027",
+     "type": "background"
+    },
+    {
+     "area": "suburban",
+     "lat": 48.67807,
+     "lon": 9.22777,
+     "name": "\"Bernhausen\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW042_00005_100",
+       "SPO-DEBW042_00005_110",
+       "SPO.DE_DEBW042_PM1_dataGroup1",
+       "SPO.DE_DEBW042_PM1_dataGroup2"
+      ],
+      "PM2.5": [
+       "SPO.DE_DEBW042_PM2_dataGroup1"
+      ]
+     },
+     "station_id": "DEBW042",
+     "type": "background"
+    },
+    {
+     "area": "urban",
+     "lat": 48.78313,
+     "lon": 9.18077,
+     "name": "\"Stuttgart_Arnulf-Klett-Platz\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW099_00005_150",
+       "SPO.DE_DEBW099_PM1_dataGroup1",
+       "SPO.DE_DEBW099_PM1_dataGroup2"
+      ],
+      "PM2.5": [
+       "SPO-DEBW099_06001_510",
+       "SPO.DE_DEBW099_PM2_dataGroup1",
+       "SPO.DE_DEBW099_PM2_dataGroup2"
+      ]
+     },
+     "station_id": "DEBW099",
+     "type": "traffic"
+    },
+    {
+     "area": "suburban",
+     "lat": 48.5077,
+     "lon": 9.05118,
+     "name": "\"Tübingen\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW107_00005_150",
+       "SPO-DEBW107_00005_160",
+       "SPO.DE_DEBW107_PM1_dataGroup1",
+       "SPO.DE_DEBW107_PM1_dataGroup2"
+      ],
+      "PM2.5": [
+       "SPO-DEBW107_06001_100",
+       "SPO.DE_DEBW107_PM2_dataGroup1",
+       "SPO.DE_DEBW107_PM2_dataGroup2"
+      ]
+     },
+     "station_id": "DEBW107",
+     "type": "background"
+    },
+    {
+     "area": "suburban",
+     "lat": 48.64561,
+     "lon": 8.90444,
+     "name": "\"Gaertringen\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW112_00005_510",
+       "SPO-DEBW112_00005_888",
+       "SPO.DE_DEBW112_PM1_dataGroup1",
+       "SPO.DE_DEBW112_PM1_dataGroup2"
+      ],
+      "PM2.5": [
+       "SPO.DE_DEBW112_PM2_dataGroup1"
+      ]
+     },
+     "station_id": "DEBW112",
+     "type": "background"
+    },
+    {
+     "area": "urban",
+     "lat": 48.76866,
+     "lon": 9.18454,
+     "name": "\"Stuttgart Hohenheimer Straße (S)\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW116_00005_510",
+       "SPO.DE_DEBW116_PM1_dataGroup2"
+      ],
+      "PM2.5": [
+       "SPO.DE_DEBW116_PM2_dataGroup2"
+      ]
+     },
+     "station_id": "DEBW116",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 48.88919,
+     "lon": 9.1897,
+     "name": "\"Ludwigsburg Friedrichstraße (S)\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW117_00005_510"
+      ]
+     },
+     "station_id": "DEBW117",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 48.78825,
+     "lon": 9.19139,
+     "name": "\"Stuttgart Am Neckartor (S)\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW118_00005_500",
+       "SPO.DE_DEBW118_PM1_dataGroup1",
+       "SPO.DE_DEBW118_PM1_dataGroup2"
+      ],
+      "PM2.5": [
+       "SPO-DEBW118_06001_100",
+       "SPO.DE_DEBW118_PM2_dataGroup1",
+       "SPO.DE_DEBW118_PM2_dataGroup2"
+      ]
+     },
+     "station_id": "DEBW118",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 48.80158,
+     "lon": 9.01675,
+     "name": "\"Leonberg Grabenstraße (S)\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW120_00005_510"
+      ]
+     },
+     "station_id": "DEBW120",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 48.80891,
+     "lon": 9.22991,
+     "name": "\"Stuttgart Waiblinger Straße\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW134_00005_510"
+      ]
+     },
+     "station_id": "DEBW134",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 48.52023,
+     "lon": 9.05802,
+     "name": "\"Tübingen Mühlstraße (S)\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW136_00005_510",
+       "SPO.DE_DEBW136_PM1_dataGroup1",
+       "SPO.DE_DEBW136_PM1_dataGroup2"
+      ],
+      "PM2.5": [
+       "SPO.DE_DEBW136_PM2_dataGroup1"
+      ]
+     },
+     "station_id": "DEBW136",
+     "type": "traffic"
+    },
+    {
+     "area": "rural",
+     "lat": 48.52636,
+     "lon": 8.97945,
+     "name": "\"Tübingen-Unterjesingen Jesinger Hauptstraße (S)\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW137_00005_510"
+      ]
+     },
+     "station_id": "DEBW137",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 48.48935,
+     "lon": 9.21074,
+     "name": "\"Reutlingen Lederstraße Ost (S)\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW147_00005_100",
+       "SPO.DE_DEBW147_PM1_dataGroup1",
+       "SPO.DE_DEBW147_PM1_dataGroup2"
+      ],
+      "PM2.5": [
+       "SPO-DEBW147_06001_100",
+       "SPO.DE_DEBW147_PM2_dataGroup1",
+       "SPO.DE_DEBW147_PM2_dataGroup2"
+      ]
+     },
+     "station_id": "DEBW147",
+     "type": "traffic"
+    },
+    {
+     "area": "suburban",
+     "lat": 48.81344,
+     "lon": 9.26071,
+     "name": "\"Fellbach Höhenstraße\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-DEBW196_00005_100"
+      ]
+     },
+     "station_id": "DEBW196",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 48.8982,
+     "lon": 9.19373,
+     "name": "Ludwigsburg Schlossstraße",
+     "sampling_points": {
+      "PM10": [
+       "SPO.DE_DEBW241_PM1_dataGroup1"
+      ],
+      "PM2.5": [
+       "SPO.DE_DEBW241_PM2_dataGroup1"
+      ]
+     },
+     "station_id": "DEBW241",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 48.76622,
+     "lon": 9.17094,
+     "name": "Stuttgart Hauptstätter Straße",
+     "sampling_points": {
+      "PM10": [
+       "SPO.DE_DEBW249_PM1_dataGroup1"
+      ],
+      "PM2.5": [
+       "SPO.DE_DEBW249_PM2_dataGroup1"
+      ]
+     },
+     "station_id": "DEBW249",
+     "type": "traffic"
+    }
+   ]
+  },
+  {
+   "bbox": {
+    "max_lat": 52.459658,
+    "max_lon": 5.548254,
+    "min_lat": 52.010502,
+    "min_lon": 4.814846
+   },
+   "centre": {
+    "lat": 52.23508,
+    "lon": 5.18155,
+    "station_id": "NL00547"
+   },
+   "country": "NL",
+   "h3_avg_cell_area_km2": {
+    "7": 5.161293359717191,
+    "8": 0.7373275975944177,
+    "9": 0.1053325134272067
+   },
+   "h3_res_candidates": [
+    7,
+    8,
+    9
+   ],
+   "metrics": {
+    "cov12_median": 0.9876712328767123,
+    "n_ref_active": 4,
+    "n_sc_active": 232,
+    "score": 207.24931506849313
+   },
+   "name": "nl-hilversum-j-gerardtsweg",
+   "radius_km": 25.0,
+   "role": "main",
+   "stations": [
+    {
+     "area": "urban",
+     "lat": 52.35806,
+     "lon": 4.9,
+     "name": "\"Amsterdam-Stadhouderskade\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-NL00017_00005_100"
+      ],
+      "PM2.5": [
+       "SPO-NL00017_06001_100"
+      ]
+     },
+     "station_id": "NL00017",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 52.23508,
+     "lon": 5.18155,
+     "name": "\"Hilversum-J. Gerardtsweg\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-NL00547_00005_100"
+      ],
+      "PM2.5": [
+       "SPO-NL00547_06001_100"
+      ]
+     },
+     "station_id": "NL00547",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 52.25736,
+     "lon": 5.2359,
+     "name": "\"Laren-Jagerspad\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-NL00549_00005_100"
+      ]
+     },
+     "station_id": "NL00549",
+     "type": "background"
+    },
+    {
+     "area": "urban",
+     "lat": 52.10506,
+     "lon": 5.12444,
+     "name": "Utrecht-Kardinaal de Jongweg",
+     "sampling_points": {
+      "PM10": [
+       "SPO-NL00636_00005_100"
+      ],
+      "PM2.5": [
+       "SPO-NL00636_06001_100",
+       "SPO-NL00636_06001_101"
+      ]
+     },
+     "station_id": "NL00636",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 52.06889,
+     "lon": 5.12111,
+     "name": "\"Utrecht-Erzeijstraat\"",
+     "sampling_points": {
+      "PM10": [
+       "SPO-NL00639_00005_100"
+      ]
+     },
+     "station_id": "NL00639",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 52.20151,
+     "lon": 4.98737,
+     "name": "Breukelen-Snelweg",
+     "sampling_points": {
+      "PM10": [
+       "SPO-NL00641_00005_101"
+      ],
+      "PM2.5": [
+       "SPO-NL00641_06001_101"
+      ]
+     },
+     "station_id": "NL00641",
+     "type": "traffic"
+    },
+    {
+     "area": "urban",
+     "lat": 52.10133,
+     "lon": 5.12821,
+     "name": "Utrecht-Griftpark",
+     "sampling_points": {
+      "PM2.5": [
+       "SPO-NL00643_06001_101"
+      ]
+     },
+     "station_id": "NL00643",
+     "type": "background"
+    },
+    {
+     "area": "rural",
+     "lat": 52.37357,
+     "lon": 5.23926,
+     "name": "Almere-Boomgaardweg",
+     "sampling_points": {
+      "PM10": [
+       "SPO-NL49680_00005_PM10_lucht"
+      ],
+      "PM2.5": [
+       "SPO-NL49680_06001_PM2.5_lucht"
+      ]
+     },
+     "station_id": "NL49680",
+     "type": "background"
+    }
+   ]
+  },
+  {
+   "bbox": {
+    "max_lat": 11.001478,
+    "max_lon": 106.92951,
+    "min_lat": 10.552322,
+    "min_lon": 106.47229
+   },
+   "centre": {
+    "lat": 10.7769,
+    "lon": 106.7009
+   },
+   "country": "VN",
+   "h3_avg_cell_area_km2": {
+    "7": 5.161293359717191,
+    "8": 0.7373275975944177,
+    "9": 0.1053325134272067
+   },
+   "h3_res_candidates": [
+    7,
+    8,
+    9
+   ],
+   "metrics": {
+    "n_locations": 20,
+    "n_monitors": 2
+   },
+   "name": "vn-hcmc",
+   "radius_km": 25.0,
+   "role": "case_study",
+   "stations": [
+    {
+     "is_monitor": true,
+     "lat": 10.783041,
+     "lon": 106.700722,
+     "name": "US Diplomatic Post: Ho Chi Minh City",
+     "provider": "Ho Chi Minh City",
+     "station_id": "oaq2446"
+    },
+    {
+     "is_monitor": true,
+     "lat": 10.782773,
+     "lon": 106.700035,
+     "name": "US Diplomatic Post: Ho Chi Minh City",
+     "provider": "Ho Chi Minh City",
+     "station_id": "oaq7440"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.694526659,
+     "lon": 106.721235998,
+     "name": "outdoor",
+     "provider": "HabitatMap",
+     "station_id": "oaq268816"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.694870278,
+     "lon": 106.721544452,
+     "name": "outdoor2",
+     "provider": "HabitatMap",
+     "station_id": "oaq268821"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.694685455,
+     "lon": 106.721574962,
+     "name": "od3",
+     "provider": "HabitatMap",
+     "station_id": "oaq268929"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.715946249,
+     "lon": 106.729752682,
+     "name": "od5",
+     "provider": "HabitatMap",
+     "station_id": "oaq268935"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.694870278,
+     "lon": 106.721540764,
+     "name": "od6",
+     "provider": "HabitatMap",
+     "station_id": "oaq268937"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.78533,
+     "lon": 106.67029,
+     "name": "CMT8",
+     "provider": "AirGradient",
+     "station_id": "oaq3276359"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.876939,
+     "lon": 106.797617,
+     "name": "Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM, Cơ sở Linh Trung.",
+     "provider": "AirGradient",
+     "station_id": "oaq4743591"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.774491,
+     "lon": 106.661026,
+     "name": "Care Centre",
+     "provider": "AirGradient",
+     "station_id": "oaq6068138"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.761968,
+     "lon": 106.682582,
+     "name": "VNUHCMUS CAMPUS 1",
+     "provider": "AirGradient",
+     "station_id": "oaq6273386"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.844841172,
+     "lon": 106.794992387,
+     "name": "Ngoai phong",
+     "provider": "HabitatMap",
+     "station_id": "oaq6473874"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.8437064,
+     "lon": 106.7952085,
+     "name": "Lầu 2 VP ngoài nhà",
+     "provider": "HabitatMap",
+     "station_id": "oaq6475641"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.8437064,
+     "lon": 106.7952085,
+     "name": "Ngoai nha",
+     "provider": "HabitatMap",
+     "station_id": "oaq6477970"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.8437064,
+     "lon": 106.7952085,
+     "name": "Ngoai nha",
+     "provider": "HabitatMap",
+     "station_id": "oaq6477971"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.851956346,
+     "lon": 106.772126891,
+     "name": "Ngoai phong",
+     "provider": "HabitatMap",
+     "station_id": "oaq6497944"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.847022698,
+     "lon": 106.794313453,
+     "name": "2E5 nn",
+     "provider": "HabitatMap",
+     "station_id": "oaq6529522"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.846920949,
+     "lon": 106.794846542,
+     "name": "Phong nuoc nn",
+     "provider": "HabitatMap",
+     "station_id": "oaq6529523"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.846996684,
+     "lon": 106.794217564,
+     "name": "E5nn",
+     "provider": "HabitatMap",
+     "station_id": "oaq6531525"
+    },
+    {
+     "is_monitor": false,
+     "lat": 10.87691,
+     "lon": 106.79757,
+     "name": "Linh Trung (Vietnam)",
+     "provider": "AirGradient",
+     "station_id": "oaq6552005"
+    }
+   ]
+  }
+ ]
+}

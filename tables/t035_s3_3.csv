@@ -1,0 +1,5 @@
+Band variant,Recall vs EEA,False-alarm rate,F1,"MAE under Sybil, 20 copies of a +50 % stream (ug/m3)",MAE under spikes x5 with probability 0.1 (ug/m3),MAE under drift up to x2 over 30 days (ug/m3),MAE under constant 150 ug/m3 (ug/m3),(i) recall,(ii) false alarms,(iii) robustness
+P2,0,0,0,2.887,2.997,2.897,3.722,False,True,True
+P2-rho1,0.0403,0.00109,0.0772,2.875,2.928,2.88,4.76,True,True,False
+P2-K3,0,0,0,2.888,2.998,2.899,3.767,False,True,True
+P2-refband,0.0552,0.00254,0.104,2.887,2.862,2.883,5.297,True,True,False

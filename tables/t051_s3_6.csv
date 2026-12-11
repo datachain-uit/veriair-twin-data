@@ -1,0 +1,5 @@
+Region,Truth,Largest,P2-loso - P2,"nowcast MAE (ug/m3), every attack and share",Largest relative change
+Filderstadt (DE),ref,0.0248,0.004626
+Filderstadt (DE),cleanmed,0.003216,0.0004853
+Hilversum (NL),ref,0.1773,0.02288
+Hilversum (NL),cleanmed,0.006913,0.0009985

@@ -1,0 +1,10 @@
+Attack code,What the compromised sensors do
+A1_hot / A1_clean,"location spoofing after registration: claim the most polluted / cleanest cell of the training period, values unchanged"
+A2_k5 / A2_k20,Sybil: the stream gets a +50 % bias and 5 / 20 noisy copies (noise sd 0.05 relative) are posted for the same cell and window
+A3_bias,injection: value x 1.5
+A3_spike,injection: value x 5 on each reading with probability 0.1
+A3_const,injection: constant 150 ug/m3
+A4_drift,"drift: value x (1 + min(1, t / 30 days)) from the start of the test period"
+A5_ext,replay of recorded messages: the message of 7 days earlier is re-posted with its original binding
+A5_dev,replay by a compromised device: it re-proves its old values for the new window
+A6_band,adaptive attacker: every compromised sensor reports the top of its cell's public band in every window

@@ -1,0 +1,111 @@
+region,scope,system,party,item,value,unit,machine,source
+de-filderstadt,workload,both,,windows_pub,52560,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,cells_pub_mean,31.714117,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,readings_pub_mean,129.234932,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,cells_pub_max,37,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,readings_pub_max,153,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,windows_all,52560,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,cells_all_mean,162.85624,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,readings_all_mean,298.062823,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,cells_all_max,176,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,readings_all_max,328,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,max_count,12,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,tasks_n32_mean,0.0,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,workload,both,,tasks_n32_max,0,count,ws,"results/E7/k4_perwindow_de-filderstadt.csv, grid_de-filderstadt_kdist.csv"
+de-filderstadt,cell_window_mean,both,,readings n,4.074997,count,ws,workload
+de-filderstadt,cell_window_mean,AVeCQ,device,"n x ProveQual (witness + prove), one core",137.692935,s,ws,results/ws/AVQ/*_avecq_proveQual.groth16.zokrates-bellman.N0C1.csv
+de-filderstadt,cell_window_mean,AVeCQ,server,"AuthCalc(N=16) + n x (AuthValue + AuthQual) + n x ProveQual verify (witnesses incl.), each on N0C1",51.549759,s,ws,results/ws/AVQ
+de-filderstadt,cell_window_mean,AVeCQ,server,"AuthCalc(N=16) + n x (AuthValue + AuthQual) + n x ProveQual verify (witnesses incl.), each on C56",51.493413,s,ws,results/ws/AVQ
+de-filderstadt,cell_window_mean,VeriAir-Groth16,device,"n x C1 (witness + prove), one core",3.964774,s,ws,results/ws/E1
+de-filderstadt,cell_window_mean,VeriAir-Groth16,server,"C2(B=16) (witness + prove) + n x C1 verify, C56",0.470363,s,ws,results/ws/E1
+de-filderstadt,cell_window_mean,VeriAir-Plonky3,device,"n x C1 (witness + prove), one core",0.333221,s,ws,results/ws/E1
+de-filderstadt,cell_window_mean,VeriAir-Plonky3,server,"C2(B=16) (witness + prove) + n x C1 verify, C56",0.225213,s,ws,results/ws/E1
+de-filderstadt,cell_window_mean,AVeCQ,chain,"gas of one task (CSTask, osaka)",3541471.565342,gas,ws,results/AVQ/20261206-022156_avecq_gas_summary.csv
+de-filderstadt,cell_window_mean,VeriAir-Groth16,chain,gas post_batch_root (digest32) + submit_aggregate,387810.0,gas,ws,results/E3/20261120-040937_gas_settlement_summary.csv
+de-filderstadt,cell_window_mean,AVeCQ/VeriAir,chain,gas ratio,9.131976,ratio,ws,
+de-filderstadt,cell_window_max,both,,readings n,12.0,count,ws,workload
+de-filderstadt,cell_window_max,AVeCQ,device,"n x ProveQual (witness + prove), one core",405.47643,s,ws,results/ws/AVQ/*_avecq_proveQual.groth16.zokrates-bellman.N0C1.csv
+de-filderstadt,cell_window_max,AVeCQ,server,"AuthCalc(N=16) + n x (AuthValue + AuthQual) + n x ProveQual verify (witnesses incl.), each on N0C1",111.790049,s,ws,results/ws/AVQ
+de-filderstadt,cell_window_max,AVeCQ,server,"AuthCalc(N=16) + n x (AuthValue + AuthQual) + n x ProveQual verify (witnesses incl.), each on C56",111.675427,s,ws,results/ws/AVQ
+de-filderstadt,cell_window_max,VeriAir-Groth16,device,"n x C1 (witness + prove), one core",11.675418,s,ws,results/ws/E1
+de-filderstadt,cell_window_max,VeriAir-Groth16,server,"C2(B=16) (witness + prove) + n x C1 verify, C56",0.593241,s,ws,results/ws/E1
+de-filderstadt,cell_window_max,VeriAir-Plonky3,device,"n x C1 (witness + prove), one core",0.981264,s,ws,results/ws/E1
+de-filderstadt,cell_window_max,VeriAir-Plonky3,server,"C2(B=16) (witness + prove) + n x C1 verify, C56",0.509078,s,ws,results/ws/E1
+de-filderstadt,cell_window_max,AVeCQ,chain,"gas of one task (CSTask, osaka)",9158155.0,gas,ws,results/AVQ/20261206-022156_avecq_gas_summary.csv
+de-filderstadt,cell_window_max,VeriAir-Groth16,chain,gas post_batch_root (digest32) + submit_aggregate,387810.0,gas,ws,results/E3/20261120-040937_gas_settlement_summary.csv
+de-filderstadt,cell_window_max,AVeCQ/VeriAir,chain,gas ratio,23.615056,ratio,ws,
+de-filderstadt,window_mean,AVeCQ,server,core-seconds (single-core proofs),2333.857698,core-s,ws,results/ws/AVQ
+de-filderstadt,window_mean,AVeCQ,server,"wall, N0C1 proofs packed on 56 cores",41.67603,s,ws,results/ws/AVQ
+de-filderstadt,window_mean,AVeCQ,server,"share of the 600 s window, packed",0.06946,share,ws,results/ws/AVQ
+de-filderstadt,window_mean,AVeCQ,server,"wall, every proof on C56 one after another",2332.069975,s,ws,results/ws/AVQ
+de-filderstadt,window_mean,AVeCQ,server,"share of the 600 s window, C56 serial",3.886783,share,ws,results/ws/AVQ
+de-filderstadt,window_mean,VeriAir-Groth16,server,"wall, C2 on C56 one after another + every C1 verify",17.534834,s,ws,results/ws/E1
+de-filderstadt,window_mean,VeriAir-Groth16,server,share of the 600 s window,0.029225,share,ws,results/ws/E1
+de-filderstadt,window_mean,AVeCQ,device,proofs per window (one per reading),298.062823,count,ws,workload
+de-filderstadt,window_mean,AVeCQ,chain,gas of the published tasks of a window (affine fit),111886078.975378,gas,ws,results/AVQ/20261206-022156_avecq_gas_summary.csv
+de-filderstadt,window_mean,VeriAir-Groth16,chain,gas of the published cells of a window,12299051.791096,gas,ws,results/E3/20261120-040937_gas_settlement_summary.csv
+de-filderstadt,window_max,AVeCQ,server,core-seconds (single-core proofs),2648.81196,core-s,ws,results/ws/AVQ
+de-filderstadt,window_max,AVeCQ,server,"wall, N0C1 proofs packed on 56 cores",47.300214,s,ws,results/ws/AVQ
+de-filderstadt,window_max,AVeCQ,server,"share of the 600 s window, packed",0.078834,share,ws,results/ws/AVQ
+de-filderstadt,window_max,AVeCQ,server,"wall, every proof on C56 one after another",2646.710008,s,ws,results/ws/AVQ
+de-filderstadt,window_max,AVeCQ,server,"share of the 600 s window, C56 serial",4.411183,share,ws,results/ws/AVQ
+de-filderstadt,window_max,VeriAir-Groth16,server,"wall, C2 on C56 one after another + every C1 verify",20.151319,s,ws,results/ws/E1
+de-filderstadt,window_max,VeriAir-Groth16,server,share of the 600 s window,0.033586,share,ws,results/ws/E1
+de-filderstadt,window_max,AVeCQ,device,proofs per window (one per reading),328,count,ws,workload
+de-filderstadt,window_max,AVeCQ,chain,gas of the published tasks of a window (affine fit),132112588.967742,gas,ws,results/AVQ/20261206-022156_avecq_gas_summary.csv
+de-filderstadt,window_max,VeriAir-Groth16,chain,gas of the published cells of a window,14348970.0,gas,ws,results/E3/20261120-040937_gas_settlement_summary.csv
+nl-hilversum-j-gerardtsweg,workload,both,,windows_pub,52560,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,cells_pub_mean,25.117675,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,readings_pub_mean,142.716553,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,cells_pub_max,30,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,readings_pub_max,160,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,windows_all,52560,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,cells_all_mean,128.010388,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,readings_all_mean,270.131963,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,cells_all_max,136,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,readings_all_max,289,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,max_count,23,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,tasks_n32_mean,1.302359,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,workload,both,,tasks_n32_max,9,count,ws,"results/E7/k4_perwindow_nl-hilversum-j-gerardtsweg.csv, grid_nl-hilversum-j-gerardtsweg_kdist.csv"
+nl-hilversum-j-gerardtsweg,cell_window_mean,both,,readings n,5.681917,count,ws,workload
+nl-hilversum-j-gerardtsweg,cell_window_mean,AVeCQ,device,"n x ProveQual (witness + prove), one core",191.990295,s,ws,results/ws/AVQ/*_avecq_proveQual.groth16.zokrates-bellman.N0C1.csv
+nl-hilversum-j-gerardtsweg,cell_window_mean,AVeCQ,server,"AuthCalc(N=16) + n x (AuthValue + AuthQual) + n x ProveQual verify (witnesses incl.), each on N0C1",63.764435,s,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,cell_window_mean,AVeCQ,server,"AuthCalc(N=16) + n x (AuthValue + AuthQual) + n x ProveQual verify (witnesses incl.), each on C56",63.696273,s,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,cell_window_mean,VeriAir-Groth16,device,"n x C1 (witness + prove), one core",5.52823,s,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,cell_window_mean,VeriAir-Groth16,server,"C2(B=16) (witness + prove) + n x C1 verify, C56",0.495279,s,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,cell_window_mean,VeriAir-Plonky3,device,"n x C1 (witness + prove), one core",0.464622,s,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,cell_window_mean,VeriAir-Plonky3,server,"C2(B=16) (witness + prove) + n x C1 verify, C56",0.282771,s,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,cell_window_mean,AVeCQ,chain,"gas of one task (CSTask, osaka)",4680343.412063,gas,ws,results/AVQ/20261206-022156_avecq_gas_summary.csv
+nl-hilversum-j-gerardtsweg,cell_window_mean,VeriAir-Groth16,chain,gas post_batch_root (digest32) + submit_aggregate,387810.0,gas,ws,results/E3/20261120-040937_gas_settlement_summary.csv
+nl-hilversum-j-gerardtsweg,cell_window_mean,AVeCQ/VeriAir,chain,gas ratio,12.068651,ratio,ws,
+nl-hilversum-j-gerardtsweg,cell_window_max,both,,readings n,23.0,count,ws,workload
+nl-hilversum-j-gerardtsweg,cell_window_max,AVeCQ,device,"n x ProveQual (witness + prove), one core",777.163157,s,ws,results/ws/AVQ/*_avecq_proveQual.groth16.zokrates-bellman.N0C1.csv
+nl-hilversum-j-gerardtsweg,cell_window_max,AVeCQ,server,"AuthCalc(N=32) + n x (AuthValue + AuthQual) + n x ProveQual verify (witnesses incl.), each on N0C1",212.65287,s,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,cell_window_max,AVeCQ,server,"AuthCalc(N=32) + n x (AuthValue + AuthQual) + n x ProveQual verify (witnesses incl.), each on C56",212.453083,s,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,cell_window_max,VeriAir-Groth16,device,"n x C1 (witness + prove), one core",22.377885,s,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,cell_window_max,VeriAir-Groth16,server,"C2(B=32) (witness + prove) + n x C1 verify, C56",0.83583,s,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,cell_window_max,VeriAir-Plonky3,device,"n x C1 (witness + prove), one core",1.880756,s,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,cell_window_max,VeriAir-Plonky3,server,"C2(B=32) (witness + prove) + n x C1 verify, C56",0.903084,s,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,cell_window_max,AVeCQ,chain,"gas of one task (CSTask, osaka)",16954522.0,gas,ws,results/AVQ/20261206-022156_avecq_gas_summary.csv
+nl-hilversum-j-gerardtsweg,cell_window_max,VeriAir-Groth16,chain,gas post_batch_root (digest32) + submit_aggregate,387810.0,gas,ws,results/E3/20261120-040937_gas_settlement_summary.csv
+nl-hilversum-j-gerardtsweg,cell_window_max,AVeCQ/VeriAir,chain,gas ratio,43.71863,ratio,ws,
+nl-hilversum-j-gerardtsweg,window_mean,AVeCQ,server,core-seconds (single-core proofs),2151.619606,core-s,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,window_mean,AVeCQ,server,"wall, N0C1 proofs packed on 56 cores",38.421779,s,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,window_mean,AVeCQ,server,"share of the 600 s window, packed",0.064036,share,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,window_mean,AVeCQ,server,"wall, every proof on C56 one after another",2149.901381,s,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,window_mean,AVeCQ,server,"share of the 600 s window, C56 serial",3.583169,share,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,window_mean,VeriAir-Groth16,server,"wall, C2 on C56 one after another + every C1 verify",14.509638,s,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,window_mean,VeriAir-Groth16,server,share of the 600 s window,0.024183,share,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,window_mean,AVeCQ,device,proofs per window (one per reading),270.131963,count,ws,workload
+nl-hilversum-j-gerardtsweg,window_mean,AVeCQ,chain,gas of the published tasks of a window (affine fit),117240489.594387,gas,ws,results/AVQ/20261206-022156_avecq_gas_summary.csv
+nl-hilversum-j-gerardtsweg,window_mean,VeriAir-Groth16,chain,gas of the published cells of a window,9740885.556507,gas,ws,results/E3/20261120-040937_gas_settlement_summary.csv
+nl-hilversum-j-gerardtsweg,window_max,AVeCQ,server,core-seconds (single-core proofs),2522.781623,core-s,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,window_max,AVeCQ,server,"wall, N0C1 proofs packed on 56 cores",45.049672,s,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,window_max,AVeCQ,server,"share of the 600 s window, packed",0.075083,share,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,window_max,AVeCQ,server,"wall, every proof on C56 one after another",2520.774584,s,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,window_max,AVeCQ,server,"share of the 600 s window, C56 serial",4.201291,share,ws,results/ws/AVQ
+nl-hilversum-j-gerardtsweg,window_max,VeriAir-Groth16,server,"wall, C2 on C56 one after another + every C1 verify",17.344666,s,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,window_max,VeriAir-Groth16,server,share of the 600 s window,0.028908,share,ws,results/ws/E1
+nl-hilversum-j-gerardtsweg,window_max,AVeCQ,device,proofs per window (one per reading),289,count,ws,workload
+nl-hilversum-j-gerardtsweg,window_max,AVeCQ,chain,gas of the published tasks of a window (affine fit),132612586.774194,gas,ws,results/AVQ/20261206-022156_avecq_gas_summary.csv
+nl-hilversum-j-gerardtsweg,window_max,VeriAir-Groth16,chain,gas of the published cells of a window,11634300.0,gas,ws,results/E3/20261120-040937_gas_settlement_summary.csv

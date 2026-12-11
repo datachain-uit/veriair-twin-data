@@ -1,0 +1,49 @@
+Truth,Season fold,Region,Attack,Best alert model (P2),F1 gap best minus persistence
+cleanmed,djf,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",ar,0.0102
+ref,djf,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",persistence,0.0
+cleanmed,djf,Filderstadt (DE),constant 150 ug/m3,ar,0.0121
+ref,djf,Filderstadt (DE),constant 150 ug/m3,persistence,0.0
+cleanmed,djf,Filderstadt (DE),no attack,tsfm,0.0019
+ref,djf,Filderstadt (DE),no attack,persistence,0.0
+cleanmed,djf,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",ar,0.0242
+ref,djf,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",persistence,0.0
+cleanmed,djf,Hilversum (NL),constant 150 ug/m3,gru,0.0147
+ref,djf,Hilversum (NL),constant 150 ug/m3,persistence,0.0
+cleanmed,djf,Hilversum (NL),no attack,tsfm,0.0157
+ref,djf,Hilversum (NL),no attack,persistence,0.0
+cleanmed,mam,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",persistence,0.0
+ref,mam,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",persistence,0.0
+cleanmed,mam,Filderstadt (DE),constant 150 ug/m3,lgbm,0.0028
+ref,mam,Filderstadt (DE),constant 150 ug/m3,persistence,0.0
+cleanmed,mam,Filderstadt (DE),no attack,persistence,0.0
+ref,mam,Filderstadt (DE),no attack,persistence,0.0
+cleanmed,mam,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",gru,0.0274
+ref,mam,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",persistence,0.0
+cleanmed,mam,Hilversum (NL),constant 150 ug/m3,lgbm,0.0257
+ref,mam,Hilversum (NL),constant 150 ug/m3,persistence,0.0
+cleanmed,mam,Hilversum (NL),no attack,tsfm,0.0052
+ref,mam,Hilversum (NL),no attack,persistence,0.0
+cleanmed,jja,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",lgbm,0.0105
+ref,jja,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",persistence,0.0
+cleanmed,jja,Filderstadt (DE),constant 150 ug/m3,lgbm,0.002
+ref,jja,Filderstadt (DE),constant 150 ug/m3,persistence,0.0
+cleanmed,jja,Filderstadt (DE),no attack,persistence,0.0
+ref,jja,Filderstadt (DE),no attack,persistence,0.0
+cleanmed,jja,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",rule,0.0894
+ref,jja,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",ar,0.0
+cleanmed,jja,Hilversum (NL),constant 150 ug/m3,rule,0.033
+ref,jja,Hilversum (NL),constant 150 ug/m3,rule,0.0026
+cleanmed,jja,Hilversum (NL),no attack,lgbm,0.0557
+ref,jja,Hilversum (NL),no attack,ar,0.0
+cleanmed,son,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",gru,0.0169
+ref,son,Filderstadt (DE),"Sybil, 5 copies of a +50 % stream",persistence,0.0
+cleanmed,son,Filderstadt (DE),constant 150 ug/m3,ar,0.0121
+ref,son,Filderstadt (DE),constant 150 ug/m3,persistence,0.0
+cleanmed,son,Filderstadt (DE),no attack,persistence,0.0
+ref,son,Filderstadt (DE),no attack,persistence,0.0
+cleanmed,son,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",ar,0.0447
+ref,son,Hilversum (NL),"Sybil, 5 copies of a +50 % stream",persistence,0.0
+cleanmed,son,Hilversum (NL),constant 150 ug/m3,ar,0.0242
+ref,son,Hilversum (NL),constant 150 ug/m3,persistence,0.0
+cleanmed,son,Hilversum (NL),no attack,ar,0.0041
+ref,son,Hilversum (NL),no attack,persistence,0.0
