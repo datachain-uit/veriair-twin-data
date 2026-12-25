@@ -32,16 +32,16 @@ v64.at.sybil.40.de,41,"Filderstadt, C3-private, attack sybil at 40 %: percent of
 v64.at.sybil.10.nl,14,"Hilversum, C3-private, attack sybil at 10 %: percent of the raised alerts that are false",S1
 v64.at.sybil.20.nl,22,"Hilversum, C3-private, attack sybil at 20 %: percent of the raised alerts that are false",S1
 v64.at.sybil.40.nl,37,"Hilversum, C3-private, attack sybil at 40 %: percent of the raised alerts that are false",S1
-v66.at.top.10.de,60,"Filderstadt, C3-private, adaptive top incl. open band at 10 %: percent false",paper S1
+v66.at.top.10.de,60,"Filderstadt, C3-private, adaptive top incl. open band at 10 %: percent false",S1
 v66.at.top.20.de,75,"Filderstadt, C3-private, adaptive top incl. open band at 20 %: percent false",S1
 v66.at.top.40.de,85,"Filderstadt, C3-private, adaptive top incl. open band at 40 %: percent false",S1
-v66.at.top.10.nl,61,"Hilversum, C3-private, adaptive top incl. open band at 10 %: percent false",paper S1
+v66.at.top.10.nl,61,"Hilversum, C3-private, adaptive top incl. open band at 10 %: percent false",S1
 v66.at.top.20.nl,73,"Hilversum, C3-private, adaptive top incl. open band at 20 %: percent false",S1
 v66.at.top.40.nl,84,"Hilversum, C3-private, adaptive top incl. open band at 40 %: percent false",S1
-v66.at.low.10.de,16,"Filderstadt, C3-private, adaptive low incl. open band at 10 %: percent lost",paper S1
+v66.at.low.10.de,16,"Filderstadt, C3-private, adaptive low incl. open band at 10 %: percent lost",S1
 v66.at.low.20.de,38,"Filderstadt, C3-private, adaptive low incl. open band at 20 %: percent lost",S1
 v66.at.low.40.de,61,"Filderstadt, C3-private, adaptive low incl. open band at 40 %: percent lost",S1
-v66.at.low.10.nl,25,"Hilversum, C3-private, adaptive low incl. open band at 10 %: percent lost",paper S1
+v66.at.low.10.nl,25,"Hilversum, C3-private, adaptive low incl. open band at 10 %: percent lost",S1
 v66.at.low.20.nl,35,"Hilversum, C3-private, adaptive low incl. open band at 20 %: percent lost",S1
 v66.at.low.40.nl,69,"Hilversum, C3-private, adaptive low incl. open band at 40 %: percent lost",S1
 v64.at.wa.lost.10.de,4,"Filderstadt, C3-private, withdrawal like_a7 at 10 %: percent lost",S1

@@ -172,6 +172,31 @@ def test_scope_of_eq6():
     assert sum(x >= th for x in own) == 0 and margin(W) == 2
 
 
+def test_eq8_density(n=1200):
+    """Steady cell of n > k readings: the density rule against every act of one device, for the mean rule and C3-private."""
+    rnd = random.Random(8)
+    done = 0
+    while done < n:
+        size, ref = rnd.randint(4, 14), rnd.choice((5, 10, 15, 20, 30, 45, 60, 80, 120))
+        low, high = max(Fr(0), Fr(ref, 3) - 5), Fr(3 * ref + 5)
+        v = [min(high, max(low, Fr(rnd.randint(50, 600), 10))) for _ in range(size)]
+        if rnd.random() < 0.7:
+            c = rnd.choice(v)
+            v = [min(high, max(low, c + Fr(rnd.randint(-60, 60), 10))) for _ in range(size)]
+        mean = sum(v) / size
+        if mean <= 15:
+            continue
+        done += 1
+        rule = size >= (max(v) - low) / (mean - 15)
+        acts = {tuple(z) for i in range(size) for z in (v[:i] + [low] + v[i + 1:], v[:i] + [high] + v[i + 1:], v[:i] + v[i + 1:])}
+        acts |= {tuple(v), tuple(v + [low]), tuple(v + [high])}
+        assert rule == (min(sum(z) - 15 * len(z) for z in acts) >= 0)                   # every window at its worst
+        ends = {(sum(z), len(z)) for z in acts}
+        worst = min(Fr(sum(s for s, _ in w), sum(k for _, k in w)) for w in itertools.combinations_with_replacement(
+            sorted(ends, key=lambda e: Fr(e[0], e[1]))[:4], 6))
+        assert rule == (worst >= 15)                                                     # lowest hourly mean
+
+
 if __name__ == "__main__":
     for name, f in list(globals().items()):
         if name.startswith("test_"):

@@ -1,5 +1,5 @@
 """Recomputes the margin results of the article from the records in results/ and compares every value with numbers.csv:
-Table 2, Figure 7 without its intervals, Figure 8, the rules and blocks of the supplement, the margins under a late reference,
+Tables 2 and 3, Figure 7 without its intervals, Figure 8, the rules and blocks of the supplement, the margins under a late reference,
 the toggle attack, the public bits, the attack runs of the final design with the alerts that they raise and remove, the
 targeted attack and the months after the study year. A block that compares
 fewer values than it should stops the script. Needs numpy, pandas and pyarrow. Run: python3 reproduce/from_records.py"""
@@ -18,6 +18,7 @@ THETA = 15.0
 with open(ROOT / 'numbers.csv', encoding='utf-8', newline='') as f:
     V = {r['key']: r['value'].replace(',', '') for r in csv.DictReader(f)}
 bad, n, last = [], 0, 0
+GOT = {}      # every recomputed value by key
 
 
 def same(key, got):
@@ -26,8 +27,9 @@ def same(key, got):
     if key not in V:
         return
     n += 1
+    GOT[key] = got
     dec = len(V[key].split('.')[1]) if '.' in V[key] else 0
-    if not abs(got - float(V[key])) <= 0.5 * 10 ** -dec + 1e-9:
+    if not abs(got - float(V[key].replace(',', ''))) <= 0.5 * 10 ** -dec + 1e-9:
         bad.append(f'{key}: records {got:.5f}, numbers.csv {V[key]}')
 
 
@@ -63,7 +65,7 @@ def metrics(d):
     return out
 
 
-# Table 2, decision rows, and Figure 7(c)
+# Table 3, decision rows, and Figure 7(c)
 T2 = {'ref': 'reference_band', 'anc': 'anchored_band', 'qcref': 'filter_qc_reference_band', 'qcnone': 'filter_qc_no_band',
       'avecq': 'avecq_no_band', 'avecqref': 'avecq_reference_band'}
 F7C = {'agg.{r}.mean': 'reference_band', 'agg.{r}.median': 'reference_band_median', 'agg.{r}.trim': 'reference_band_trimmed',
@@ -83,9 +85,9 @@ for r in TOWN:
         same(f'v33.bin.{r}.{b}.r1', (x.m_alert >= 2).mean())
         same(f'v33.bin.{r}.{b}.cells', x.cell_id.nunique())
 
-block('Table 2 and Figure 7, decisions', 114)
+block('Table 3 and Figure 7, decisions', 114)
 
-# The other rules of Table S15, interim target 4 and the seasonal blocks with the default test period
+# The other rules of Table S16, interim target 4 and the seasonal blocks with the default test period
 MORE = {'agg.{r}.wins': 'reference_band_winsorised', 'band.{r}.k3d2': 'band_third_to_triple_2', 'band.{r}.k2d5': 'band_half_to_double_5',
         'band.{r}.k1d2': 'band_plus_minus_2'}
 for r in TOWN:
@@ -110,7 +112,7 @@ for r in TOWN:
         same(f'v33.blk2.{r}.{b_}', (x.m_alert >= 3).mean())
 block('Rules, thresholds and blocks of the supplement', 70)
 
-# Table 2, attack rows
+# Table 3, attack rows
 m = pd.read_csv(REC / 'attack_runs' / 'modules.csv.gz')
 b = pd.read_csv(REC / 'attack_runs' / 'bands.csv.gz')
 value = b[(b.attack != 'A7_silence') & (b.seed == 0)]
@@ -130,7 +132,7 @@ for r, reg in TOWN.items():
 same('v33.sound.flips.ref', b[b.design == 'reference_band'].flips.sum())
 same('v33.sound.viol.anchor', b[b.design == 'anchored_band'].violations.sum())
 
-block('Table 2 and Figure 8, attack runs', 70)
+block('Table 3 and Figure 8, attack runs', 70)
 
 # Figure 7(b): dense cells thinned to k sensors, four seasonal blocks and the default test period, 20 draws pooled
 t = pd.read_csv(REC / 'thinning' / 'thinned_cells.csv', dtype={'k': str})
@@ -234,7 +236,7 @@ if w.violations_all.sum():
 for r in TOWN:
     d = load(r, 'c3private_delay1h')
     same(f'v61.two.{r}', 100 * (d.alert & (d.m_alert == 2)).sum() / (d.alert & (d.m_alert >= 2)).sum())
-block('Selective withdrawal and bit', 4)
+block('Selective withdrawal and bit', 2)
 
 # Where the recall is lost, what the robust alerts cover, and the alerts of the final design under attack
 for r, reg in TOWN.items():
@@ -318,13 +320,29 @@ if z[z.compromised.isin(['0', '1'])].false_bit.sum():
 z = z[z.attack == 'adaptive_top_open_band']
 for r, reg in TOWN.items():
     for q in (0.1, 0.2, 0.4):
-        x = z[(z.region == reg) & (z.frac == q)][['false', 'bit', 'false_bit']].sum()
-        same(f'v69.fb.{q * 100:.0f}.{r}', 100 * x.false_bit / x.bit)
-        same(f'v69.bf.{q * 100:.0f}.{r}', 100 * x.false_bit / x.false)
+        x = z[(z.region == reg) & (z.frac == q)].groupby('seed')[['alerts', 'false', 'bit', 'false_bit']].sum()
+        same(f'v69.fb.{q * 100:.0f}.{r}', (100 * x.false_bit / x.bit).mean())
+        same(f'v69.bf.{q * 100:.0f}.{r}', (100 * x.false_bit / x.false).mean())
+        same(f'v72.top.{q * 100:.0f}.{r}', (100 * x.false / x.alerts).mean())
+        same(f'v72.topsd.{q * 100:.0f}.{r}', (100 * x.false / x.alerts).std())
+    x = z[(z.region == reg) & (z.frac == 0.1) & (z.block == 'jja')].groupby('seed')[['bit', 'false_bit']].sum()
+    same(f'v70.fb.max.{r}', (100 * x.false_bit / x.bit).mean())
     for c in ('2', '3', '4+'):
-        x = z[(z.region == reg) & (z.frac == 0.4) & (z.compromised == c)][['honest_clear', 'false_bit']].sum()
-        same(f'v69.n{c[0]}.{r}', 100 * x.false_bit / x.honest_clear)
-block('False alerts with the bit', 18)
+        x = z[(z.region == reg) & (z.frac == 0.4) & (z.compromised == c)].groupby('seed')[['honest_clear', 'false_bit']].sum()
+        same(f'v69.n{c[0]}.{r}', (100 * x.false_bit / x.honest_clear).mean())
+z = pd.read_csv(REC / 'attack_runs' / 'five_seeds.csv.gz')
+z = z[z.rule == 'c3private']
+same('v72.runs', len(z))
+same('v72.flips', z.flips.sum())
+if z.violations_all.sum():
+    bad.append('a run of the final design violates its margin')
+for r, reg in TOWN.items():
+    same('v72.runs.town', (z.region == reg).sum())
+    for q in (0.1, 0.2, 0.4):
+        x = z[(z.region == reg) & (z.frac == q) & (z.attack == 'A6_low')].groupby('seed')[['flips', 'honest_alerts']].sum()
+        same(f'v72.low.{q * 100:.0f}.{r}', (100 * x.flips / x.honest_alerts).mean())
+        same(f'v72.lowsd.{q * 100:.0f}.{r}', (100 * x.flips / x.honest_alerts).std())
+block('Final design under five seeds', 40)
 
 # Margin and accuracy, alert episodes, the switch by cell and the stations in the later months
 b = pd.read_csv(REC / 'toggle' / 'r35_by_cell.csv')
@@ -349,7 +367,7 @@ for r, reg in TOWN.items():
     same(f'v65.lat.lr.{r}', ((a.ref24 < THETA) & (a.m_alert >= 2)).sum())
     same(f'v65.lat.r.{r}', (a.m_alert >= 2).sum())
     same(f'v65.lat.also.{r}', ((a.ref24 >= THETA) & (a.m_alert >= 2)).sum())
-block('Accuracy, episodes and the switch by cell', 18)
+block('Accuracy, episodes and the switch by cell', 17)
 
 # The targeted attack, and the months after the study year
 t = pd.read_csv(REC / 'attack_runs' / 'targeted.csv')

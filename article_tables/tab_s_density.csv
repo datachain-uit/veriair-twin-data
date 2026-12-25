@@ -18,7 +18,7 @@ v33.bin.de.79.lo,0.066,"Filderstadt, cells with 7 to 9 sensors, year: 95 % cell-
 v33.bin.de.79.hi,0.422,"Filderstadt, cells with 7 to 9 sensors, year: same, upper end",S1
 v33.bin.de.79.clear,0.713,"Filderstadt, cells with 7 to 9 sensors, year: share of clear decisions robust to one device",S1
 s1.density.top,10,lower end of the densest bin of sensors per cell,S1
-v33.bin.de.10.cells,2,"Filderstadt, cells with 10 or more sensors, year: cells",paper S1
+v33.bin.de.10.cells,2,"Filderstadt, cells with 10 or more sensors, year: cells",S1
 v33.bin.de.10.r1,0.338,"Filderstadt, cells with 10 or more sensors, year: share of alerts robust to one device, exact margin",S1
 v33.bin.de.10.clear,0.835,"Filderstadt, cells with 10 or more sensors, year: share of clear decisions robust to one device",S1
 v33.bin.nl.34.cells,22,"Hilversum, cells with 3 or 4 sensors, year: cells that raise alerts",S1
@@ -34,7 +34,7 @@ v33.bin.nl.56.clear,0.571,"Hilversum, cells with 5 or 6 sensors, year: share of 
 v33.bin.nl.79.cells,4,"Hilversum, cells with 7 to 9 sensors, year: cells that raise alerts",S1
 v33.bin.nl.79.r1,0.329,"Hilversum, cells with 7 to 9 sensors, year: share of alerts robust to one device, exact margin",S1
 v33.bin.nl.79.clear,0.709,"Hilversum, cells with 7 to 9 sensors, year: share of clear decisions robust to one device",S1
-v33.bin.nl.10.cells,5,"Hilversum, cells with 10 or more sensors, year: cells",paper S1
+v33.bin.nl.10.cells,5,"Hilversum, cells with 10 or more sensors, year: cells",S1
 v33.bin.nl.10.r1,0.771,"Hilversum, cells with 10 or more sensors, year: share of alerts robust to one device, exact margin",S1
 v33.bin.nl.10.lo,0.659,"Hilversum, cells with 10 or more sensors, year: 95 % cell-cluster bootstrap interval, lower end",S1
 v33.bin.nl.10.hi,0.831,"Hilversum, cells with 10 or more sensors, year: same, upper end",S1

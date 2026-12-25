@@ -1,0 +1,7 @@
+region,device,alert_proof,honest_alert_hours,lost
+de-filderstadt,informed,release rule (history),7872,7808
+de-filderstadt,informed,C3-private,8315,32
+de-filderstadt,presence only,C3-private,8315,99
+nl-hilversum-j-gerardtsweg,informed,release rule (history),5578,5514
+nl-hilversum-j-gerardtsweg,informed,C3-private,6416,10
+nl-hilversum-j-gerardtsweg,presence only,C3-private,6416,45

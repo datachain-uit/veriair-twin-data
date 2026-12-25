@@ -1,0 +1,63 @@
+key,value,meaning,printed_in
+v59.days,51,days of decisions after the study year,paper S1
+v59.stcells.de,5,Filderstadt: station cells with support,paper S1
+v59.stcells.nl,1,Hilversum: same,paper S1
+design.level.pct,95,"level of the intervals and percentiles, percent",paper S1
+v39.priv.alerts.de,"20,436","Filderstadt, C3-private, four seasonal blocks pooled: alert decisions",paper S1
+v59.alerts.de,"8,212","Filderstadt: later months, C3-private alerts",paper S1
+v39.priv.alerts.nl,"18,275","Hilversum, C3-private, four seasonal blocks pooled: alert decisions",paper S1
+v59.alerts.nl,"6,238",Hilversum: same,paper S1
+v39.priv.rob1.de.pct1,9.0,"Filderstadt, C3-private: percent robust to one device, one decimal",paper S1
+v59.m2.de,4.3,Filderstadt: percent with a margin of at least two,paper S1
+v39.priv.rob1.nl.pct1,25.4,"Hilversum, C3-private: percent robust to one device, one decimal",paper S1
+v59.m2.nl,27.7,Hilversum: same,paper S1
+v76.ci.lo.de,4.9,"C3-private robust share, lower end",paper
+v76.ci.hi.de,14.4,upper end,paper
+v59.lo.de,0.3,"Filderstadt: same, lower end over cells",paper S1
+v59.hi.de,9.1,"Filderstadt: same, upper end",paper S1
+v76.ci.lo.nl,11.9,lower end,paper
+v76.ci.hi.nl,41.3,upper end,paper
+v59.lo.nl,12.5,Hilversum: same,paper S1
+v59.hi.nl,43.3,Hilversum: same,paper S1
+v71.rec.cl.de.t,0.62,"two decimals, rounded from four (Table 2)",paper
+v71.prec.cl.de.t,0.96,"two decimals, rounded from four (Table 2)",paper
+v59.rec.de.t,0.90,"two decimals, rounded from four (Table 2)",paper
+v59.prec.de.t,0.99,"two decimals, rounded from four (Table 2)",paper
+v71.rec.cl.nl.t,0.59,"two decimals, rounded from four (Table 2)",paper
+v71.prec.cl.nl.t,0.98,"two decimals, rounded from four (Table 2)",paper
+v59.rec.nl.t,0.85,"two decimals, rounded from four (Table 2)",paper
+v59.prec.nl.t,1.00,"two decimals, rounded from four (Table 2)",paper
+v71.sr.cl.de.t,0.47,"two decimals, rounded from four (Table 2)",paper
+v71.sp.cl.de.t,0.37,"two decimals, rounded from four (Table 2)",paper
+v71.sr.cln.de.t,0.74,"two decimals, rounded from four (Table 2)",paper
+v71.sp.cln.de.t,0.57,"two decimals, rounded from four (Table 2)",paper
+v71.sr.cl.nl.t,0.46,"two decimals, rounded from four (Table 2)",paper
+v71.sp.cl.nl.t,0.51,"two decimals, rounded from four (Table 2)",paper
+v71.sr.cln.nl.t,0.74,"two decimals, rounded from four (Table 2)",paper
+v71.sp.cln.nl.t,0.59,"two decimals, rounded from four (Table 2)",paper
+v71.rec.st.de.t,0.23,"two decimals, rounded from four (Table 2)",paper
+v71.prec.st.de.t,0.90,"two decimals, rounded from four (Table 2)",paper
+v59.eea.de.t,0.53,"two decimals, rounded from four (Table 2)",paper
+v71.prec.stn.de.t,0.96,"two decimals, rounded from four (Table 2)",paper
+v71.rec.st.nl.t,0.29,"two decimals, rounded from four (Table 2)",paper
+v71.prec.st.nl.t,0.96,"two decimals, rounded from four (Table 2)",paper
+v59.eea.nl.t,0.52,"two decimals, rounded from four (Table 2)",paper
+v71.prec.stn.nl.t,1.00,"two decimals, rounded from four (Table 2)",paper
+v57.reg.rec.de.t,0.84,"two decimals, rounded from four (Table 2)",paper
+v57.reg.prec.de.t,0.94,"two decimals, rounded from four (Table 2)",paper
+v71.sr.stn.de.t,0.90,"two decimals, rounded from four (Table 2)",paper
+v71.sp.stn.de.t,0.94,"two decimals, rounded from four (Table 2)",paper
+v57.reg.rec.nl.t,0.90,"two decimals, rounded from four (Table 2)",paper
+v57.reg.prec.nl.t,0.94,"two decimals, rounded from four (Table 2)",paper
+v71.sr.stn.nl.t,0.98,"two decimals, rounded from four (Table 2)",paper
+v71.sp.stn.nl.t,0.96,"two decimals, rounded from four (Table 2)",paper
+v72.runs.town,420,"C3-private value attack runs per town, four seasonal blocks (mean of five seeds)",paper
+v71.runs.new,21,runs per town,paper
+v58.tog.pct.de,99.8,percent of honest-supported hours muted,paper
+v71.tog.de,99.2,"later months, release rule",paper
+v58.tog.pct.nl,99.9,same,paper
+v71.tog.nl,98.9,same,paper
+v61.lost.de,1.3,Filderstadt: percent of honest-supported hours lost to the strongest presence-only device,paper S1
+v71.pres.de,1.2,"later months, C3-private, presence only",paper
+v61.lost.nl,1.2,Hilversum: percent of honest-supported hours lost to the strongest presence-only device,paper S1
+v71.pres.nl,0.7,same,paper

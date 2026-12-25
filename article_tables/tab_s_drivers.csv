@@ -1,0 +1,126 @@
+key,value,meaning,printed_in
+design.level.pct,95,"level of the intervals and percentiles, percent",paper S1
+design.day.hours,24,hours covered by one alert decision (24-hour rule),paper S1
+v71.lv1,20,lower limit of the regional level,paper S1
+v71.lv2,30,upper limit,paper S1
+v71.t.de.3.a.p,0.0,"Filderstadt, 3 sensors, below 20: percent robust",S1
+v71.t.de.3.a.lo,0.0,lower end over cells,S1
+v71.t.de.3.a.hi,0.0,upper end over cells,S1
+v71.t.de.3.a.c,13,cells,S1
+v71.t.de.3.a.n,"5,277",alerts,S1
+v71.t.de.3.b.p,0.0,"Filderstadt, 3 sensors, 20 to 30: percent robust",S1
+v71.t.de.3.b.lo,0.0,lower end over cells,S1
+v71.t.de.3.b.hi,0.0,upper end over cells,S1
+v71.t.de.3.b.c,14,cells,S1
+v71.t.de.3.b.n,"2,146",alerts,S1
+v71.t.de.3.c.p,0.0,"Filderstadt, 3 sensors, 30 or more: percent robust",S1
+v71.t.de.3.c.lo,0.0,lower end over cells,S1
+v71.t.de.3.c.hi,0.0,upper end over cells,S1
+v71.t.de.3.c.c,17,cells,S1
+v71.t.de.3.c.n,"1,527",alerts,S1
+v71.t.de.46.a.p,0.4,"Filderstadt, 4 to 6 sensors, below 20: percent robust",S1
+v71.t.de.46.a.lo,0.0,lower end over cells,S1
+v71.t.de.46.a.hi,0.6,upper end over cells,S1
+v71.t.de.46.a.c,16,cells,S1
+v71.t.de.46.a.n,"4,166",alerts,S1
+v71.t.de.46.b.p,4.3,"Filderstadt, 4 to 6 sensors, 20 to 30: percent robust",S1
+v71.t.de.46.b.lo,1.3,lower end over cells,S1
+v71.t.de.46.b.hi,7.7,upper end over cells,S1
+v71.t.de.46.b.c,19,cells,S1
+v71.t.de.46.b.n,"3,187",alerts,S1
+v71.t.de.46.c.p,48.9,"Filderstadt, 4 to 6 sensors, 30 or more: percent robust",S1
+v71.t.de.46.c.lo,30.3,lower end over cells,S1
+v71.t.de.46.c.hi,66.6,upper end over cells,S1
+v71.t.de.46.c.c,16,cells,S1
+v71.t.de.46.c.n,"2,135",alerts,S1
+v71.t.de.79.a.p,1.5,"Filderstadt, 7 to 9 sensors, below 20: percent robust",S1
+v71.t.de.79.a.lo,0.0,lower end over cells,S1
+v71.t.de.79.a.hi,2.5,upper end over cells,S1
+v71.t.de.79.a.c,3,cells,S1
+v71.t.de.79.a.n,479,alerts,S1
+v71.t.de.79.b.p,31.5,"Filderstadt, 7 to 9 sensors, 20 to 30: percent robust",S1
+v71.t.de.79.b.lo,0.0,lower end over cells,S1
+v71.t.de.79.b.hi,40.3,upper end over cells,S1
+v71.t.de.79.b.c,5,cells,S1
+v71.t.de.79.b.n,428,alerts,S1
+v71.t.de.79.c.p,67.8,"Filderstadt, 7 to 9 sensors, 30 or more: percent robust",S1
+v71.t.de.79.c.lo,29.2,lower end over cells,S1
+v71.t.de.79.c.hi,98.7,upper end over cells,S1
+v71.t.de.79.c.c,3,cells,S1
+v71.t.de.79.c.n,357,alerts,S1
+s1.density.top,10,lower end of the densest bin of sensors per cell,S1
+v71.t.de.10.a.p,0.0,"Filderstadt, 10 or more sensors, below 20: percent robust",S1
+v71.t.de.10.a.lo,0.0,lower end over cells,S1
+v71.t.de.10.a.hi,0.0,upper end over cells,S1
+v71.t.de.10.a.c,2,cells,S1
+v71.t.de.10.a.n,156,alerts,S1
+v71.t.de.10.b.p,3.6,"Filderstadt, 10 or more sensors, 20 to 30: percent robust",paper S1
+v71.t.de.10.b.lo,3.0,lower end over cells,S1
+v71.t.de.10.b.hi,4.2,upper end over cells,S1
+v71.t.de.10.b.c,2,cells,S1
+v71.t.de.10.b.n,277,alerts,S1
+v71.t.de.10.c.p,79.1,"Filderstadt, 10 or more sensors, 30 or more: percent robust",S1
+v71.t.de.10.c.lo,76.7,lower end over cells,S1
+v71.t.de.10.c.hi,81.5,upper end over cells,S1
+v71.t.de.10.c.c,2,cells,S1
+v71.t.de.10.c.n,301,alerts,S1
+v71.t.nl.3.a.p,0.0,"Hilversum, 3 sensors, below 20: percent robust",S1
+v71.t.nl.3.a.lo,0.0,lower end over cells,S1
+v71.t.nl.3.a.hi,0.0,upper end over cells,S1
+v71.t.nl.3.a.c,11,cells,S1
+v71.t.nl.3.a.n,"1,128",alerts,S1
+v71.t.nl.3.b.p,0.0,"Hilversum, 3 sensors, 20 to 30: percent robust",S1
+v71.t.nl.3.b.lo,0.0,lower end over cells,S1
+v71.t.nl.3.b.hi,0.0,upper end over cells,S1
+v71.t.nl.3.b.c,12,cells,S1
+v71.t.nl.3.b.n,872,alerts,S1
+v71.t.nl.3.c.p,0.0,"Hilversum, 3 sensors, 30 or more: percent robust",S1
+v71.t.nl.3.c.lo,0.0,lower end over cells,S1
+v71.t.nl.3.c.hi,0.0,upper end over cells,S1
+v71.t.nl.3.c.c,12,cells,S1
+v71.t.nl.3.c.n,"1,034",alerts,S1
+v71.t.nl.46.a.p,0.3,"Hilversum, 4 to 6 sensors, below 20: percent robust",S1
+v71.t.nl.46.a.lo,0.0,lower end over cells,S1
+v71.t.nl.46.a.hi,1.2,upper end over cells,S1
+v71.t.nl.46.a.c,13,cells,S1
+v71.t.nl.46.a.n,"4,460",alerts,S1
+v71.t.nl.46.b.p,9.3,"Hilversum, 4 to 6 sensors, 20 to 30: percent robust",S1
+v71.t.nl.46.b.lo,2.5,lower end over cells,S1
+v71.t.nl.46.b.hi,16.9,upper end over cells,S1
+v71.t.nl.46.b.c,14,cells,S1
+v71.t.nl.46.b.n,"2,546",alerts,S1
+v71.t.nl.46.c.p,34.7,"Hilversum, 4 to 6 sensors, 30 or more: percent robust",S1
+v71.t.nl.46.c.lo,21.3,lower end over cells,S1
+v71.t.nl.46.c.hi,48.1,upper end over cells,S1
+v71.t.nl.46.c.c,14,cells,S1
+v71.t.nl.46.c.n,"2,299",alerts,S1
+v71.t.nl.79.a.p,0.0,"Hilversum, 7 to 9 sensors, below 20: percent robust",S1
+v71.t.nl.79.a.lo,0.0,lower end over cells,S1
+v71.t.nl.79.a.hi,0.0,upper end over cells,S1
+v71.t.nl.79.a.c,4,cells,S1
+v71.t.nl.79.a.n,309,alerts,S1
+v71.t.nl.79.b.p,14.0,"Hilversum, 7 to 9 sensors, 20 to 30: percent robust",S1
+v71.t.nl.79.b.lo,3.8,lower end over cells,S1
+v71.t.nl.79.b.hi,28.0,upper end over cells,S1
+v71.t.nl.79.b.c,4,cells,S1
+v71.t.nl.79.b.n,850,alerts,S1
+v71.t.nl.79.c.p,73.3,"Hilversum, 7 to 9 sensors, 30 or more: percent robust",S1
+v71.t.nl.79.c.lo,65.3,lower end over cells,S1
+v71.t.nl.79.c.hi,84.2,upper end over cells,S1
+v71.t.nl.79.c.c,4,cells,S1
+v71.t.nl.79.c.n,664,alerts,S1
+v71.t.nl.10.a.p,56.6,"Hilversum, 10 or more sensors, below 20: percent robust",S1
+v71.t.nl.10.a.lo,10.7,lower end over cells,S1
+v71.t.nl.10.a.hi,70.7,upper end over cells,S1
+v71.t.nl.10.a.c,4,cells,S1
+v71.t.nl.10.a.n,"1,705",alerts,S1
+v71.t.nl.10.b.p,93.5,"Hilversum, 10 or more sensors, 20 to 30: percent robust",S1
+v71.t.nl.10.b.lo,79.3,lower end over cells,S1
+v71.t.nl.10.b.hi,98.5,upper end over cells,S1
+v71.t.nl.10.b.c,5,cells,S1
+v71.t.nl.10.b.n,"1,208",alerts,S1
+v71.t.nl.10.c.p,93.7,"Hilversum, 10 or more sensors, 30 or more: percent robust",S1
+v71.t.nl.10.c.lo,82.1,lower end over cells,S1
+v71.t.nl.10.c.hi,100.0,upper end over cells,S1
+v71.t.nl.10.c.c,5,cells,S1
+v71.t.nl.10.c.n,953,alerts,S1

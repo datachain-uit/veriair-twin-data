@@ -1071,8 +1071,6 @@ rq2.insider.pct.de,35,"Filderstadt, test period: insider exposure, percent of pu
 rq2.insider.pct.nl.hist,44,"Hilversum, test period, history rule: insider exposure, percent",paper
 rq2.insider.year.de,119,"Filderstadt, whole year, release rule: devices exposed to an insider",S1
 rq2.insider.year.nl,184,"Hilversum, whole year, release rule: devices exposed to an insider",S1
-rq2.insider.year.pct.de,58,"same, percent",paper
-rq2.insider.year.pct.nl,72,"same, percent",paper
 rq2.insider.year.pub.de,204,"Filderstadt, whole year, release rule: published devices",S1
 rq2.insider.year.pub.nl,257,"Hilversum, whole year, release rule: published devices",S1
 rq2.kanon.exposed.de,79,"Filderstadt, test weeks, k-anonymity alone (res 7, k_min 3): devices exposed by differencing any two releases",S1
@@ -1108,13 +1106,9 @@ rq2.toggle.withheld.nl.pct,7,"same, percent",S1
 rq2.year.cov.hier.de,0.54,"Filderstadt, full year: share of station-hours covered, rule with the 7/6 hierarchy",S1
 rq2.year.cov.hier.nl,0.36,"Hilversum, full year: share of station-hours covered, rule with the 7/6 hierarchy",S1
 rq2.year.cov.kanon.de,0.59,"Filderstadt, full year: share of station-hours covered, k-anonymity alone",S1
-rq2.year.cov.kanon.de.pct,59,"same as rq2.year.cov.kanon.de, percent",paper
 rq2.year.cov.kanon.nl,0.47,"Hilversum, full year: share of station-hours covered, k-anonymity alone",S1
-rq2.year.cov.kanon.nl.pct,47,"same as rq2.year.cov.kanon.nl, percent",paper
 rq2.year.cov.rule.de,0.45,"Filderstadt, full year: share of station-hours covered, release rule on res-7 cells",S1
-rq2.year.cov.rule.de.pct,45,"same as rq2.year.cov.rule.de, percent",paper
 rq2.year.cov.rule.nl,0.18,"Hilversum, full year: share of station-hours covered, release rule on res-7 cells",S1
-rq2.year.cov.rule.nl.pct,18,"same as rq2.year.cov.rule.nl, percent",paper
 rq2.year.hier.mae.nl,10.9,"Hilversum, full year: nowcast MAE vs EEA of the 7/6 hierarchy (no band), ug/m3",S1
 rq3.busy.cl.max.de,0.0117,"classical path: largest utilisation of a window, Filderstadt (larger region; quantum-safe path 0.0052)",S1
 rq3.busy.r0.max.de,0.884,"RISC Zero path: largest utilisation of a ten-minute window, Filderstadt (0.8836)",S1
@@ -1694,7 +1688,7 @@ s1.transfer.direct-mobile.de.high,1.42,"ratio quantum-safe over classical path, 
 s1.transfer.direct-mobile.de.low,1.57,"ratio quantum-safe over classical path, C1 proofs direct-mobile, de, low prices, 12 months",S1
 s1.transfer.direct-mobile.nl.central,1.43,"ratio quantum-safe over classical path, C1 proofs direct-mobile, nl, central prices, 12 months",S1
 s1.transfer.direct-mobile.nl.high,1.47,"ratio quantum-safe over classical path, C1 proofs direct-mobile, nl, high prices, 12 months",S1
-s1.transfer.gb.de,0.33,"Filderstadt: Plonky3 C1 proofs of an average sensor-month, GB",paper S1
+s1.transfer.gb.de,0.33,"Filderstadt: Plonky3 C1 proofs of an average sensor-month, GB",S1
 s1.transfer.gb.nl,0.28,"Hilversum: same, GB",S1
 s1.transfer.relay-fixed.de.central,2.10,"ratio quantum-safe over classical path, C1 proofs relay-fixed, de, central prices, 12 months",S1
 s1.transfer.relay-fixed.de.low,3.16,"ratio quantum-safe over classical path, C1 proofs relay-fixed, de, low prices, 12 months",S1
@@ -1784,7 +1778,7 @@ v33.agg.nl.wins.r1,0.276,"Hilversum, year, wins of each window: alerts robust to
 v33.agg.nl.wins.r1.pct,28,"Hilversum, year, wins of each window: robust share, percent",
 v33.agg.nl.wins.rec,0.576,"Hilversum, year, wins of each window: alert recall against the same",S1
 v33.anc.de.alerts,"17,161","Filderstadt, year: alert decisions with the anchored band",
-v33.anc.de.eea.prec,0.996,"Filderstadt, year, anc band: precision against the EEA stations",paper
+v33.anc.de.eea.prec,0.996,"Filderstadt, year, anc band: precision against the EEA stations",
 v33.anc.de.eea.rec,0.166,"Filderstadt, year, anc band: recall against the EEA stations",
 v33.anc.de.flip,86,Filderstadt: percent of anchored-band alerts one device can change as the anchored twin reports it,
 v33.anc.de.prec,0.950,"Filderstadt, year: anchored band precision against the honest mean",
@@ -1792,7 +1786,7 @@ v33.anc.de.r1,0.136,"Filderstadt, year: alerts robust to one device with the anc
 v33.anc.de.r1.pct,14,"Filderstadt: anchored band robust share, percent",
 v33.anc.de.rec,0.511,"Filderstadt, year: anchored band recall against the honest mean",
 v33.anc.nl.alerts,"14,135","Hilversum, same, alerts",
-v33.anc.nl.eea.prec,0.978,"Hilversum, year, anc band: precision against the EEA stations",paper
+v33.anc.nl.eea.prec,0.978,"Hilversum, year, anc band: precision against the EEA stations",
 v33.anc.nl.eea.rec,0.239,"Hilversum, year, anc band: recall against the EEA stations",
 v33.anc.nl.flip,65,Hilversum: percent of anchored-band alerts one device can change as the anchored twin reports it,
 v33.anc.nl.prec,0.975,"Hilversum, same, precision",
@@ -1946,7 +1940,7 @@ v33.band.nl.k3d2.r1,0.274,"Hilversum, year, reference band k3d2 (kappa, d in ug/
 v33.band.nl.k3d2.r1.pct,27,"Hilversum, year, reference band k3d2 (kappa, d in ug/m3): robust share, percent",
 v33.band.nl.k3d2.rec,0.588,"Hilversum, year, reference band k3d2 (kappa, d in ug/m3): recall against the honest mean",S1
 v33.bin.de.10.alerts,731,"Filderstadt, cells with 10 or more sensors, year: alert decisions",
-v33.bin.de.10.cells,2,"Filderstadt, cells with 10 or more sensors, year: cells",paper S1
+v33.bin.de.10.cells,2,"Filderstadt, cells with 10 or more sensors, year: cells",S1
 v33.bin.de.10.clear,0.835,"Filderstadt, cells with 10 or more sensors, year: share of clear decisions robust to one device",S1
 v33.bin.de.10.clear.pct,84,"Filderstadt, cells with 10 or more sensors, year: clear, percent",
 v33.bin.de.10.hi,0.356,"Filderstadt, cells with 10 or more sensors, year: same, upper end",
@@ -1954,7 +1948,7 @@ v33.bin.de.10.hi.pct,36,"Filderstadt, cells with 10 or more sensors, year: hi, p
 v33.bin.de.10.lo,0.322,"Filderstadt, cells with 10 or more sensors, year: 95 % cell-cluster bootstrap interval, lower end",
 v33.bin.de.10.lo.pct,32,"Filderstadt, cells with 10 or more sensors, year: lo, percent",
 v33.bin.de.10.r1,0.338,"Filderstadt, cells with 10 or more sensors, year: share of alerts robust to one device, exact margin",S1
-v33.bin.de.10.r1.pct,34,"Filderstadt, cells with 10 or more sensors, year: r1, percent",paper
+v33.bin.de.10.r1.pct,34,"Filderstadt, cells with 10 or more sensors, year: r1, percent",
 v33.bin.de.34.alerts,"13,983","Filderstadt, cells with 3 or 4 sensors, year: alert decisions",
 v33.bin.de.34.cells,28,"Filderstadt, cells with 3 or 4 sensors, year: cells that raise alerts",S1
 v33.bin.de.34.clear,0.357,"Filderstadt, cells with 3 or 4 sensors, year: share of clear decisions robust to one device",S1
@@ -1964,7 +1958,7 @@ v33.bin.de.34.hi.pct,6,"Filderstadt, cells with 3 or 4 sensors, year: hi, percen
 v33.bin.de.34.lo,0.004,"Filderstadt, cells with 3 or 4 sensors, year: 95 % cell-cluster bootstrap interval, lower end",S1
 v33.bin.de.34.lo.pct,0,"Filderstadt, cells with 3 or 4 sensors, year: lo, percent",
 v33.bin.de.34.r1,0.026,"Filderstadt, cells with 3 or 4 sensors, year: share of alerts robust to one device, exact margin",S1
-v33.bin.de.34.r1.pct,3,"Filderstadt, cells with 3 or 4 sensors, year: r1, percent",paper
+v33.bin.de.34.r1.pct,3,"Filderstadt, cells with 3 or 4 sensors, year: r1, percent",
 v33.bin.de.56.alerts,"4,472","Filderstadt, cells with 5 or 6 sensors, year: alert decisions",
 v33.bin.de.56.cells,13,"Filderstadt, cells with 5 or 6 sensors, year: cells that raise alerts",S1
 v33.bin.de.56.clear,0.638,"Filderstadt, cells with 5 or 6 sensors, year: share of clear decisions robust to one device",S1
@@ -1986,7 +1980,7 @@ v33.bin.de.79.lo.pct,7,"Filderstadt, cells with 7 to 9 sensors, year: lo, percen
 v33.bin.de.79.r1,0.292,"Filderstadt, cells with 7 to 9 sensors, year: share of alerts robust to one device, exact margin",S1
 v33.bin.de.79.r1.pct,29,"Filderstadt, cells with 7 to 9 sensors, year: r1, percent",
 v33.bin.nl.10.alerts,"3,866","Hilversum, cells with 10 or more sensors, year: alert decisions",
-v33.bin.nl.10.cells,5,"Hilversum, cells with 10 or more sensors, year: cells",paper S1
+v33.bin.nl.10.cells,5,"Hilversum, cells with 10 or more sensors, year: cells",S1
 v33.bin.nl.10.clear,0.868,"Hilversum, cells with 10 or more sensors, year: share of clear decisions robust to one device",S1
 v33.bin.nl.10.clear.pct,87,"Hilversum, cells with 10 or more sensors, year: clear, percent",
 v33.bin.nl.10.hi,0.831,"Hilversum, cells with 10 or more sensors, year: same, upper end",S1
@@ -1994,7 +1988,7 @@ v33.bin.nl.10.hi.pct,83,"Hilversum, cells with 10 or more sensors, year: hi, per
 v33.bin.nl.10.lo,0.659,"Hilversum, cells with 10 or more sensors, year: 95 % cell-cluster bootstrap interval, lower end",S1
 v33.bin.nl.10.lo.pct,66,"Hilversum, cells with 10 or more sensors, year: lo, percent",
 v33.bin.nl.10.r1,0.771,"Hilversum, cells with 10 or more sensors, year: share of alerts robust to one device, exact margin",S1
-v33.bin.nl.10.r1.pct,77,"Hilversum, cells with 10 or more sensors, year: r1, percent",paper
+v33.bin.nl.10.r1.pct,77,"Hilversum, cells with 10 or more sensors, year: r1, percent",
 v33.bin.nl.10.rec,0.913,"Hilversum, cells with 10 or more sensors, year: alert recall against the honest sensors' mean",
 v33.bin.nl.34.alerts,"10,186","Hilversum, cells with 3 or 4 sensors, year: alert decisions",
 v33.bin.nl.34.cells,22,"Hilversum, cells with 3 or 4 sensors, year: cells that raise alerts",S1
@@ -2005,7 +1999,7 @@ v33.bin.nl.34.hi.pct,12,"Hilversum, cells with 3 or 4 sensors, year: hi, percent
 v33.bin.nl.34.lo,0.012,"Hilversum, cells with 3 or 4 sensors, year: 95 % cell-cluster bootstrap interval, lower end",S1
 v33.bin.nl.34.lo.pct,1,"Hilversum, cells with 3 or 4 sensors, year: lo, percent",
 v33.bin.nl.34.r1,0.058,"Hilversum, cells with 3 or 4 sensors, year: share of alerts robust to one device, exact margin",S1
-v33.bin.nl.34.r1.pct,6,"Hilversum, cells with 3 or 4 sensors, year: r1, percent",paper
+v33.bin.nl.34.r1.pct,6,"Hilversum, cells with 3 or 4 sensors, year: r1, percent",
 v33.bin.nl.56.alerts,"2,959","Hilversum, cells with 5 or 6 sensors, year: alert decisions",
 v33.bin.nl.56.cells,9,"Hilversum, cells with 5 or 6 sensors, year: cells that raise alerts",S1
 v33.bin.nl.56.clear,0.571,"Hilversum, cells with 5 or 6 sensors, year: share of clear decisions robust to one device",S1
@@ -2102,7 +2096,7 @@ v33.kmin.de.4.r1,0.136,"Filderstadt, year, k_min 4: alerts robust to one device"
 v33.kmin.de.4.r1.pct,14,"Filderstadt, year, k_min 4: robust share, percent",
 v33.kmin.de.5.events,"11,158","Filderstadt, year, k_min 5: honest exceedances in cells that publish",S1
 v33.kmin.de.5.r1,0.183,"Filderstadt, year, k_min 5: alerts robust to one device",S1
-v33.kmin.de.5.r1.pct,18,"Filderstadt, year, k_min 5: robust share, percent",paper
+v33.kmin.de.5.r1.pct,18,"Filderstadt, year, k_min 5: robust share, percent",
 v33.kmin.nl.3.events,"30,250","Hilversum, year, k_min 3: honest exceedances in cells that publish",S1
 v33.kmin.nl.3.r1,0.244,"Hilversum, year, k_min 3: alerts robust to one device",
 v33.kmin.nl.3.r1.pct,24,"Hilversum, year, k_min 3: robust share, percent",
@@ -2111,7 +2105,7 @@ v33.kmin.nl.4.r1,0.327,"Hilversum, year, k_min 4: alerts robust to one device",S
 v33.kmin.nl.4.r1.pct,33,"Hilversum, year, k_min 4: robust share, percent",
 v33.kmin.nl.5.events,"8,554","Hilversum, year, k_min 5: honest exceedances in cells that publish",S1
 v33.kmin.nl.5.r1,0.525,"Hilversum, year, k_min 5: alerts robust to one device",S1
-v33.kmin.nl.5.r1.pct,53,"Hilversum, year, k_min 5: robust share, percent",paper
+v33.kmin.nl.5.r1.pct,53,"Hilversum, year, k_min 5: robust share, percent",
 v33.local.r1.de,0,"Filderstadt: local alerts of the year robust to one device, exact margin",
 v33.local.r1.nl,229,"Hilversum: local alerts of the year robust to one device, exact margin",paper S1
 v33.n.de.djf,"10,627","Filderstadt, djf block: honest 24-h alert decisions, reference band",S1
@@ -2128,14 +2122,14 @@ v33.n.nl.test,"1,228","Hilversum, test block: honest 24-h alert decisions, refer
 v33.n.nl.year,"18,827",Hilversum: same,S1
 v33.nboot,"2,000",bootstrap resamples of cells or cell-days,paper S1
 v33.none.de.alerts,"32,061","Filderstadt, year, no band: alert decisions",
-v33.none.de.eea.prec,0.603,"Filderstadt, year, no band: precision against the EEA stations",paper
+v33.none.de.eea.prec,0.603,"Filderstadt, year, no band: precision against the EEA stations",
 v33.none.de.eea.rec,0.263,"Filderstadt, year, no band: recall against the EEA stations",
 v33.none.de.prec,0.988,"Filderstadt, year, no band: precision against the honest sensors' mean",S1
 v33.none.de.r1,0.030,"Filderstadt, year, no band: alerts robust to one device",S1
 v33.none.de.r1.pct,3,"Filderstadt, year, no band: robust share, percent",
 v33.none.de.rec,0.994,"Filderstadt, year, no band: recall against the honest sensors' mean",S1
 v33.none.nl.alerts,"30,772","Hilversum, year, no band: alert decisions",
-v33.none.nl.eea.prec,0.820,"Hilversum, year, no band: precision against the EEA stations",paper
+v33.none.nl.eea.prec,0.820,"Hilversum, year, no band: precision against the EEA stations",
 v33.none.nl.eea.rec,0.287,"Hilversum, year, no band: recall against the EEA stations",
 v33.none.nl.prec,0.976,"Hilversum, year, no band: precision against the honest sensors' mean",S1
 v33.none.nl.r1,0.131,"Hilversum, year, no band: alerts robust to one device",S1
@@ -2161,9 +2155,9 @@ v33.persist.nl.prec,0.721,"Hilversum, same: precision",
 v33.persist.nl.r1,0.257,"Hilversum, same",
 v33.priv.de.r1,0.090,"Filderstadt, year, theta 15: C3-private alerts robust to one device",
 v33.priv.nl.r1,0.254,"Hilversum, same",
-v33.ref.de.eea.prec,0.896,"Filderstadt, year, ref band: precision against the EEA stations",paper S1
+v33.ref.de.eea.prec,0.896,"Filderstadt, year, ref band: precision against the EEA stations",S1
 v33.ref.de.eea.rec,0.234,"Filderstadt, year, ref band: recall against the EEA stations",
-v33.ref.nl.eea.prec,0.958,"Hilversum, year, ref band: precision against the EEA stations",paper S1
+v33.ref.nl.eea.prec,0.958,"Hilversum, year, ref band: precision against the EEA stations",S1
 v33.ref.nl.eea.rec,0.266,"Hilversum, year, ref band: recall against the EEA stations",
 v33.sound.capped.anc.de,0,"Filderstadt, anchored band, eight attacks: flips above the margin cap with more compromised devices than the cap",
 v33.sound.capped.anc.nl,0,"Hilversum, anchored band, eight attacks: flips above the margin cap with more compromised devices than the cap",
@@ -2726,23 +2720,23 @@ v36.loss.avecq.nl.eea,2,"Hilversum: same, points",S1
 v39.check.brute,542,R19 reference against brute force: all cases,S1
 v39.check.decisions,"2,400",R19 fast against exact: real decisions compared,S1
 v39.check.hours,"9,600",R19 fast against exact: real hours compared,S1
-v39.priv.alerts.de,"20,436","Filderstadt, C3-private, four seasonal blocks pooled: alert decisions",S1
-v39.priv.alerts.nl,"18,275","Hilversum, C3-private, four seasonal blocks pooled: alert decisions",S1
+v39.priv.alerts.de,"20,436","Filderstadt, C3-private, four seasonal blocks pooled: alert decisions",paper S1
+v39.priv.alerts.nl,"18,275","Hilversum, C3-private, four seasonal blocks pooled: alert decisions",paper S1
 v39.priv.clear1.de,63.1,"Filderstadt, C3-private: percent of clear decisions with margin at least two",S1
 v39.priv.clear1.nl,60.9,"Hilversum, C3-private: percent of clear decisions with margin at least two",S1
-v39.priv.flip.de,91,"Filderstadt, C3-private: percent of the year's alerts one device can change",paper
-v39.priv.flip.nl,75,"Hilversum, C3-private: percent of the year's alerts one device can change",paper
+v39.priv.flip.de,91,"Filderstadt, C3-private: percent of the year's alerts one device can change",paper S1
+v39.priv.flip.nl,75,"Hilversum, C3-private: percent of the year's alerts one device can change",paper S1
 v39.priv.flips.de,"527,764","Filderstadt, C3-private: flips over the 84 attack runs",S1
 v39.priv.flips.nl,"386,787","Hilversum, C3-private: flips over the 84 attack runs",S1
 v39.priv.rob1.de,"1,830","Filderstadt, C3-private: alerts with exact margin at least two",paper S1
-v39.priv.rob1.de.pct,9,"Filderstadt, C3-private: percent of alerts robust to one device",paper S1
-v39.priv.rob1.de.pct1,9.0,"Filderstadt, C3-private: percent robust to one device, one decimal",S1
+v39.priv.rob1.de.pct,9,"Filderstadt, C3-private: percent of alerts robust to one device",paper
+v39.priv.rob1.de.pct1,9.0,"Filderstadt, C3-private: percent robust to one device, one decimal",paper S1
 v39.priv.rob1.nl,"4,643","Hilversum, C3-private: alerts with exact margin at least two",S1
-v39.priv.rob1.nl.pct,25,"Hilversum, C3-private: percent of alerts robust to one device",paper S1
-v39.priv.rob1.nl.pct1,25.4,"Hilversum, C3-private: percent robust to one device, one decimal",S1
+v39.priv.rob1.nl.pct,25,"Hilversum, C3-private: percent of alerts robust to one device",paper
+v39.priv.rob1.nl.pct1,25.4,"Hilversum, C3-private: percent robust to one device, one decimal",paper S1
 v39.priv.rob2.de.pct1,2.0,"Filderstadt, C3-private: percent robust to two devices",S1
 v39.priv.rob2.nl.pct1,14.1,"Hilversum, C3-private: percent robust to two devices",S1
-v39.priv.runs,168,"C3-private attack runs, both regions",paper S1
+v39.priv.runs,168,"C3-private attack runs, both regions",S1
 v39.rule.alerts.de,"20,459","Filderstadt, C3-rule, R19 run: alert decisions (equals v33)",S1
 v39.rule.alerts.nl,"18,827","Hilversum, C3-rule, R19 run: alert decisions (equals v33)",S1
 v39.rule.clear1.de,48.6,"Filderstadt, C3-rule: percent of clear decisions with margin at least two",S1
@@ -2823,13 +2817,13 @@ v45.cap.tot.de,"11,470","Filderstadt, full year: station-hours at or above 15 ug
 v45.cap.tot.nl,"5,407","Hilversum, full year: station-hours at or above 15 ug/m3",S1
 v46.ag.bias.de,-1.23,"Filderstadt: bias of the same, ug/m3",S1
 v46.ag.bias.nl,-2.43,Hilversum: same,S1
-v46.ag.exc.de,8228,Filderstadt: station 24-h means >= 15,S1
-v46.ag.exc.nl,3174,Hilversum: station 24-h means >= 15,S1
+v46.ag.exc.de,"8,228",Filderstadt: station 24-h means >= 15,S1
+v46.ag.exc.nl,"3,174",Hilversum: station 24-h means >= 15,S1
 v46.ag.r.de,0.395,"Filderstadt: r of station-cell 24-h means, calibrated sensors (out of sample, res 7) against the station",S1
 v46.ag.r.nl,0.532,Hilversum: same,S1
 v46.ag.rec.de,0.25,Filderstadt: share of station exceedances the sensors also reach,S1
 v46.ag.rec.nl,0.20,Hilversum: same,S1
-v46.ag.seen.de,2023,Filderstadt: station 24-h means >= 15 that the calibrated sensors of the cell also reach,S1
+v46.ag.seen.de,"2,023",Filderstadt: station 24-h means >= 15 that the calibrated sensors of the cell also reach,S1
 v46.ag.seen.nl,639,"Hilversum: same, seen",S1
 v46.gru.f1.fixed,0.4408,GRU-16 F1 of the decision >= 15,S1
 v46.gru.f1.float,0.4412,"floating-point twin, same",S1
@@ -2852,26 +2846,26 @@ v47.link34.de.pct,86,percent,S1
 v47.link34.nl,0.8468,Hilversum: same,S1
 v47.link34.nl.pct,85,percent,S1
 v47.loc.int,-7.38,"intercept of the Hilversum own fit, ug/m3",S1
-v47.loc.pairs,1463,pairs of that fit at res 8,S1
+v47.loc.pairs,"1,463",pairs of that fit at res 8,S1
 v47.loc.prec.nl,0.865,Hilversum: EEA precision with the same,S1
-v47.loc.rec.nl,0.652,Hilversum: EEA recall with its own (unsound) calibration,paper S1
+v47.loc.rec.nl,0.652,Hilversum: EEA recall with its own (unsound) calibration,S1
 v47.loso.rec.de,0.234,Filderstadt: recall against the held-out station,S1
 v47.loso.rec.nl,0.262,Hilversum: same,S1
-v47.or.de,27840,Filderstadt: alert hours of the mean rule OR persistence,S1
-v47.or.nl,27105,Hilversum: same,S1
+v47.or.de,"27,840",Filderstadt: alert hours of the mean rule OR persistence,S1
+v47.or.nl,"27,105",Hilversum: same,S1
 v47.pers.m2.de,0.086,Filderstadt: persistence alerts with margin >= 2,S1
 v47.pers.m2.nl,0.267,Hilversum: same,S1
-v47.pers.only.de,7381,Filderstadt: alert hours raised by persistence alone,S1
-v47.pers.only.nl,8278,Hilversum: same,S1
+v47.pers.only.de,"7,381",Filderstadt: alert hours raised by persistence alone,S1
+v47.pers.only.nl,"8,278",Hilversum: same,S1
 v47.pers.runs,84,attack runs per region for the persistence soundness check,S1
-v48.c3p.cons,62396,C3-private constraints,S1
+v48.c3p.cons,"62,396",C3-private constraints,S1
 v48.eps.year,52560,basic composition of the per-release Laplace epsilon 1 over a year of 144 windows a day,S1
-v48.m2p.cons,123145,C3-private-m2 constraints,S1
+v48.m2p.cons,"123,145",C3-private-m2 constraints,S1
 v48.m2p.cons.perwin,422,added constraints per window,S1
 v48.m2p.equiv,"1,148,736","decisions checked, of which 956,954 have support and there the circuit form equals the exact margin bit, while it sets the bit to zero without support",S1
 v48.m2p.equiv.def,"956,954","of these, defined decisions",paper S1
 v48.m2p.floor.diff,5,decisions where the floored C3-private alert differs from exact Eq. 7,S1
-v48.m2p.mut,3214,"mutated circuit inputs, all rejected",S1
+v48.m2p.mut,"3,214","mutated circuit inputs, all rejected",S1
 v48.m2p.ratio.c56,1.25,"same, two decimals",S1
 v48.m2p.ratio.core,1.29,"same, two decimals",S1
 v48.wit.busy.r0.de,0.887,Filderstadt: busiest-window share of RISC Zero with witness generation counted,S1
@@ -2891,18 +2885,15 @@ v50.p100.de,3.2,"Filderstadt: ratio with proven parameters, same basis, rounded"
 v50.p100.nl,3.1,Hilversum: same,paper
 v51.eq.pct.de,82,Filderstadt: percent of alerts that flip under exactly mu randomly drawn sensors of the strongest attacker,paper
 v51.eq.pct.nl,61,Hilversum: same,paper
-v51.m2p.extra.pct,42,percent more proving time of C3-private with its margin bit than of the mean-rule alert proof,paper
 v51.tog.cells.de,9,"Filderstadt: cells with a reference station in the toggle attack, year",S1
 v51.tog.cells.nl,4,Hilversum: same,S1
-v52.med.gain.nl,9,Hilversum: points of robust share gained by the median,paper
-v53.busy.packed.de,0.9,"busiest window, one proof per core, percent",S1
+v53.busy.packed.de,1.0,"busiest window, one proof per core, percent",S1
 v53.busy.whole.de,13.8,"busiest window, whole server per proof with witness generation, percent",S1
 v53.c2.cores,1.37,"packed core-seconds of C2 at B = 16, Groth16, with witness generation (1.3711)",S1
 v53.c2.more,5.1,"average proofs of the final design over those of the published cells, both towns",paper
-v53.c3m2.cores,7.50,packed core-seconds of C3-private-m2 (5.810 x 1.2912),S1
 v53.cells.all.de,162.86,"cells with a reading per window, mean of the year",S1
 v53.cells.all.nl,128.01,"same, Hilversum",S1
-v53.cells.max.de,176,largest number of cells with a reading in one window,S1
+v53.cells.max.de,176,largest number of cells with a reading in one window,paper S1
 v53.cells.pub.de,31.71,"published cells per window, mean",S1
 v53.cells.pub.nl,25.12,"same, Hilversum",S1
 v53.m2p.circ,540,real decisions run through the C3-private-m2 circuit,paper S1
@@ -2911,14 +2902,14 @@ v53.or.rec.nl,0.410,Hilversum: same,S1
 v53.p3.proven.bits,58,"proven security of the default Plonky3 parameters, bits",paper S1
 v53.pers.cap.or,30,"same, mean rule or persistence",S1
 v53.pers.cap.term,34,"Hilversum, 40 %: undecided capped flips of the persistence term",S1
-v53.price.de,0.09,"Filderstadt: final design on the classical path, USD per sensor-month, packed basis with witness generation",paper
-v53.price.de.x,0.0913,"Filderstadt, unrounded",S1
-v53.price.nl,0.07,Hilversum: same,paper
-v53.price.nl.x,0.0694,"Hilversum, unrounded",S1
+v53.price.de,0.10,"Filderstadt: final design on the classical path, USD per sensor-month, packed basis with witness generation",paper
+v53.price.de.x,0.1033,"Filderstadt, unrounded",S1
+v53.price.nl,0.08,Hilversum: same,paper
+v53.price.nl.x,0.0784,"Hilversum, unrounded",S1
 v53.price.old.de,0.0312,"Filderstadt: published cells and mean rule, unrounded",S1
 v53.price.old.nl,0.0248,Hilversum: same,S1
-v53.priv.djf.de,14.9,"C3-private, block djf: percent of alerts with margin at least two",paper S1
-v53.priv.djf.nl,28.3,"C3-private, block djf: percent of alerts with margin at least two",paper S1
+v53.priv.djf.de,14.9,"C3-private, block djf: percent of alerts with margin at least two",S1
+v53.priv.djf.nl,28.3,"C3-private, block djf: percent of alerts with margin at least two",S1
 v53.priv.jja.de,2.4,"C3-private, block jja: percent of alerts with margin at least two",S1
 v53.priv.jja.nl,0.9,"C3-private, block jja: percent of alerts with margin at least two",S1
 v53.priv.mam.de,2.9,"C3-private, block mam: percent of alerts with margin at least two",S1
@@ -2957,10 +2948,8 @@ v54.st.nl,937,"Hilversum, year, station cells: same, device that knows the last 
 v54.tog.de,"5,379","Filderstadt, year, station cells: honest-supported alert hours muted, informed device, reference band",S1
 v54.tog.nl,"1,223","Hilversum, year, station cells: honest-supported alert hours muted, informed device, reference band",S1
 v55.flips,"1,530,448",C3-private decisions changed in these runs,S1
-v55.hi0.de,14,upper end,paper S1
-v55.hi0.nl,41,upper end,paper
-v55.lo0.de,5,"Filderstadt, C3-private: lower end, rounded",paper S1
-v55.lo0.nl,12,"Hilversum, C3-private: lower end, rounded",paper
+v55.hi0.de,14,upper end,S1
+v55.lo0.de,5,"Filderstadt, C3-private: lower end, rounded",S1
 v55.m.de.d1.alerts,"20,459","Filderstadt, daily mean, reference 1 h late: alerts",S1
 v55.m.de.d1.eea,0.234,"Filderstadt, daily mean, reference 1 h late: recall of station exceedances",S1
 v55.m.de.d1.hi,13.2,"Filderstadt, daily mean, reference 1 h late: upper end",S1
@@ -3074,7 +3063,7 @@ v55.p.nl.d5.m2,25.7,"Hilversum, C3-private, reference 5 h late: percent of alert
 v55.p.nl.d5.prec,0.981,"Hilversum, C3-private, reference 5 h late: precision against the honest sensors",S1
 v55.p.nl.d5.rec,0.594,"Hilversum, C3-private, reference 5 h late: recall against the honest sensors",S1
 v55.rec.shift.max,0.004,largest change of the recall against the honest sensors,S1
-v55.runs,168,"attack runs with a late reference, seven value attacks at 40 %, three delays, four blocks, two towns",paper S1
+v55.runs,168,"attack runs with a late reference, seven value attacks at 40 %, three delays, four blocks, two towns",S1
 v56.alert.de,1.3,Filderstadt: percent of device-hours in which removing the device's readings changes it: alert bit flips,paper S1
 v56.alert.nl,1.0,Hilversum: percent of device-hours in which removing the device's readings changes it: alert bit flips,paper S1
 v56.any.de,44,Filderstadt: percent of device-hours in which removing the device's readings changes it: any public bit changes,S1
@@ -3089,7 +3078,7 @@ v57.else.de,16,Filderstadt: percent of the C3-private alerts elsewhere with a ma
 v57.else.nl,30,Hilversum: same,S1
 v57.eu.cl.de,0.038,"Filderstadt: classical path at the EU tariff, packed basis",S1
 v57.eu.cl.nl,0.031,Hilversum: same,S1
-v57.eu.price.de,0.10,"Filderstadt: final design at the EU household tariff, USD per sensor-month",S1
+v57.eu.price.de,0.11,"Filderstadt: final design at the EU household tariff, USD per sensor-month",S1
 v57.eu.price.nl,0.08,Hilversum: same,S1
 v57.eu.ratio.de,1.74,"Filderstadt: quantum-safe over classical at the EU tariff, packed basis",S1
 v57.eu.ratio.nl,1.67,Hilversum: same,S1
@@ -3107,8 +3096,6 @@ v57.k4.prec.de,0.925,Filderstadt: k_min 4: precision against the honest mean,S1
 v57.k4.prec.nl,0.974,Hilversum: same,S1
 v57.k4.rec.de,0.473,Filderstadt: k_min 4: recall,S1
 v57.k4.rec.nl,0.615,Hilversum: same,S1
-v57.k5.ev.de,35,k_min 5: percent of the honest exceedances in cells that still publish,paper
-v57.k5.ev.nl,28,k_min 5: percent of the honest exceedances in cells that still publish,paper
 v57.k5.prec.de,0.953,Filderstadt: k_min 5: precision,S1
 v57.k5.prec.nl,0.963,Hilversum: same,S1
 v57.k5.rec.de,0.448,Filderstadt: k_min 5: recall,S1
@@ -3121,9 +3108,13 @@ v57.or.prec.nl,0.732,Hilversum: same,S1
 v57.recall.all.de,53,"Filderstadt: C3-private, percent of the honest exceedances found over all evaluated cell-hours",paper
 v57.recall.all.nl,52,Hilversum: same,paper
 v57.reg.prec.de,0.941,Filderstadt: same: precision,S1
+v57.reg.prec.de.t,0.94,"two decimals, rounded from four (Table 2)",paper
 v57.reg.prec.nl,0.937,Hilversum: same,S1
-v57.reg.rec.de,0.835,Filderstadt: alerts on the regional mean alone: recall against the stations,paper S1
-v57.reg.rec.nl,0.904,Hilversum: same,paper S1
+v57.reg.prec.nl.t,0.94,"two decimals, rounded from four (Table 2)",paper
+v57.reg.rec.de,0.835,Filderstadt: alerts on the regional mean alone: recall against the stations,S1
+v57.reg.rec.de.t,0.84,"two decimals, rounded from four (Table 2)",paper
+v57.reg.rec.nl,0.904,Hilversum: same,S1
+v57.reg.rec.nl.t,0.90,"two decimals, rounded from four (Table 2)",paper
 v57.rule.diff,0.03,upper bound of the difference between C3-private and the mean rule in recall and precision (0.028),paper
 v57.shift.clear,1.4,"late reference: largest change of the share of clear decisions with margin two, points",S1
 v57.shift.max,0.4,"late reference: bound of the change of the robust share, points (0.31)",paper S1
@@ -3173,38 +3164,44 @@ v58.st.pct.de,77,Filderstadt: percent muted with the last published count,paper
 v58.st.pct.nl,67,Hilversum: percent muted with the last published count,paper
 v58.tog.de,"22,752","Filderstadt: honest-supported alert hours muted by the informed device, release rule, history variant",paper S1
 v58.tog.nl,"16,196",Hilversum: same,paper S1
+v58.tog.pct.de,99.8,percent of honest-supported hours muted,paper
+v58.tog.pct.nl,99.9,same,paper
 v58.togp.de,"22,776",Filderstadt: muted under the parity variant,S1
 v58.togp.nl,"16,241",Hilversum: same,S1
-v59.alerts.de,"8,212","Filderstadt: later months, C3-private alerts",S1
-v59.alerts.nl,"6,238",Hilversum: same,S1
+v59.alerts.de,"8,212","Filderstadt: later months, C3-private alerts",paper S1
+v59.alerts.nl,"6,238",Hilversum: same,paper S1
 v59.days,51,days of decisions after the study year,paper S1
 v59.eea.de,0.529,Filderstadt: recall against the stations,S1
+v59.eea.de.t,0.53,"two decimals, rounded from four (Table 2)",paper
 v59.eea.nl,0.518,Hilversum: same,S1
+v59.eea.nl.t,0.52,"two decimals, rounded from four (Table 2)",paper
 v59.flips,"157,617",their flips,S1
-v59.hi.de,9.1,"Filderstadt: same, upper end",S1
-v59.hi.nl,43.3,Hilversum: same,S1
-v59.lo.de,0.3,"Filderstadt: same, lower end over cells",S1
-v59.lo.nl,12.5,Hilversum: same,S1
+v59.hi.de,9.1,"Filderstadt: same, upper end",paper S1
+v59.hi.nl,43.3,Hilversum: same,paper S1
+v59.lo.de,0.3,"Filderstadt: same, lower end over cells",paper S1
+v59.lo.nl,12.5,Hilversum: same,paper S1
 v59.m2.de,4.3,Filderstadt: percent with a margin of at least two,paper S1
 v59.m2.nl,27.7,Hilversum: same,paper S1
 v59.prec.de,0.994,Filderstadt: precision,S1
+v59.prec.de.t,0.99,"two decimals, rounded from four (Table 2)",paper
 v59.prec.nl,0.998,Hilversum: same,S1
+v59.prec.nl.t,1.00,"two decimals, rounded from four (Table 2)",paper
 v59.rec.de,0.903,Filderstadt: recall against the honest sensors,S1
+v59.rec.de.t,0.90,"two decimals, rounded from four (Table 2)",paper
 v59.rec.nl,0.849,Hilversum: same,S1
+v59.rec.nl.t,0.85,"two decimals, rounded from four (Table 2)",paper
 v59.rule.de,4.3,"Filderstadt: mean rule, percent with a margin of at least two",S1
 v59.rule.nl,26.5,Hilversum: same,S1
-v59.runs,42,"C3-private attack runs, both towns",paper S1
-v59.stcells.de,5,Filderstadt: station cells with support,S1
-v59.stcells.nl,1,Hilversum: same,S1
+v59.runs,42,"C3-private attack runs, both towns",S1
+v59.stcells.de,5,Filderstadt: station cells with support,paper S1
+v59.stcells.nl,1,Hilversum: same,paper S1
 v59.three.de,61,Filderstadt: percent of the alerts in cells with exactly three sensors,S1
 v59.threew.de,47,"Filderstadt, winter block of the study year: percent of the C3-private alerts in cells with exactly three sensors",S1
 v60.limit,24,search limit of the repeat that decides the capped persistence flips,S1
-v61.lost.de,1.3,Filderstadt: percent of honest-supported hours lost to the strongest presence-only device,paper
-v61.lost.nl,1.2,Hilversum: percent of honest-supported hours lost to the strongest presence-only device,paper
+v61.lost.de,1.3,Filderstadt: percent of honest-supported hours lost to the strongest presence-only device,paper S1
+v61.lost.nl,1.2,Hilversum: percent of honest-supported hours lost to the strongest presence-only device,paper S1
 v61.n.de,349,Filderstadt: honest-supported C3-private alert hours lost to the strongest presence-only device,S1
 v61.n.nl,256,Hilversum: same,S1
-v61.two.de,78,Filderstadt: percent of the robust C3-private alerts whose margin is exactly two,paper
-v61.two.nl,44,Hilversum: same,paper
 v61.uns.de,"9,827","Filderstadt: alert hours that honest devices do not support on their own, one device always on",S1
 v61.uns.nl,"6,973",Hilversum: same,S1
 v61.unsup.de,27,Filderstadt: percent of the alert hours without honest support of their own,paper
@@ -3219,8 +3216,8 @@ v63.p1.djf.de,0.441,"P1, persistence F1 against the stations without attack, Fil
 v63.p1.djf.nl,0.460,"same, Hilversum winter",S1
 v63.p1.mam.de,0.416,"same, spring",S1
 v63.p1.mam.nl,0.534,"same, spring",S1
-v63.pack.de,4.8,"Filderstadt: final design, seconds per mean window packed on 56 cores with witness generation",S1
-v63.pack.nl,3.8,Hilversum: same,S1
+v63.pack.de,5.5,"Filderstadt: final design, seconds per mean window packed on 56 cores with witness generation",S1
+v63.pack.nl,4.4,Hilversum: same,S1
 v64.at.bias.10.de,14,"Filderstadt, C3-private, attack bias at 10 %: percent of the raised alerts that are false",S1
 v64.at.bias.10.nl,14,"Hilversum, C3-private, attack bias at 10 %: percent of the raised alerts that are false",S1
 v64.at.bias.20.de,25,"Filderstadt, C3-private, attack bias at 20 %: percent of the raised alerts that are false",S1
@@ -3302,8 +3299,8 @@ v64.loc.n.de,185,Filderstadt: local C3-private alerts in cells with a station va
 v64.loc.n.nl,11,Hilversum: same,paper S1
 v64.loc.y.de,37,"Filderstadt: of these, with a station exceedance",paper S1
 v64.loc.y.nl,1,Hilversum: same,paper S1
-v64.prec.one,0.971,Filderstadt: same for alerts with a margin of one,S1
-v64.prec.rob,0.898,Filderstadt: precision of robust C3-private alerts against the honest mean,S1
+v64.prec.one,0.971,Filderstadt: same for alerts with a margin of one,paper S1
+v64.prec.rob,0.898,Filderstadt: precision of robust C3-private alerts against the honest mean,paper S1
 v64.qcnox.pct,38,FILTER QC without the exemption on the reference band: percent fewer decisions changed,S1
 v64.raw.bias.de,-4.38,Filderstadt: bias of the raw sensors,S1
 v64.raw.bias.nl,-5.04,Hilversum: same,S1
@@ -3328,15 +3325,12 @@ v64.ty.r.tr.nl,0.466,Hilversum: r at traffic stations,S1
 v64.ty.tr.de,7,Filderstadt: traffic stations among the PM2.5 stations,paper S1
 v64.ty.tr.nl,4,Hilversum: traffic stations,paper S1
 v64.unsized,838,"busiest window of the final design with B = 1,024 for every cell, whole server per proof, s",S1
-v64.wint.pct,87,Filderstadt: percent of the robust C3-private alerts that fall in winter,paper S1
+v64.wint.pct,87,Filderstadt: percent of the robust C3-private alerts that fall in winter,S1
 v65.acc.hi.de,40,Filderstadt: settings with a significantly higher error against the honest mean,S1
 v65.acc.hi.nl,46,Hilversum: same,S1
 v65.acc.n,55,attack settings of P2-anch against P1,S1
-v65.c2mm,1.010,cost of C2-mm relative to C2,S1
 v65.c3n.de,33.3,Filderstadt: alert proofs of the final design per hour,S1
 v65.c3n.nl,26.2,Hilversum: same,S1
-v65.cell.max.de,17,"Filderstadt: share of the largest cell, percent (16.6)",paper
-v65.cell.max.nl,11,Hilversum: same (10.8),paper
 v65.cell.min,95,"smallest share of honest-supported alert hours that the toggling device removes within a cell, both towns, rounded down, percent",paper
 v65.ep.n.de,450,Filderstadt: C3-private alert episodes,S1
 v65.ep.n.nl,436,Hilversum: C3-private alert episodes,S1
@@ -3346,13 +3340,13 @@ v65.hum.de,44,"Filderstadt: readings at a relative humidity above 95 percent, pe
 v65.hum.nl,45,Hilversum: same,S1
 v65.lat.also.nl,"1,565","Hilversum, later months: robust C3-private alerts that the stations also raise",S1
 v65.lat.l.de,"1,528","Filderstadt, later months: local C3-private alerts, none robust",S1
-v65.lat.l.nl,865,"Hilversum, later months: local C3-private alerts",paper S1
-v65.lat.lr.nl,160,"Hilversum, later months: local C3-private alerts that withstand one compromised sensor",paper S1
+v65.lat.l.nl,865,"Hilversum, later months: local C3-private alerts",S1
+v65.lat.lr.nl,160,"Hilversum, later months: local C3-private alerts that withstand one compromised sensor",S1
 v65.lat.r.nl,"1,725","Hilversum, later months: robust C3-private alerts",S1
 v65.link34.day.de,16,"Filderstadt: device-days relinked whole in cells of three or four sensors, percent",S1
 v65.link34.day.nl,17,Hilversum: same,S1
-v65.r2.hi,0.54,largest,paper S1
-v65.r2.lo,0.48,smallest R2 of the calibration fits,paper S1
+v65.r2.hi,0.54,largest,S1
+v65.r2.lo,0.48,smallest R2 of the calibration fits,S1
 v65.sp.d.de,7.8,"Filderstadt: difference, points",S1
 v65.sp.d.nl,4.6,"Hilversum: difference, points",S1
 v65.sp.hi.de,26.0,Filderstadt: upper end,S1
@@ -3371,14 +3365,14 @@ v65.up.b.de,"73,465",Filderstadt: alert hours of the toggle run without a band,S
 v65.up.b.nl,"47,152",Hilversum: same,S1
 v65.up.n.de,"6,320",Filderstadt: alert hours that the device with the last published count raises,S1
 v65.up.n.nl,"5,398",Hilversum: same,S1
-v66.at.low.10.de,16,"Filderstadt, C3-private, adaptive low incl. open band at 10 %: percent lost",paper S1
-v66.at.low.10.nl,25,"Hilversum, C3-private, adaptive low incl. open band at 10 %: percent lost",paper S1
+v66.at.low.10.de,16,"Filderstadt, C3-private, adaptive low incl. open band at 10 %: percent lost",S1
+v66.at.low.10.nl,25,"Hilversum, C3-private, adaptive low incl. open band at 10 %: percent lost",S1
 v66.at.low.20.de,38,"Filderstadt, C3-private, adaptive low incl. open band at 20 %: percent lost",S1
 v66.at.low.20.nl,35,"Hilversum, C3-private, adaptive low incl. open band at 20 %: percent lost",S1
 v66.at.low.40.de,61,"Filderstadt, C3-private, adaptive low incl. open band at 40 %: percent lost",S1
 v66.at.low.40.nl,69,"Hilversum, C3-private, adaptive low incl. open band at 40 %: percent lost",S1
-v66.at.top.10.de,60,"Filderstadt, C3-private, adaptive top incl. open band at 10 %: percent false",paper S1
-v66.at.top.10.nl,61,"Hilversum, C3-private, adaptive top incl. open band at 10 %: percent false",paper S1
+v66.at.top.10.de,60,"Filderstadt, C3-private, adaptive top incl. open band at 10 %: percent false",S1
+v66.at.top.10.nl,61,"Hilversum, C3-private, adaptive top incl. open band at 10 %: percent false",S1
 v66.at.top.20.de,75,"Filderstadt, C3-private, adaptive top incl. open band at 20 %: percent false",S1
 v66.at.top.20.nl,73,"Hilversum, C3-private, adaptive top incl. open band at 20 %: percent false",S1
 v66.at.top.40.de,85,"Filderstadt, C3-private, adaptive top incl. open band at 40 %: percent false",S1
@@ -3392,56 +3386,53 @@ v66.nat.r.nl,2.1,Hilversum: same,S1
 v66.nat.rob,105,robust alerts removed in each town,S1
 v66.open.flips,"426,139",their flips of C3-private,S1
 v66.open.runs,48,"runs of the adaptive attacker that also posts the edges of an open band, C3-private",paper S1
-v66.pres.hi.de,1.7,upper end,paper
-v66.pres.hi.nl,1.6,upper end (1.65),paper
-v66.pres.lo.de,1.1,"Filderstadt: presence-only device against C3-private, lower end, percent",paper
-v66.pres.lo.nl,0.9,Hilversum: lower end,paper
+v66.pres.hi.de,1.7,upper end,S1
+v66.pres.hi.nl,1.6,upper end (1.65),S1
+v66.pres.lo.de,1.1,"Filderstadt: presence-only device against C3-private, lower end, percent",S1
+v66.pres.lo.nl,0.9,Hilversum: lower end,S1
 v66.t25.de,0.3,"Filderstadt: C3-private alerts at 25 ug/m3 with a margin of at least two, percent",paper S1
 v66.t25.n.de,"3,194",Filderstadt: C3-private alerts at 25 ug/m3,S1
 v66.t25.n.nl,"3,291",Hilversum: same,S1
 v66.t25.nl,20,Hilversum: same,paper S1
-v66.t50.n.de,212,"Filderstadt: C3-private alerts at 50 ug/m3, none robust",paper S1
-v66.t50.n.nl,251,"Hilversum: same, none robust",paper S1
+v66.t50.n.de,212,"Filderstadt: C3-private alerts at 50 ug/m3, none robust",S1
+v66.t50.n.nl,251,"Hilversum: same, none robust",S1
 v67.cell.max.de,6,"Filderstadt: largest share of honest-supported C3-private alert hours lost in one cell, percent",paper
 v67.cell.max.nl,16,Hilversum: same (10 of 63 h),paper
 v67.cov,0.7,minimum hourly coverage in the region rule,S1
 v67.stale,9,"percent of all C3-private alert hours lost to the device that knows the last published count, both towns",paper
 v68.b,16,batch capacity in the price of the final design,S1
-v68.c3r,5.27,packed core-seconds of C3-rule,S1
 v68.thr,16,C3-private attack runs at 25 and 50 ug/m3,S1
-v68.week.de,65,"Filderstadt: share of robust C3-private alerts within seven consecutive days, percent",paper
-v69.bf.10.de,1.3,"Filderstadt, same: percent of the false alerts that carry the bit (1.3)",S1
-v69.bf.10.nl,14,"Hilversum, same: percent of the false alerts that carry the bit (13.8)",S1
-v69.bf.20.de,7.8,"Filderstadt, same: percent of the false alerts that carry the bit (7.8)",S1
-v69.bf.20.nl,22,"Hilversum, same: percent of the false alerts that carry the bit (21.7)",S1
-v69.bf.40.de,21,"Filderstadt, same: percent of the false alerts that carry the bit (20.5)",S1
-v69.bf.40.nl,31,"Hilversum, same: percent of the false alerts that carry the bit (31.2)",S1
-v69.fb.10.de,11,"Filderstadt, top of the band at 10 %: percent of the C3-private alerts with a set bit that are false (10.8)",paper S1
-v69.fb.10.nl,39,"Hilversum, top of the band at 10 %: percent of the C3-private alerts with a set bit that are false (38.7)",paper S1
-v69.fb.20.de,52,"Filderstadt, top of the band at 20 %: percent of the C3-private alerts with a set bit that are false (51.5)",S1
-v69.fb.20.nl,60,"Hilversum, top of the band at 20 %: percent of the C3-private alerts with a set bit that are false (60.3)",S1
-v69.fb.40.de,79,"Filderstadt, top of the band at 40 %: percent of the C3-private alerts with a set bit that are false (79.0)",S1
-v69.fb.40.nl,75,"Hilversum, top of the band at 40 %: percent of the C3-private alerts with a set bit that are false (74.5)",S1
-v69.n2.de,9,"Filderstadt, 40 %, 2 compromised sensors: percent of honest clear decisions that become an alert with the bit (8.6)",S1
-v69.n2.nl,10,"Hilversum, 40 %, 2 compromised sensors: percent of honest clear decisions that become an alert with the bit (9.7)",S1
-v69.n3.de,24,"Filderstadt, 40 %, 3 compromised sensors: percent of honest clear decisions that become an alert with the bit (23.9)",S1
-v69.n3.nl,31,"Hilversum, 40 %, 3 compromised sensors: percent of honest clear decisions that become an alert with the bit (30.8)",S1
-v69.n4.de,51,"Filderstadt, 40 %, 4+ compromised sensors: percent of honest clear decisions that become an alert with the bit (50.9)",S1
-v69.n4.nl,52,"Hilversum, 40 %, 4+ compromised sensors: percent of honest clear decisions that become an alert with the bit (52.0)",S1
-v69.runs,48,C3-private runs of R45,S1
-v70.bf3.hi,84,"same, largest (83.5)",S1
-v70.bf3.lo,26,three or more compromised sensors in the cell: smallest percent of false alerts that carry the bit (25.9),S1
-v70.ci.10.de,11,"Filderstadt, constant injection at 10 %: percent of the set bits that are false (10.8)",S1
-v70.ci.10.nl,32,"Hilversum, constant injection at 10 %: percent of the set bits that are false (31.7)",S1
-v70.ci.20.de,51,same at 20 % (51.3),S1
-v70.ci.20.nl,51,same at 20 % (51.1),S1
-v70.ci.40.de,79,same at 40 % (78.9),S1
-v70.ci.40.nl,69,same at 40 % (69.4),S1
-v70.fb.max.de,21,"Filderstadt, same, summer block, the largest (20.5)",S1
-v70.fb.max.nl,86,"Hilversum, 10 % at the top of the band, summer block: percent of the set bits that are false (86.2)",paper S1
-v70.fin.max.pct,25,"upper bound of the share of the final design in the window that closes the hour, percent",paper
-v70.fin.packed.de,1.6,"final design, one proof per core, same window, percent",S1
-v70.fin.whole.de,22.8,"final design, whole server per proof with witness generation, same window, percent",S1
+v69.bf.10.de,4.6,"Filderstadt, same: percent of the false alerts that carry the bit (mean of five seeds)",S1
+v69.bf.10.nl,14,"Hilversum, same: percent of the false alerts that carry the bit (mean of five seeds)",S1
+v69.bf.20.de,12,"Filderstadt, same: percent of the false alerts that carry the bit (mean of five seeds)",S1
+v69.bf.20.nl,21,"Hilversum, same: percent of the false alerts that carry the bit (mean of five seeds)",S1
+v69.bf.40.de,23,"Filderstadt, same: percent of the false alerts that carry the bit (mean of five seeds)",S1
+v69.bf.40.nl,31,"Hilversum, same: percent of the false alerts that carry the bit (mean of five seeds)",S1
+v69.fb.10.de,25,"Filderstadt, top of the band at 10 %: percent of the C3-private alerts with a set bit that are false (mean of five seeds)",paper S1
+v69.fb.10.nl,38,"Hilversum, top of the band at 10 %: percent of the C3-private alerts with a set bit that are false (mean of five seeds)",paper S1
+v69.fb.20.de,59,"Filderstadt, top of the band at 20 %: percent of the C3-private alerts with a set bit that are false (mean of five seeds)",S1
+v69.fb.20.nl,59,"Hilversum, top of the band at 20 %: percent of the C3-private alerts with a set bit that are false (mean of five seeds)",S1
+v69.fb.40.de,80,"Filderstadt, top of the band at 40 %: percent of the C3-private alerts with a set bit that are false (mean of five seeds)",S1
+v69.fb.40.nl,75,"Hilversum, top of the band at 40 %: percent of the C3-private alerts with a set bit that are false (mean of five seeds)",S1
+v69.n2.de,8,"Filderstadt, 40 %, 2 compromised sensors: percent of honest clear decisions that become an alert with the bit (mean of five seeds)",S1
+v69.n2.nl,10,"Hilversum, 40 %, 2 compromised sensors: percent of honest clear decisions that become an alert with the bit (mean of five seeds)",S1
+v69.n3.de,30,"Filderstadt, 40 %, 3 compromised sensors: percent of honest clear decisions that become an alert with the bit (mean of five seeds)",S1
+v69.n3.nl,34,"Hilversum, 40 %, 3 compromised sensors: percent of honest clear decisions that become an alert with the bit (mean of five seeds)",S1
+v69.n4.de,55,"Filderstadt, 40 %, 4+ compromised sensors: percent of honest clear decisions that become an alert with the bit (mean of five seeds)",S1
+v69.n4.nl,49,"Hilversum, 40 %, 4+ compromised sensors: percent of honest clear decisions that become an alert with the bit (mean of five seeds)",S1
+v69.runs,240,C3-private runs of R45 (mean of five seeds),S1
+v70.bf3.hi,81,"same, largest (mean of five seeds)",S1
+v70.bf3.lo,37,three or more compromised sensors in the cell: smallest percent of false alerts that carry the bit (mean of five seeds),S1
+v70.ci.10.de,25,"Filderstadt, constant injection at 10 %: percent of the set bits that are false (mean of five seeds)",S1
+v70.ci.10.nl,28,"Hilversum, constant injection at 10 %: percent of the set bits that are false (mean of five seeds)",S1
+v70.ci.20.de,58,same at 20 % (mean of five seeds),S1
+v70.ci.20.nl,49,same at 20 % (mean of five seeds),S1
+v70.ci.40.de,80,same at 40 % (mean of five seeds),S1
+v70.ci.40.nl,70,same at 40 % (mean of five seeds),S1
+v70.fb.max.de,35,"Filderstadt, same, summer block, the largest (mean of five seeds)",S1
+v70.fb.max.nl,88,"Hilversum, 10 % at the top of the band, summer block: percent of the set bits that are false (mean of five seeds)",paper S1
+v70.fin.packed.de,1.7,"final design, one proof per core, same window, percent",S1
+v70.fin.whole.de,22.8,"final design, whole server per proof with witness generation, same window, percent",paper S1
 v70.peak.cl.de,0.027,"classical path, Filderstadt, utilisation of the window that closes the hour",S1
 v70.peak.cl.de.pct,2.7,"classical path, busiest Filderstadt window when it also closes the hour, percent of the window",paper
 v70.peak.cl.nl,0.022,"same, Hilversum",S1
@@ -3453,3 +3444,261 @@ v70.peak.pq.de.pct,0.9,"quantum-safe path, same (0.93)",paper
 v70.peak.r0.de,1.78,"RISC Zero path, Filderstadt, same",S1
 v70.peak.r0.nl,1.44,"RISC Zero path, Hilversum, same",S1
 v70.peak.wit.pct,7.9,"classical path with witness generation, Filderstadt, window that closes the hour, percent",paper
+v70b.batch.de,12.0,"R34 batch: with 41 alert proofs, s",paper S1
+v70b.batch.nl,11.5,"R34 batch: Hilversum with alert proofs, s",S1
+v70b.batch.pct,2.0,"R34 batch: same, percent of the window",paper
+v70b.c2,1.68,"R34, packed core-seconds: C2",S1
+v70b.c2mm,1.64,"R34, packed core-seconds: C2-mm at B = 16",S1
+v70b.c3m2,7.45,"R34, packed core-seconds: C3-private-m2",S1
+v70b.c3r,5.28,"R34, packed core-seconds: C3-rule",S1
+v70b.cells,41,R34 batch: evaluated cells of Filderstadt,paper S1
+v70b.cells.max.nl,136,R34 batch: average proofs of the busiest Hilversum window,S1
+v70b.only.de,5.9,"R34 batch: 176 average proofs, s",S1
+v70b.only.nl,5.0,"R34 batch: Hilversum average proofs, s",S1
+v70b.ratio.de,3.1,"price over the mean rule, same session, Filderstadt",S1
+v70b.ratio.nl,2.9,"same, Hilversum",S1
+v71.d10.lo.nl,57,percent robust (56.6),paper
+v71.d46.hi.de,49,percent robust (48.9),paper
+v71.d46.hi.nl,35,percent robust (34.7),paper
+v71.d46.lo.de,0.4,percent robust,paper
+v71.d46.lo.nl,0.3,percent robust,paper
+v71.dp1,26.8,"percent, eps 1, rounded down (26.89)",paper S1
+v71.dp5,0.66,"percent, eps 5, rounded down (0.669)",S1
+v71.exp.de,3.9,"expected percent robust, later days",paper S1
+v71.exp.nl,22.7,"same, Hilversum",paper S1
+v71.hi.djf.de,40.4,"same, winter before",paper
+v71.hi.new.de,1.6,percent of alerts at a level of 30 or more,paper
+v71.lv1,20,lower limit of the regional level,paper S1
+v71.lv2,30,upper limit,paper S1
+v71.m1,17,cell mean of the first example,paper
+v71.m2,20,cell mean of the second example,paper
+v71.n17,11,sensors needed at 17,paper
+v71.n20,5,sensors needed at 20,paper
+v71.prec.cl.de.t,0.96,"two decimals, rounded from four (Table 2)",paper
+v71.prec.cl.nl.t,0.98,"two decimals, rounded from four (Table 2)",paper
+v71.prec.st.de.t,0.90,"two decimals, rounded from four (Table 2)",paper
+v71.prec.st.nl.t,0.96,"two decimals, rounded from four (Table 2)",paper
+v71.prec.stn.de.t,0.96,"two decimals, rounded from four (Table 2)",paper
+v71.prec.stn.nl.t,1.00,"two decimals, rounded from four (Table 2)",paper
+v71.pres.de,1.2,"later months, C3-private, presence only",paper
+v71.pres.nl,0.7,same,paper
+v71.r.de,0.395,calibrated 24-h cell mean against the station,paper
+v71.r.nl,0.532,calibrated 24-h cell mean against the station,paper
+v71.r2.de,-0.19,calibrated 24-h cell mean against the station,paper
+v71.r2.nl,0.18,calibrated 24-h cell mean against the station,paper
+v71.rec.cl.de.t,0.62,"two decimals, rounded from four (Table 2)",paper
+v71.rec.cl.nl.t,0.59,"two decimals, rounded from four (Table 2)",paper
+v71.rec.st.de.t,0.23,"two decimals, rounded from four (Table 2)",paper
+v71.rec.st.nl.t,0.29,"two decimals, rounded from four (Table 2)",paper
+v71.runs.new,21,runs per town,paper
+v71.sim,"17,596",random cells checked,S1
+v71.sp.cl.de.t,0.37,"two decimals, rounded from four (Table 2)",paper
+v71.sp.cl.nl.t,0.51,"two decimals, rounded from four (Table 2)",paper
+v71.sp.cln.de.t,0.57,"two decimals, rounded from four (Table 2)",paper
+v71.sp.cln.nl.t,0.59,"two decimals, rounded from four (Table 2)",paper
+v71.sp.stn.de.t,0.94,"two decimals, rounded from four (Table 2)",paper
+v71.sp.stn.nl.t,0.96,"two decimals, rounded from four (Table 2)",paper
+v71.sr.cl.de.t,0.47,"two decimals, rounded from four (Table 2)",paper
+v71.sr.cl.nl.t,0.46,"two decimals, rounded from four (Table 2)",paper
+v71.sr.cln.de.t,0.74,"two decimals, rounded from four (Table 2)",paper
+v71.sr.cln.nl.t,0.74,"two decimals, rounded from four (Table 2)",paper
+v71.sr.stn.de.t,0.90,"two decimals, rounded from four (Table 2)",paper
+v71.sr.stn.nl.t,0.98,"two decimals, rounded from four (Table 2)",paper
+v71.t.de.10.a.c,2,cells,S1
+v71.t.de.10.a.hi,0.0,upper end over cells,S1
+v71.t.de.10.a.lo,0.0,lower end over cells,S1
+v71.t.de.10.a.n,156,alerts,S1
+v71.t.de.10.a.p,0.0,"Filderstadt, 10 or more sensors, below 20: percent robust",S1
+v71.t.de.10.b.c,2,cells,S1
+v71.t.de.10.b.hi,4.2,upper end over cells,S1
+v71.t.de.10.b.lo,3.0,lower end over cells,S1
+v71.t.de.10.b.n,277,alerts,S1
+v71.t.de.10.b.p,3.6,"Filderstadt, 10 or more sensors, 20 to 30: percent robust",paper S1
+v71.t.de.10.c.c,2,cells,S1
+v71.t.de.10.c.hi,81.5,upper end over cells,S1
+v71.t.de.10.c.lo,76.7,lower end over cells,S1
+v71.t.de.10.c.n,301,alerts,S1
+v71.t.de.10.c.p,79.1,"Filderstadt, 10 or more sensors, 30 or more: percent robust",S1
+v71.t.de.3.a.c,13,cells,S1
+v71.t.de.3.a.hi,0.0,upper end over cells,S1
+v71.t.de.3.a.lo,0.0,lower end over cells,S1
+v71.t.de.3.a.n,"5,277",alerts,S1
+v71.t.de.3.a.p,0.0,"Filderstadt, 3 sensors, below 20: percent robust",S1
+v71.t.de.3.b.c,14,cells,S1
+v71.t.de.3.b.hi,0.0,upper end over cells,S1
+v71.t.de.3.b.lo,0.0,lower end over cells,S1
+v71.t.de.3.b.n,"2,146",alerts,S1
+v71.t.de.3.b.p,0.0,"Filderstadt, 3 sensors, 20 to 30: percent robust",S1
+v71.t.de.3.c.c,17,cells,S1
+v71.t.de.3.c.hi,0.0,upper end over cells,S1
+v71.t.de.3.c.lo,0.0,lower end over cells,S1
+v71.t.de.3.c.n,"1,527",alerts,S1
+v71.t.de.3.c.p,0.0,"Filderstadt, 3 sensors, 30 or more: percent robust",S1
+v71.t.de.46.a.c,16,cells,S1
+v71.t.de.46.a.hi,0.6,upper end over cells,S1
+v71.t.de.46.a.lo,0.0,lower end over cells,S1
+v71.t.de.46.a.n,"4,166",alerts,S1
+v71.t.de.46.a.p,0.4,"Filderstadt, 4 to 6 sensors, below 20: percent robust",S1
+v71.t.de.46.b.c,19,cells,S1
+v71.t.de.46.b.hi,7.7,upper end over cells,S1
+v71.t.de.46.b.lo,1.3,lower end over cells,S1
+v71.t.de.46.b.n,"3,187",alerts,S1
+v71.t.de.46.b.p,4.3,"Filderstadt, 4 to 6 sensors, 20 to 30: percent robust",S1
+v71.t.de.46.c.c,16,cells,S1
+v71.t.de.46.c.hi,66.6,upper end over cells,S1
+v71.t.de.46.c.lo,30.3,lower end over cells,S1
+v71.t.de.46.c.n,"2,135",alerts,S1
+v71.t.de.46.c.p,48.9,"Filderstadt, 4 to 6 sensors, 30 or more: percent robust",S1
+v71.t.de.79.a.c,3,cells,S1
+v71.t.de.79.a.hi,2.5,upper end over cells,S1
+v71.t.de.79.a.lo,0.0,lower end over cells,S1
+v71.t.de.79.a.n,479,alerts,S1
+v71.t.de.79.a.p,1.5,"Filderstadt, 7 to 9 sensors, below 20: percent robust",S1
+v71.t.de.79.b.c,5,cells,S1
+v71.t.de.79.b.hi,40.3,upper end over cells,S1
+v71.t.de.79.b.lo,0.0,lower end over cells,S1
+v71.t.de.79.b.n,428,alerts,S1
+v71.t.de.79.b.p,31.5,"Filderstadt, 7 to 9 sensors, 20 to 30: percent robust",S1
+v71.t.de.79.c.c,3,cells,S1
+v71.t.de.79.c.hi,98.7,upper end over cells,S1
+v71.t.de.79.c.lo,29.2,lower end over cells,S1
+v71.t.de.79.c.n,357,alerts,S1
+v71.t.de.79.c.p,67.8,"Filderstadt, 7 to 9 sensors, 30 or more: percent robust",S1
+v71.t.nl.10.a.c,4,cells,S1
+v71.t.nl.10.a.hi,70.7,upper end over cells,S1
+v71.t.nl.10.a.lo,10.7,lower end over cells,S1
+v71.t.nl.10.a.n,"1,705",alerts,S1
+v71.t.nl.10.a.p,56.6,"Hilversum, 10 or more sensors, below 20: percent robust",S1
+v71.t.nl.10.b.c,5,cells,S1
+v71.t.nl.10.b.hi,98.5,upper end over cells,S1
+v71.t.nl.10.b.lo,79.3,lower end over cells,S1
+v71.t.nl.10.b.n,"1,208",alerts,S1
+v71.t.nl.10.b.p,93.5,"Hilversum, 10 or more sensors, 20 to 30: percent robust",S1
+v71.t.nl.10.c.c,5,cells,S1
+v71.t.nl.10.c.hi,100.0,upper end over cells,S1
+v71.t.nl.10.c.lo,82.1,lower end over cells,S1
+v71.t.nl.10.c.n,953,alerts,S1
+v71.t.nl.10.c.p,93.7,"Hilversum, 10 or more sensors, 30 or more: percent robust",S1
+v71.t.nl.3.a.c,11,cells,S1
+v71.t.nl.3.a.hi,0.0,upper end over cells,S1
+v71.t.nl.3.a.lo,0.0,lower end over cells,S1
+v71.t.nl.3.a.n,"1,128",alerts,S1
+v71.t.nl.3.a.p,0.0,"Hilversum, 3 sensors, below 20: percent robust",S1
+v71.t.nl.3.b.c,12,cells,S1
+v71.t.nl.3.b.hi,0.0,upper end over cells,S1
+v71.t.nl.3.b.lo,0.0,lower end over cells,S1
+v71.t.nl.3.b.n,872,alerts,S1
+v71.t.nl.3.b.p,0.0,"Hilversum, 3 sensors, 20 to 30: percent robust",S1
+v71.t.nl.3.c.c,12,cells,S1
+v71.t.nl.3.c.hi,0.0,upper end over cells,S1
+v71.t.nl.3.c.lo,0.0,lower end over cells,S1
+v71.t.nl.3.c.n,"1,034",alerts,S1
+v71.t.nl.3.c.p,0.0,"Hilversum, 3 sensors, 30 or more: percent robust",S1
+v71.t.nl.46.a.c,13,cells,S1
+v71.t.nl.46.a.hi,1.2,upper end over cells,S1
+v71.t.nl.46.a.lo,0.0,lower end over cells,S1
+v71.t.nl.46.a.n,"4,460",alerts,S1
+v71.t.nl.46.a.p,0.3,"Hilversum, 4 to 6 sensors, below 20: percent robust",S1
+v71.t.nl.46.b.c,14,cells,S1
+v71.t.nl.46.b.hi,16.9,upper end over cells,S1
+v71.t.nl.46.b.lo,2.5,lower end over cells,S1
+v71.t.nl.46.b.n,"2,546",alerts,S1
+v71.t.nl.46.b.p,9.3,"Hilversum, 4 to 6 sensors, 20 to 30: percent robust",S1
+v71.t.nl.46.c.c,14,cells,S1
+v71.t.nl.46.c.hi,48.1,upper end over cells,S1
+v71.t.nl.46.c.lo,21.3,lower end over cells,S1
+v71.t.nl.46.c.n,"2,299",alerts,S1
+v71.t.nl.46.c.p,34.7,"Hilversum, 4 to 6 sensors, 30 or more: percent robust",S1
+v71.t.nl.79.a.c,4,cells,S1
+v71.t.nl.79.a.hi,0.0,upper end over cells,S1
+v71.t.nl.79.a.lo,0.0,lower end over cells,S1
+v71.t.nl.79.a.n,309,alerts,S1
+v71.t.nl.79.a.p,0.0,"Hilversum, 7 to 9 sensors, below 20: percent robust",S1
+v71.t.nl.79.b.c,4,cells,S1
+v71.t.nl.79.b.hi,28.0,upper end over cells,S1
+v71.t.nl.79.b.lo,3.8,lower end over cells,S1
+v71.t.nl.79.b.n,850,alerts,S1
+v71.t.nl.79.b.p,14.0,"Hilversum, 7 to 9 sensors, 20 to 30: percent robust",S1
+v71.t.nl.79.c.c,4,cells,S1
+v71.t.nl.79.c.hi,84.2,upper end over cells,S1
+v71.t.nl.79.c.lo,65.3,lower end over cells,S1
+v71.t.nl.79.c.n,664,alerts,S1
+v71.t.nl.79.c.p,73.3,"Hilversum, 7 to 9 sensors, 30 or more: percent robust",S1
+v71.tog.de,99.2,"later months, release rule",paper
+v71.tog.nl,98.9,same,paper
+v72.fbmax.de,44,"10 %, smallest or largest share of false set bits over the seeds",S1
+v72.fbmax.nl,41,"10 %, smallest or largest share of false set bits over the seeds",S1
+v72.fbmin.de,11,"10 %, smallest or largest share of false set bits over the seeds",S1
+v72.fbmin.nl,30,"10 %, smallest or largest share of false set bits over the seeds",S1
+v72.flips,"4,494,017",flips in them,S1
+v72.low.10.de,20.5,"percent lost, mean over seeds",paper S1
+v72.low.10.nl,18.0,"percent lost, mean over seeds",paper S1
+v72.low.20.de,37.8,"percent lost, mean over seeds",S1
+v72.low.20.nl,32.5,"percent lost, mean over seeds",S1
+v72.low.40.de,62.1,"percent lost, mean over seeds",S1
+v72.low.40.nl,63.8,"percent lost, mean over seeds",S1
+v72.lowsd.10.de,5.7,standard deviation,S1
+v72.lowsd.10.nl,4.0,standard deviation,S1
+v72.lowsd.20.de,6.8,standard deviation,S1
+v72.lowsd.20.nl,2.9,standard deviation,S1
+v72.lowsd.40.de,5.3,standard deviation,S1
+v72.lowsd.40.nl,6.3,standard deviation,S1
+v72.runs,840,"C3-private value attack runs, both towns, five seeds",paper S1
+v72.runs.town,420,"C3-private value attack runs per town, four seasonal blocks (mean of five seeds)",paper
+v72.top.10.de,58.8,"percent false, mean over seeds",paper S1
+v72.top.10.nl,60.8,"percent false, mean over seeds",paper S1
+v72.top.20.de,74.4,"percent false, mean over seeds",S1
+v72.top.20.nl,74.3,"percent false, mean over seeds",S1
+v72.top.40.de,84.7,"percent false, mean over seeds",S1
+v72.top.40.nl,84.2,"percent false, mean over seeds",S1
+v72.topsd.10.de,2.9,standard deviation,S1
+v72.topsd.10.nl,1.5,standard deviation,S1
+v72.topsd.20.de,1.0,standard deviation,S1
+v72.topsd.20.nl,0.6,standard deviation,S1
+v72.topsd.40.de,0.2,standard deviation,S1
+v72.topsd.40.nl,0.3,standard deviation,S1
+v73.above.de,28,percent robust at or above the number (28.1),paper S1
+v73.above.nl,46,same (46.4),paper S1
+v73.b32,5.2,percent of the published Hilversum cells priced at B = 32,S1
+v73.below.de,1.5,percent robust below the number,paper S1
+v73.below.nl,0.3,same,paper S1
+v73.cover.de,88,percent of the robust alerts at or above the number (88.2),S1
+v73.cover.nl,99.5,same,S1
+v73.gap,5,cell mean below the regional level at the median (4.8 and 4.7),S1
+v73.sumhi.de,71,"summer, smallest or largest over the seeds, percent",S1
+v73.sumhi.nl,99,"summer, smallest or largest over the seeds, percent",S1
+v73.sumlo.de,0,"summer, smallest or largest over the seeds, percent",S1
+v73.sumlo.nl,67,"summer, smallest or largest over the seeds, percent",S1
+v73.val.de,2.79,"validators, USD per sensor-month",paper
+v73.val.nl,2.64,same,paper
+v74.drift,23,"percent, packed average proof, later over earlier session",paper
+v74.rounds,3,rounds per proof of the final design,paper
+v74.top.de,57.9,"percent false, default attacker, five seeds",paper S1
+v74.top.nl,51.0,same,paper S1
+v74.under.de,216,robust alerts below the number,S1
+v75.belowdef.de,0.2,percent robust below the number without them,S1
+v75.belowdef.nl,0.3,same,S1
+v75.low.de,726,alerts with an unclipped mean at or below theta,S1
+v75.low.nl,278,same,S1
+v75.rec.djf.de,0.89,C3-private recall against the honest sensors,paper S1
+v75.rec.djf.nl,0.89,C3-private recall against the honest sensors,S1
+v75.rec.jja.de,0.39,C3-private recall against the honest sensors,S1
+v75.rec.jja.nl,0.24,C3-private recall against the honest sensors,S1
+v75.rec.mam.de,0.57,C3-private recall against the honest sensors,S1
+v75.rec.mam.nl,0.61,C3-private recall against the honest sensors,S1
+v75.rec.son.de,0.34,C3-private recall against the honest sensors,S1
+v75.rec.son.nl,0.30,C3-private recall against the honest sensors,S1
+v75.undef,"4,014",decisions of the mean rule without a published window after dropping flagged readings,S1
+v76.ci.hi.de,14.4,upper end,paper
+v76.ci.hi.nl,41.3,upper end,paper
+v76.ci.lo.de,4.9,"C3-private robust share, lower end",paper
+v76.ci.lo.nl,11.9,lower end,paper
+v76.hi.de,0.113,"price, longest rounds",S1
+v76.hi.nl,0.086,same,S1
+v76.lo.de,0.098,"price, shortest rounds",S1
+v76.lo.nl,0.074,same,S1
+v76.wit,0.59,"measured witness time, s",S1
+v76.witmod,1.34,"witness time in the load model, s",S1
+v77.c3r,5.39,packed core-seconds of C3-rule behind the published-cell prices,S1
+v77.st.de,0.28,winter station recall,S1
+v77.st.nl,0.27,same,S1
