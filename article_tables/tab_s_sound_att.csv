@@ -1,0 +1,65 @@
+key,value,meaning,printed_in
+v33.att.de.a3bias.ref.flips,"35,161","Filderstadt, reference band, bias: flips over the attack runs",S1
+v33.att.de.a3bias.anc.flips,"30,244","Filderstadt, anchored band, bias: flips over the attack runs",S1
+v33.att.de.a3bias.anc.viol,0,"Filderstadt, anchored band, bias: violations of the exact margin",S1
+v33.att.de.a3bias.anc.vruns,0,"Filderstadt, anchored band, bias: runs with a violation",S1
+v33.att.nl.a3bias.ref.flips,"31,384","Hilversum, reference band, bias: flips over the attack runs",S1
+v33.att.nl.a3bias.anc.flips,"27,030","Hilversum, anchored band, bias: flips over the attack runs",S1
+v33.att.nl.a3bias.anc.viol,0,"Hilversum, anchored band, bias: violations of the exact margin",S1
+v33.att.nl.a3bias.anc.vruns,0,"Hilversum, anchored band, bias: runs with a violation",S1
+v33.att.de.a3spike.ref.flips,"15,657","Filderstadt, reference band, spikes: flips over the attack runs",S1
+v33.att.de.a3spike.anc.flips,"4,362","Filderstadt, anchored band, spikes: flips over the attack runs",S1
+v33.att.de.a3spike.anc.viol,0,"Filderstadt, anchored band, spikes: violations of the exact margin",S1
+v33.att.de.a3spike.anc.vruns,0,"Filderstadt, anchored band, spikes: runs with a violation",S1
+v33.att.nl.a3spike.ref.flips,"14,972","Hilversum, reference band, spikes: flips over the attack runs",S1
+v33.att.nl.a3spike.anc.flips,"3,777","Hilversum, anchored band, spikes: flips over the attack runs",S1
+v33.att.nl.a3spike.anc.viol,0,"Hilversum, anchored band, spikes: violations of the exact margin",S1
+v33.att.nl.a3spike.anc.vruns,0,"Hilversum, anchored band, spikes: runs with a violation",S1
+v33.att.de.a3const.ref.flips,"333,348","Filderstadt, reference band, constant injection: flips over the attack runs",S1
+v33.att.de.a3const.anc.flips,"219,316","Filderstadt, anchored band, constant injection: flips over the attack runs",S1
+v33.att.de.a3const.anc.viol,"4,594","Filderstadt, anchored band, constant injection: violations of the exact margin",S1
+v33.att.de.a3const.anc.vruns,25,"Filderstadt, anchored band, constant injection: runs with a violation",S1
+v33.att.nl.a3const.ref.flips,"258,457","Hilversum, reference band, constant injection: flips over the attack runs",S1
+v33.att.nl.a3const.anc.flips,"178,096","Hilversum, anchored band, constant injection: flips over the attack runs",S1
+v33.att.nl.a3const.anc.viol,"4,909","Hilversum, anchored band, constant injection: violations of the exact margin",S1
+v33.att.nl.a3const.anc.vruns,24,"Hilversum, anchored band, constant injection: runs with a violation",S1
+v33.att.de.a4drift.ref.flips,"63,984","Filderstadt, reference band, drift: flips over the attack runs",S1
+v33.att.de.a4drift.anc.flips,"52,880","Filderstadt, anchored band, drift: flips over the attack runs",S1
+v33.att.de.a4drift.anc.viol,61,"Filderstadt, anchored band, drift: violations of the exact margin",S1
+v33.att.de.a4drift.anc.vruns,4,"Filderstadt, anchored band, drift: runs with a violation",S1
+v33.att.nl.a4drift.ref.flips,"57,257","Hilversum, reference band, drift: flips over the attack runs",S1
+v33.att.nl.a4drift.anc.flips,"48,358","Hilversum, anchored band, drift: flips over the attack runs",S1
+v33.att.nl.a4drift.anc.viol,78,"Hilversum, anchored band, drift: violations of the exact margin",S1
+v33.att.nl.a4drift.anc.vruns,5,"Hilversum, anchored band, drift: runs with a violation",S1
+v33.att.de.a2k5.ref.flips,"35,159","Filderstadt, reference band, Sybil cloning: flips over the attack runs",S1
+v33.att.de.a2k5.anc.flips,"30,245","Filderstadt, anchored band, Sybil cloning: flips over the attack runs",S1
+v33.att.de.a2k5.anc.viol,0,"Filderstadt, anchored band, Sybil cloning: violations of the exact margin",S1
+v33.att.de.a2k5.anc.vruns,0,"Filderstadt, anchored band, Sybil cloning: runs with a violation",S1
+v33.att.nl.a2k5.ref.flips,"31,380","Hilversum, reference band, Sybil cloning: flips over the attack runs",S1
+v33.att.nl.a2k5.anc.flips,"27,028","Hilversum, anchored band, Sybil cloning: flips over the attack runs",S1
+v33.att.nl.a2k5.anc.viol,0,"Hilversum, anchored band, Sybil cloning: violations of the exact margin",S1
+v33.att.nl.a2k5.anc.vruns,0,"Hilversum, anchored band, Sybil cloning: runs with a violation",S1
+v33.att.de.a6band.ref.flips,"314,442","Filderstadt, reference band, adaptive, top of band: flips over the attack runs",S1
+v33.att.de.a6band.anc.flips,"219,279","Filderstadt, anchored band, adaptive, top of band: flips over the attack runs",S1
+v33.att.de.a6band.anc.viol,"4,603","Filderstadt, anchored band, adaptive, top of band: violations of the exact margin",S1
+v33.att.de.a6band.anc.vruns,25,"Filderstadt, anchored band, adaptive, top of band: runs with a violation",S1
+v33.att.nl.a6band.ref.flips,"230,909","Hilversum, reference band, adaptive, top of band: flips over the attack runs",S1
+v33.att.nl.a6band.anc.flips,"178,160","Hilversum, anchored band, adaptive, top of band: flips over the attack runs",S1
+v33.att.nl.a6band.anc.viol,"4,991","Hilversum, anchored band, adaptive, top of band: violations of the exact margin",S1
+v33.att.nl.a6band.anc.vruns,24,"Hilversum, anchored band, adaptive, top of band: runs with a violation",S1
+v33.att.de.a6low.ref.flips,"31,421","Filderstadt, reference band, adaptive, bottom of band: flips over the attack runs",S1
+v33.att.de.a6low.anc.flips,"26,121","Filderstadt, anchored band, adaptive, bottom of band: flips over the attack runs",S1
+v33.att.de.a6low.anc.viol,"11,402","Filderstadt, anchored band, adaptive, bottom of band: violations of the exact margin",S1
+v33.att.de.a6low.anc.vruns,27,"Filderstadt, anchored band, adaptive, bottom of band: runs with a violation",S1
+v33.att.nl.a6low.ref.flips,"32,635","Hilversum, reference band, adaptive, bottom of band: flips over the attack runs",S1
+v33.att.nl.a6low.anc.flips,"27,127","Hilversum, anchored band, adaptive, bottom of band: flips over the attack runs",S1
+v33.att.nl.a6low.anc.viol,"11,388","Hilversum, anchored band, adaptive, bottom of band: violations of the exact margin",S1
+v33.att.nl.a6low.anc.vruns,27,"Hilversum, anchored band, adaptive, bottom of band: runs with a violation",S1
+v33.att.de.a7silence.ref.flips,"78,755","Filderstadt, reference band, selective withdrawal: flips over the attack runs",S1
+v33.att.de.a7silence.anc.flips,"77,457","Filderstadt, anchored band, selective withdrawal: flips over the attack runs",S1
+v33.att.de.a7silence.anc.viol,38,"Filderstadt, anchored band, selective withdrawal: violations of the exact margin",S1
+v33.att.de.a7silence.anc.vruns,6,"Filderstadt, anchored band, selective withdrawal: runs with a violation",S1
+v33.att.nl.a7silence.ref.flips,"74,169","Hilversum, reference band, selective withdrawal: flips over the attack runs",S1
+v33.att.nl.a7silence.anc.flips,"73,995","Hilversum, anchored band, selective withdrawal: flips over the attack runs",S1
+v33.att.nl.a7silence.anc.viol,1,"Hilversum, anchored band, selective withdrawal: violations of the exact margin",S1
+v33.att.nl.a7silence.anc.vruns,1,"Hilversum, anchored band, selective withdrawal: runs with a violation",S1

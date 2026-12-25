@@ -1,6 +1,8 @@
-# VeriAir-Twin: measured results
+# VeriAir-Twin: measured results of the earlier design
 
-Every number reported in the article and in its Supplementary Material S1, with the setup it was measured in. Tables are also provided as CSV files in `tables/` (see `tables/INDEX.md`). MODEL marks values computed from measured costs, not measured directly. Regions: `de-filderstadt` is Filderstadt (DE), `nl-hilversum-j-gerardtsweg` is Hilversum (NL). Units: ug/m3 is micrograms per cubic metre, USD per sensor-month at the central prices unless a range is given.
+This record predates the collusion margin. It calls the anchored band P2 and numbers its questions differently from the article. Its costs charge the whole server for each proof and leave witness generation out, which gives other cost ratios than the packed basis of the article.
+
+The record of the experiments on proving time, cost, accuracy under attack and privacy, with the setup they were measured in. The numbers that the current article prints are in `numbers.csv`. Tables are also provided as CSV files in `tables/` (see `tables/INDEX.md`). MODEL marks values computed from measured costs, not measured directly. Regions: `de-filderstadt` is Filderstadt (DE), `nl-hilversum-j-gerardtsweg` is Hilversum (NL). Units: ug/m3 is micrograms per cubic metre, USD per sensor-month at the central prices unless a range is given.
 
 ## 0. Setup
 
@@ -322,8 +324,7 @@ MODEL: largest number of sensors that one machine keeps up with (busy share <= 1
 | Hilversum (NL) | G16+Falcon-onchain-L1 | 1,698 | 218.2 to 21,994 |
 | Hilversum (NL) | PQ-R0-wrapped-L1 | 199.7 | 28.7 to 2,503 |
 
-CL = classical (ECDSA P-256 + Groth16), PQ = post-quantum path (P3 Plonky3 for C1-C3, PK ProveKit C1-C2 with RISC Zero C3, R0 RISC Zero), native = verified natively by 4 consortium nodes, EVM-L1/L2 = settled on Ethereum L1 or an OP-Stack L2, wrapped = RISC Zero receipts wrapped in Groth16 for the EVM. Server time priced as rented core-hours (AWS m5.24xlarge, 0.096 USD per physical core-hour), device energy at the Vietnamese household tariff; every price has a dated source in 
-
+CL = classical (ECDSA P-256 + Groth16), PQ = post-quantum path (P3 Plonky3 for C1-C3, PK ProveKit C1-C2 with RISC Zero C3, R0 RISC Zero), native = verified natively by 4 consortium nodes, EVM-L1/L2 = settled on Ethereum L1 or an OP-Stack L2, wrapped = RISC Zero receipts wrapped in Groth16 for the EVM. Server time priced as rented core-hours (AWS m5.24xlarge, 0.096 USD per physical core-hour), device energy at the Vietnamese household tariff; every price has a dated source in `parameters/cost_sources.csv`.
 | Region | Path | USD as measured | USD, every wall time 10 ms lower | Ratio to CL-native as measured | Ratio to CL-native, 10 ms lower |
 |---|---|---|---|---|---|
 | Filderstadt (DE) | CL-native | 0.1068 | 0.09687 | 1 | 1 |

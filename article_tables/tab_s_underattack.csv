@@ -1,0 +1,70 @@
+key,value,meaning,printed_in
+design.attack.share.lo,10,"smallest share of compromised sensors, percent",paper S1
+design.attack.share.mid,20,"middle share of compromised sensors, percent",paper S1
+design.attack.share.hi,40,"largest share of compromised sensors, percent",paper S1
+v64.at.bias.10.de,14,"Filderstadt, C3-private, attack bias at 10 %: percent of the raised alerts that are false",S1
+v64.at.bias.20.de,25,"Filderstadt, C3-private, attack bias at 20 %: percent of the raised alerts that are false",S1
+v64.at.bias.40.de,41,"Filderstadt, C3-private, attack bias at 40 %: percent of the raised alerts that are false",S1
+v64.at.bias.10.nl,14,"Hilversum, C3-private, attack bias at 10 %: percent of the raised alerts that are false",S1
+v64.at.bias.20.nl,22,"Hilversum, C3-private, attack bias at 20 %: percent of the raised alerts that are false",S1
+v64.at.bias.40.nl,37,"Hilversum, C3-private, attack bias at 40 %: percent of the raised alerts that are false",S1
+v64.at.spike.10.de,8,"Filderstadt, C3-private, attack spike at 10 %: percent of the raised alerts that are false",S1
+v64.at.spike.20.de,14,"Filderstadt, C3-private, attack spike at 20 %: percent of the raised alerts that are false",S1
+v64.at.spike.40.de,24,"Filderstadt, C3-private, attack spike at 40 %: percent of the raised alerts that are false",S1
+v64.at.spike.10.nl,8,"Hilversum, C3-private, attack spike at 10 %: percent of the raised alerts that are false",S1
+v64.at.spike.20.nl,13,"Hilversum, C3-private, attack spike at 20 %: percent of the raised alerts that are false",S1
+v64.at.spike.40.nl,23,"Hilversum, C3-private, attack spike at 40 %: percent of the raised alerts that are false",S1
+v64.at.const.10.de,60,"Filderstadt, C3-private, attack const at 10 %: percent of the raised alerts that are false",S1
+v64.at.const.20.de,75,"Filderstadt, C3-private, attack const at 20 %: percent of the raised alerts that are false",S1
+v64.at.const.40.de,85,"Filderstadt, C3-private, attack const at 40 %: percent of the raised alerts that are false",S1
+v64.at.const.10.nl,57,"Hilversum, C3-private, attack const at 10 %: percent of the raised alerts that are false",S1
+v64.at.const.20.nl,70,"Hilversum, C3-private, attack const at 20 %: percent of the raised alerts that are false",S1
+v64.at.const.40.nl,82,"Hilversum, C3-private, attack const at 40 %: percent of the raised alerts that are false",S1
+v64.at.drift.10.de,20,"Filderstadt, C3-private, attack drift at 10 %: percent of the raised alerts that are false",S1
+v64.at.drift.20.de,36,"Filderstadt, C3-private, attack drift at 20 %: percent of the raised alerts that are false",S1
+v64.at.drift.40.de,53,"Filderstadt, C3-private, attack drift at 40 %: percent of the raised alerts that are false",S1
+v64.at.drift.10.nl,23,"Hilversum, C3-private, attack drift at 10 %: percent of the raised alerts that are false",S1
+v64.at.drift.20.nl,33,"Hilversum, C3-private, attack drift at 20 %: percent of the raised alerts that are false",S1
+v64.at.drift.40.nl,52,"Hilversum, C3-private, attack drift at 40 %: percent of the raised alerts that are false",S1
+v64.at.sybil.10.de,14,"Filderstadt, C3-private, attack sybil at 10 %: percent of the raised alerts that are false",S1
+v64.at.sybil.20.de,25,"Filderstadt, C3-private, attack sybil at 20 %: percent of the raised alerts that are false",S1
+v64.at.sybil.40.de,41,"Filderstadt, C3-private, attack sybil at 40 %: percent of the raised alerts that are false",S1
+v64.at.sybil.10.nl,14,"Hilversum, C3-private, attack sybil at 10 %: percent of the raised alerts that are false",S1
+v64.at.sybil.20.nl,22,"Hilversum, C3-private, attack sybil at 20 %: percent of the raised alerts that are false",S1
+v64.at.sybil.40.nl,37,"Hilversum, C3-private, attack sybil at 40 %: percent of the raised alerts that are false",S1
+v66.at.top.10.de,60,"Filderstadt, C3-private, adaptive top incl. open band at 10 %: percent false",paper S1
+v66.at.top.20.de,75,"Filderstadt, C3-private, adaptive top incl. open band at 20 %: percent false",S1
+v66.at.top.40.de,85,"Filderstadt, C3-private, adaptive top incl. open band at 40 %: percent false",S1
+v66.at.top.10.nl,61,"Hilversum, C3-private, adaptive top incl. open band at 10 %: percent false",paper S1
+v66.at.top.20.nl,73,"Hilversum, C3-private, adaptive top incl. open band at 20 %: percent false",S1
+v66.at.top.40.nl,84,"Hilversum, C3-private, adaptive top incl. open band at 40 %: percent false",S1
+v66.at.low.10.de,16,"Filderstadt, C3-private, adaptive low incl. open band at 10 %: percent lost",paper S1
+v66.at.low.20.de,38,"Filderstadt, C3-private, adaptive low incl. open band at 20 %: percent lost",S1
+v66.at.low.40.de,61,"Filderstadt, C3-private, adaptive low incl. open band at 40 %: percent lost",S1
+v66.at.low.10.nl,25,"Hilversum, C3-private, adaptive low incl. open band at 10 %: percent lost",paper S1
+v66.at.low.20.nl,35,"Hilversum, C3-private, adaptive low incl. open band at 20 %: percent lost",S1
+v66.at.low.40.nl,69,"Hilversum, C3-private, adaptive low incl. open band at 40 %: percent lost",S1
+v64.at.wa.lost.10.de,4,"Filderstadt, C3-private, withdrawal like_a7 at 10 %: percent lost",S1
+v64.at.wa.lost.20.de,13,"Filderstadt, C3-private, withdrawal like_a7 at 20 %: percent lost",S1
+v64.at.wa.lost.40.de,24,"Filderstadt, C3-private, withdrawal like_a7 at 40 %: percent lost",S1
+v64.at.wa.lost.10.nl,6,"Hilversum, C3-private, withdrawal like_a7 at 10 %: percent lost",S1
+v64.at.wa.lost.20.nl,9,"Hilversum, C3-private, withdrawal like_a7 at 20 %: percent lost",S1
+v64.at.wa.lost.40.nl,22,"Hilversum, C3-private, withdrawal like_a7 at 40 %: percent lost",S1
+v64.at.wa.false.10.de,4,"Filderstadt, C3-private, withdrawal like_a7 at 10 %: percent false",S1
+v64.at.wa.false.20.de,9,"Filderstadt, C3-private, withdrawal like_a7 at 20 %: percent false",S1
+v64.at.wa.false.40.de,21,"Filderstadt, C3-private, withdrawal like_a7 at 40 %: percent false",S1
+v64.at.wa.false.10.nl,3,"Hilversum, C3-private, withdrawal like_a7 at 10 %: percent false",S1
+v64.at.wa.false.20.nl,9,"Hilversum, C3-private, withdrawal like_a7 at 20 %: percent false",S1
+v64.at.wa.false.40.nl,19,"Hilversum, C3-private, withdrawal like_a7 at 40 %: percent false",S1
+v64.at.wt.lost.10.de,4,"Filderstadt, C3-private, withdrawal tuned at 10 %: percent lost",S1
+v64.at.wt.lost.20.de,13,"Filderstadt, C3-private, withdrawal tuned at 20 %: percent lost",S1
+v64.at.wt.lost.40.de,30,"Filderstadt, C3-private, withdrawal tuned at 40 %: percent lost",S1
+v64.at.wt.lost.10.nl,11,"Hilversum, C3-private, withdrawal tuned at 10 %: percent lost",S1
+v64.at.wt.lost.20.nl,12,"Hilversum, C3-private, withdrawal tuned at 20 %: percent lost",S1
+v64.at.wt.lost.40.nl,26,"Hilversum, C3-private, withdrawal tuned at 40 %: percent lost",S1
+v64.at.wt.false.10.de,5,"Filderstadt, C3-private, withdrawal tuned at 10 %: percent false",S1
+v64.at.wt.false.20.de,11,"Filderstadt, C3-private, withdrawal tuned at 20 %: percent false",S1
+v64.at.wt.false.40.de,23,"Filderstadt, C3-private, withdrawal tuned at 40 %: percent false",S1
+v64.at.wt.false.10.nl,4,"Hilversum, C3-private, withdrawal tuned at 10 %: percent false",S1
+v64.at.wt.false.20.nl,8,"Hilversum, C3-private, withdrawal tuned at 20 %: percent false",S1
+v64.at.wt.false.40.nl,19,"Hilversum, C3-private, withdrawal tuned at 40 %: percent false",S1

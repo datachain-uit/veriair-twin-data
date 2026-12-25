@@ -1,0 +1,85 @@
+region,block,rule,delay_h,attack,frac,decisions,alerts,honest_alerts,flips,flips_with_attackers,violations,violations_all
+de-filderstadt,after the study year,C3-private,1,A3_bias,0.1,37155,8991,8212.0,779.0,779.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A3_bias,0.1,37155,8881,8088.0,793.0,793.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A3_bias,0.2,37155,9855,8212.0,1643.0,1643.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A3_bias,0.2,37155,9757,8088.0,1669.0,1669.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A3_bias,0.4,37155,11223,8212.0,3011.0,3011.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A3_bias,0.4,37155,11186,8088.0,3098.0,3098.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A3_spike,0.1,37155,8608,8212.0,396.0,396.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A3_spike,0.1,37155,8484,8088.0,396.0,396.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A3_spike,0.2,37155,9144,8212.0,932.0,932.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A3_spike,0.2,37155,9047,8088.0,959.0,959.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A3_spike,0.4,37155,9990,8212.0,1778.0,1778.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A3_spike,0.4,37155,9931,8088.0,1843.0,1843.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A3_const,0.1,37155,12182,8212.0,3970.0,3970.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A3_const,0.1,37155,12031,8088.0,3943.0,3943.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A3_const,0.2,37155,16750,8212.0,8538.0,8538.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A3_const,0.2,37155,16494,8088.0,8406.0,8406.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A3_const,0.4,37155,23007,8212.0,14795.0,14795.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A3_const,0.4,37155,22920,8088.0,14832.0,14832.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A4_drift,0.1,37155,9092,8212.0,880.0,880.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A4_drift,0.1,37155,8990,8088.0,902.0,902.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A4_drift,0.2,37155,10144,8212.0,1932.0,1932.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A4_drift,0.2,37155,10009,8088.0,1921.0,1921.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A4_drift,0.4,37155,11961,8212.0,3749.0,3749.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A4_drift,0.4,37155,11821,8088.0,3733.0,3733.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A2_k5,0.1,37155,8991,8212.0,779.0,779.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A2_k5,0.1,37155,8881,8088.0,793.0,793.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A2_k5,0.2,37155,9855,8212.0,1643.0,1643.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A2_k5,0.2,37155,9757,8088.0,1669.0,1669.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A2_k5,0.4,37155,11223,8212.0,3011.0,3011.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A2_k5,0.4,37155,11186,8088.0,3098.0,3098.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A6_band,0.1,37155,12182,8212.0,3970.0,3970.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A6_band,0.1,37155,12031,8088.0,3943.0,3943.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A6_band,0.2,37155,16750,8212.0,8538.0,8538.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A6_band,0.2,37155,16494,8088.0,8406.0,8406.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A6_band,0.4,37155,23007,8212.0,14795.0,14795.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A6_band,0.4,37155,22920,8088.0,14832.0,14832.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A6_low,0.1,37155,7028,8212.0,1184.0,1184.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A6_low,0.1,37155,6952,8088.0,1136.0,1136.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A6_low,0.2,37155,5950,8212.0,2262.0,2262.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A6_low,0.2,37155,5924,8088.0,2164.0,2164.0,0.0,0.0
+de-filderstadt,after the study year,C3-private,1,A6_low,0.4,37155,3248,8212.0,4964.0,4964.0,0.0,0.0
+de-filderstadt,after the study year,daily mean,1,A6_low,0.4,37155,3112,8088.0,4976.0,4976.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A3_bias,0.1,31762,6959,6238.0,721.0,721.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A3_bias,0.1,31762,7085,6355.0,730.0,730.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A3_bias,0.2,31762,7637,6238.0,1399.0,1399.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A3_bias,0.2,31762,7767,6355.0,1412.0,1412.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A3_bias,0.4,31762,9003,6238.0,2765.0,2765.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A3_bias,0.4,31762,9125,6355.0,2770.0,2770.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A3_spike,0.1,31762,6590,6238.0,352.0,352.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A3_spike,0.1,31762,6709,6355.0,354.0,354.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A3_spike,0.2,31762,6922,6238.0,684.0,684.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A3_spike,0.2,31762,7038,6355.0,683.0,683.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A3_spike,0.4,31762,7770,6238.0,1532.0,1532.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A3_spike,0.4,31762,7882,6355.0,1527.0,1527.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A3_const,0.1,31762,9440,6238.0,3202.0,3202.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A3_const,0.1,31762,9603,6355.0,3248.0,3248.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A3_const,0.2,31762,13128,6238.0,6890.0,6890.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A3_const,0.2,31762,13291,6355.0,6936.0,6936.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A3_const,0.4,31762,19906,6238.0,13668.0,13668.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A3_const,0.4,31762,20053,6355.0,13698.0,13698.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A4_drift,0.1,31762,7215,6238.0,977.0,977.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A4_drift,0.1,31762,7360,6355.0,1005.0,1005.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A4_drift,0.2,31762,8103,6238.0,1865.0,1865.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A4_drift,0.2,31762,8233,6355.0,1878.0,1878.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A4_drift,0.4,31762,10016,6238.0,3778.0,3778.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A4_drift,0.4,31762,10166,6355.0,3811.0,3811.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A2_k5,0.1,31762,6963,6238.0,725.0,725.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A2_k5,0.1,31762,7088,6355.0,733.0,733.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A2_k5,0.2,31762,7640,6238.0,1402.0,1402.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A2_k5,0.2,31762,7771,6355.0,1416.0,1416.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A2_k5,0.4,31762,9006,6238.0,2768.0,2768.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A2_k5,0.4,31762,9129,6355.0,2774.0,2774.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A6_band,0.1,31762,9275,6238.0,3037.0,3037.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A6_band,0.1,31762,9441,6355.0,3086.0,3086.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A6_band,0.2,31762,12800,6238.0,6562.0,6562.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A6_band,0.2,31762,12965,6355.0,6610.0,6610.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A6_band,0.4,31762,19455,6238.0,13217.0,13217.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A6_band,0.4,31762,19626,6355.0,13271.0,13271.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A6_low,0.1,31762,4715,6238.0,1523.0,1523.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A6_low,0.1,31762,4835,6355.0,1520.0,1520.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A6_low,0.2,31762,3479,6238.0,2759.0,2759.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A6_low,0.2,31762,3613,6355.0,2742.0,2742.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,C3-private,1,A6_low,0.4,31762,1996,6238.0,4242.0,4242.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,after the study year,daily mean,1,A6_low,0.4,31762,2127,6355.0,4228.0,4228.0,0.0,0.0

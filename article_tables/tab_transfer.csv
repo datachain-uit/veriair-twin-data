@@ -1,0 +1,26 @@
+key,value,meaning,printed_in
+design.retention.months,12,"retention of aggregation and alert proofs in the cost model, months",paper S1
+rq4.ratio.de,0.989,"Filderstadt: cost per sensor-month of the quantum-safe path over the classical path, central prices, 12 months",S1
+s1.transfer.direct-fixed.de.low,0.978,"ratio quantum-safe over classical path, C1 proofs direct-fixed, de, low prices, 12 months",S1
+rq4.ratio.price.max.base,0.993,"largest cost ratio across price levels (Filderstadt, high prices)",S1
+rq4.ratio.nl,0.984,Hilversum: same ratio,S1
+rq4.ratio.price.min.base,0.972,"smallest cost ratio quantum-safe over classical across low to high prices (Hilversum, low prices)",S1
+s1.transfer.direct-fixed.nl.high,0.988,"ratio quantum-safe over classical path, C1 proofs direct-fixed, nl, high prices, 12 months",S1
+rq4.ratio.mobile.min,1.39,"ratio with C1 proofs over metered mobile data, lowest (Filderstadt central)",S1
+s1.transfer.direct-mobile.de.low,1.57,"ratio quantum-safe over classical path, C1 proofs direct-mobile, de, low prices, 12 months",S1
+s1.transfer.direct-mobile.de.high,1.42,"ratio quantum-safe over classical path, C1 proofs direct-mobile, de, high prices, 12 months",S1
+s1.transfer.direct-mobile.nl.central,1.43,"ratio quantum-safe over classical path, C1 proofs direct-mobile, nl, central prices, 12 months",S1
+rq4.ratio.mobile.max,1.63,"ratio over metered mobile data, highest (Hilversum low prices)",S1
+s1.transfer.direct-mobile.nl.high,1.47,"ratio quantum-safe over classical path, C1 proofs direct-mobile, nl, high prices, 12 months",S1
+s1.transfer.relay-fixed.de.central,2.10,"ratio quantum-safe over classical path, C1 proofs relay-fixed, de, central prices, 12 months",S1
+s1.transfer.relay-fixed.de.low,3.16,"ratio quantum-safe over classical path, C1 proofs relay-fixed, de, low prices, 12 months",S1
+rq4.ratio.relay.min,1.74,"ratio through a cloud relay, lowest (Filderstadt relay over home broadband, high prices)",S1
+s1.transfer.relay-fixed.nl.central,2.22,"ratio quantum-safe over classical path, C1 proofs relay-fixed, nl, central prices, 12 months",S1
+s1.transfer.relay-fixed.nl.low,3.41,"ratio quantum-safe over classical path, C1 proofs relay-fixed, nl, low prices, 12 months",S1
+s1.transfer.relay-fixed.nl.high,1.82,"ratio quantum-safe over classical path, C1 proofs relay-fixed, nl, high prices, 12 months",S1
+s1.transfer.relay-mobile.de.central,2.20,"ratio quantum-safe over classical path, C1 proofs relay-mobile, de, central prices, 12 months",S1
+s1.transfer.relay-mobile.de.low,3.31,"ratio quantum-safe over classical path, C1 proofs relay-mobile, de, low prices, 12 months",S1
+s1.transfer.relay-mobile.de.high,1.84,"ratio quantum-safe over classical path, C1 proofs relay-mobile, de, high prices, 12 months",S1
+s1.transfer.relay-mobile.nl.central,2.33,"ratio quantum-safe over classical path, C1 proofs relay-mobile, nl, central prices, 12 months",S1
+rq4.ratio.relay.max,3.57,"ratio through a cloud relay, highest (Hilversum relay over mobile data, low prices)",S1
+s1.transfer.relay-mobile.nl.high,1.94,"ratio quantum-safe over classical path, C1 proofs relay-mobile, nl, high prices, 12 months",S1

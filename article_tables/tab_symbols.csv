@@ -1,0 +1,8 @@
+key,value,meaning,printed_in
+design.vmax,1000,"largest reading a contribution proof accepts, ug/m3 (ml/fixedpoint.VMAX = 10000 in 0.1 ug/m3)",paper S1
+design.anchor.hours,24,"look-back of the band anchor, hours",S1
+design.carry.hours,24,"look-back of the reference carry, hours",S1
+design.c3.k,144,ten-minute windows of one 24-hour alert proof,paper S1
+design.day.hours,24,hours covered by one alert decision (24-hour rule),paper S1
+design.theta,15,"alert threshold: WHO 2021 24-hour guideline, ug/m3",paper S1
+design.theta.it4,25,"WHO interim target 4, ug/m3",paper S1

@@ -1,0 +1,3 @@
+region,cells,theta,k_min,honest_alert_hours,lost_to_presence,honest_clear_hours,raised_by_presence,largest_hourly_shift
+de-filderstadt,47,15.0,3,26226,349,265175,336,10.573809523809523
+nl-hilversum-j-gerardtsweg,43,15.0,3,20984,256,209450,253,55.808333333333394

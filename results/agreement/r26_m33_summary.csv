@@ -1,0 +1,41 @@
+region,column,scale,block,n_stations,n_pairs,pearson_r,mae,bias,rmse,mean_ref,mean_sensor,n_station_ge15,n_both_ge15,recall_ge15
+de-filderstadt,pm25_cal_<fold> (out of sample),hourly,all,11,56250,0.313859,4.4403,-1.22506,11.169,9.40378,8.17872,,,
+de-filderstadt,pm25_cal_<fold> (out of sample),hourly,djf,9,15014,0.603329,6.04409,-3.52645,13.159,13.0525,9.52607,,,
+de-filderstadt,pm25_cal_<fold> (out of sample),hourly,mam,6,13110,0.289632,4.32175,-1.68352,9.23505,9.34523,7.66171,,,
+de-filderstadt,pm25_cal_<fold> (out of sample),hourly,jja,8,16716,0.169691,4.32796,-0.0060264,12.1374,8.16551,8.15949,,,
+de-filderstadt,pm25_cal_<fold> (out of sample),hourly,son,8,11410,0.292055,2.63072,0.544099,8.56254,6.48391,7.02801,,,
+de-filderstadt,pm25_raw,hourly,all,11,56250,0.378979,6.34455,-4.37442,11.3959,9.40378,5.02936,,,
+de-filderstadt,pm25_raw,hourly,djf,9,15014,0.543443,7.88771,-5.55083,14.2194,13.0525,7.50169,,,
+de-filderstadt,pm25_raw,hourly,mam,6,13110,0.296629,6.58746,-4.96163,10.5676,9.34523,4.3836,,,
+de-filderstadt,pm25_raw,hourly,jja,8,16716,0.164114,6.18765,-3.88978,11.0645,8.16551,4.27573,,,
+de-filderstadt,pm25_raw,hourly,son,8,11410,0.406377,4.26473,-2.86174,8.15528,6.48391,3.62217,,,
+de-filderstadt,pm25_cal_<fold> (out of sample),trailing24h,all,11,55934,0.394895,3.95312,-1.22981,7.71736,9.41037,8.18057,8228,2023,0.245868
+de-filderstadt,pm25_cal_<fold> (out of sample),trailing24h,djf,9,14885,0.593042,5.64303,-3.54999,8.92144,13.0891,9.53914,4383,1292,0.294775
+de-filderstadt,pm25_cal_<fold> (out of sample),trailing24h,mam,6,13112,0.503172,3.54927,-1.70635,5.93282,9.34424,7.63788,2147,376,0.175128
+de-filderstadt,pm25_cal_<fold> (out of sample),trailing24h,jja,8,16620,0.237641,3.9532,-0.00732032,8.36901,8.20161,8.19429,1448,239,0.165055
+de-filderstadt,pm25_cal_<fold> (out of sample),trailing24h,son,8,11317,0.278558,2.19819,0.578691,6.78493,6.42359,7.00228,250,116,0.464
+de-filderstadt,pm25_raw,trailing24h,all,11,55934,0.451463,6.06968,-4.37826,8.55548,9.41037,5.03211,8228,1399,0.170029
+de-filderstadt,pm25_raw,trailing24h,djf,9,14885,0.514714,7.7422,-5.56856,10.7068,13.0891,7.52058,4383,1051,0.23979
+de-filderstadt,pm25_raw,trailing24h,mam,6,13112,0.497475,6.09257,-4.98932,7.70108,9.34424,4.35492,2147,173,0.0805776
+de-filderstadt,pm25_raw,trailing24h,jja,8,16620,0.226759,5.93093,-3.88625,8.10393,8.20161,4.31536,1448,59,0.0407459
+de-filderstadt,pm25_raw,trailing24h,son,8,11317,0.3626,4.04708,-2.82729,6.76994,6.42359,3.5963,250,116,0.464
+nl-hilversum-j-gerardtsweg,pm25_cal_<fold> (out of sample),hourly,all,4,23650,0.31829,4.67108,-2.41349,10.3003,8.85727,6.44378,,,
+nl-hilversum-j-gerardtsweg,pm25_cal_<fold> (out of sample),hourly,djf,4,7082,0.565402,6.35905,-4.97414,11.8456,13.1755,8.20141,,,
+nl-hilversum-j-gerardtsweg,pm25_cal_<fold> (out of sample),hourly,mam,3,6373,0.236582,5.44842,-3.02796,11.0044,9.3062,6.27824,,,
+nl-hilversum-j-gerardtsweg,pm25_cal_<fold> (out of sample),hourly,jja,3,5962,0.0650483,3.14638,0.156214,10.5435,4.75308,4.9093,,,
+nl-hilversum-j-gerardtsweg,pm25_cal_<fold> (out of sample),hourly,son,3,4233,0.525521,2.82417,-0.823604,4.37145,6.73729,5.91369,,,
+nl-hilversum-j-gerardtsweg,pm25_raw,hourly,all,4,23650,0.411122,6.10228,-5.01818,10.8702,8.85727,3.83909,,,
+nl-hilversum-j-gerardtsweg,pm25_raw,hourly,djf,4,7082,0.553653,7.67949,-6.76599,12.6343,13.1755,6.40955,,,
+nl-hilversum-j-gerardtsweg,pm25_raw,hourly,mam,3,6373,0.343507,7.06176,-5.98061,11.4503,9.3062,3.32559,,,
+nl-hilversum-j-gerardtsweg,pm25_raw,hourly,jja,3,5962,0.0969559,4.2555,-2.77539,10.599,4.75308,1.97769,,,
+nl-hilversum-j-gerardtsweg,pm25_raw,hourly,son,3,4233,0.525796,4.62011,-3.80389,6.12342,6.73729,2.9334,,,
+nl-hilversum-j-gerardtsweg,pm25_cal_<fold> (out of sample),trailing24h,all,4,23707,0.532335,4.00368,-2.42908,6.88488,8.851,6.42191,3174,639,0.201323
+nl-hilversum-j-gerardtsweg,pm25_cal_<fold> (out of sample),trailing24h,djf,4,7015,0.599831,5.70972,-5.05288,9.068,13.2608,8.20791,1998,370,0.185185
+nl-hilversum-j-gerardtsweg,pm25_cal_<fold> (out of sample),trailing24h,mam,3,6416,0.400717,4.55543,-3.04627,7.79919,9.32291,6.27664,873,232,0.26575
+nl-hilversum-j-gerardtsweg,pm25_cal_<fold> (out of sample),trailing24h,jja,3,5989,0.141551,2.60159,0.135276,4.24862,4.77342,4.90869,102,0,0
+nl-hilversum-j-gerardtsweg,pm25_cal_<fold> (out of sample),trailing24h,son,3,4287,0.572214,2.34497,-0.794388,3.3649,6.62522,5.83083,201,37,0.18408
+nl-hilversum-j-gerardtsweg,pm25_raw,trailing24h,all,4,23707,0.589877,5.6452,-5.0429,7.96124,8.851,3.80809,3174,901,0.283869
+nl-hilversum-j-gerardtsweg,pm25_raw,trailing24h,djf,4,7015,0.593952,7.10232,-6.84317,10.0888,13.2608,6.41762,1998,558,0.279279
+nl-hilversum-j-gerardtsweg,pm25_raw,trailing24h,mam,3,6416,0.509385,6.66496,-5.99505,8.99997,9.32291,3.32786,873,262,0.300115
+nl-hilversum-j-gerardtsweg,pm25_raw,trailing24h,jja,3,5989,0.188073,3.80848,-2.79557,5.06952,4.77342,1.97785,102,3,0.0294118
+nl-hilversum-j-gerardtsweg,pm25_raw,trailing24h,son,3,4287,0.575592,4.30056,-3.81161,5.17825,6.62522,2.81361,201,78,0.38806

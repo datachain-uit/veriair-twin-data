@@ -1,0 +1,51 @@
+key,value,meaning,printed_in
+setup.sensors.study.de,397,"Filderstadt: citizen sensors in the study window (2025-11-01 to 2026-10-31), region of 25 km",paper S1
+setup.sensors.study.nl,419,"Hilversum: citizen sensors in the study window, region of 25 km",paper S1
+setup.sensors.test.de,323,"Filderstadt: sensors that report in the test period (= devices published at res 7, k_min 1)",S1
+setup.sensors.test.nl,308,"Hilversum: sensors that report in the test period (= devices published at res 7, k_min 1)",S1
+setup.h3.res7.area,5.16,"mean area of an H3 resolution-7 cell, km2",paper S1
+s1.grid.r7.k1.cov.de,0.889,"H3 grid, resolution 7, k_min 1: Filderstadt share of station-hours covered",S1
+s1.grid.r7.k1.cov.nl,0.748,"H3 grid, resolution 7, k_min 1: Hilversum share of station-hours covered",S1
+rq2.kanon.published.de,151,"Filderstadt, test weeks, k-anonymity alone: devices published",S1
+s1.grid.r7.k3.cov.de,0.474,"H3 grid, resolution 7, k_min 3: Filderstadt share of station-hours covered",S1
+rq2.kanon.published.nl,172,"Hilversum, test weeks, k-anonymity alone: devices published",S1
+s1.grid.r7.k3.cov.nl,0.501,"H3 grid, resolution 7, k_min 3: Hilversum share of station-hours covered",S1
+s1.grid.r7.k5.pub.de,69,"H3 grid, resolution 7, k_min 5: Filderstadt devices published",S1
+s1.grid.r7.k5.cov.de,0.292,"H3 grid, resolution 7, k_min 5: Filderstadt share of station-hours covered",S1
+s1.grid.r7.k5.pub.nl,121,"H3 grid, resolution 7, k_min 5: Hilversum devices published",S1
+s1.grid.r7.k5.cov.nl,0.000,"H3 grid, resolution 7, k_min 5: Hilversum share of station-hours covered",S1
+s1.grid.kmin.max,10,largest k-anonymity threshold k_min of the tested grid,S1
+s1.grid.r7.k10.pub.de,11,"H3 grid, resolution 7, k_min 10: Filderstadt devices published",S1
+s1.grid.r7.k10.cov.de,0.000,"H3 grid, resolution 7, k_min 10: Filderstadt share of station-hours covered",S1
+s1.grid.r7.k10.pub.nl,55,"H3 grid, resolution 7, k_min 10: Hilversum devices published",S1
+s1.grid.r7.k10.cov.nl,0.000,"H3 grid, resolution 7, k_min 10: Hilversum share of station-hours covered",S1
+s1.grid.r8.area,0.74,"H3 grid, resolution 8, k_min 1: mean cell area km2",S1
+s1.grid.r8.k1.cov.de,0.490,"H3 grid, resolution 8, k_min 1: Filderstadt share of station-hours covered",S1
+s1.grid.r8.k1.cov.nl,0.000,"H3 grid, resolution 8, k_min 1: Hilversum share of station-hours covered",S1
+s1.grid.r8.k3.pub.de,25,"H3 grid, resolution 8, k_min 3: Filderstadt devices published",S1
+s1.grid.r8.k3.cov.de,0.000,"H3 grid, resolution 8, k_min 3: Filderstadt share of station-hours covered",S1
+s1.grid.r8.k3.pub.nl,77,"H3 grid, resolution 8, k_min 3: Hilversum devices published",S1
+s1.grid.r8.k3.cov.nl,0.000,"H3 grid, resolution 8, k_min 3: Hilversum share of station-hours covered",S1
+s1.grid.r8.k5.pub.de,0,"H3 grid, resolution 8, k_min 5: Filderstadt devices published",S1
+s1.grid.r8.k5.cov.de,0.000,"H3 grid, resolution 8, k_min 5: Filderstadt share of station-hours covered",S1
+s1.grid.r8.k5.pub.nl,44,"H3 grid, resolution 8, k_min 5: Hilversum devices published",S1
+s1.grid.r8.k5.cov.nl,0.000,"H3 grid, resolution 8, k_min 5: Hilversum share of station-hours covered",S1
+s1.grid.r8.k10.pub.de,0,"H3 grid, resolution 8, k_min 10: Filderstadt devices published",S1
+s1.grid.r8.k10.cov.de,0.000,"H3 grid, resolution 8, k_min 10: Filderstadt share of station-hours covered",S1
+s1.grid.r8.k10.pub.nl,25,"H3 grid, resolution 8, k_min 10: Hilversum devices published",S1
+s1.grid.r8.k10.cov.nl,0.000,"H3 grid, resolution 8, k_min 10: Hilversum share of station-hours covered",S1
+s1.grid.r9.area,0.11,"H3 grid, resolution 9, k_min 1: mean cell area km2",S1
+s1.grid.r9.k1.cov.de,0.000,"H3 grid, resolution 9, k_min 1: Filderstadt share of station-hours covered",S1
+s1.grid.r9.k1.cov.nl,0.000,"H3 grid, resolution 9, k_min 1: Hilversum share of station-hours covered",S1
+s1.grid.r9.k3.pub.de,3,"H3 grid, resolution 9, k_min 3: Filderstadt devices published",S1
+s1.grid.r9.k3.cov.de,0.000,"H3 grid, resolution 9, k_min 3: Filderstadt share of station-hours covered",S1
+s1.grid.r9.k3.pub.nl,21,"H3 grid, resolution 9, k_min 3: Hilversum devices published",S1
+s1.grid.r9.k3.cov.nl,0.000,"H3 grid, resolution 9, k_min 3: Hilversum share of station-hours covered",S1
+s1.grid.r9.k5.pub.de,0,"H3 grid, resolution 9, k_min 5: Filderstadt devices published",S1
+s1.grid.r9.k5.cov.de,0.000,"H3 grid, resolution 9, k_min 5: Filderstadt share of station-hours covered",S1
+s1.grid.r9.k5.pub.nl,14,"H3 grid, resolution 9, k_min 5: Hilversum devices published",S1
+s1.grid.r9.k5.cov.nl,0.000,"H3 grid, resolution 9, k_min 5: Hilversum share of station-hours covered",S1
+s1.grid.r9.k10.pub.de,0,"H3 grid, resolution 9, k_min 10: Filderstadt devices published",S1
+s1.grid.r9.k10.cov.de,0.000,"H3 grid, resolution 9, k_min 10: Filderstadt share of station-hours covered",S1
+s1.grid.r9.k10.pub.nl,0,"H3 grid, resolution 9, k_min 10: Hilversum devices published",S1
+s1.grid.r9.k10.cov.nl,0.000,"H3 grid, resolution 9, k_min 10: Hilversum share of station-hours covered",S1

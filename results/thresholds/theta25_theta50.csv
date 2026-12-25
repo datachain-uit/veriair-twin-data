@@ -1,0 +1,65 @@
+region,block,theta,rule,attack,frac,decisions,alerts,alerts_m2,clear,clear_m2,honest_alerts,flips,violations,violations_all
+de-filderstadt,djf,25,C3-private,none,0.0,72550,2049,9,70501,53979,,,,
+de-filderstadt,djf,25,daily mean,none,0.0,72550,2183,8,70367,44074,,,,
+de-filderstadt,djf,25,C3-private,A6_low,0.4,72550,1108,0,71442,58301,2049.0,941.0,0.0,0.0
+de-filderstadt,djf,25,daily mean,A6_low,0.4,72550,1235,0,71315,49805,2183.0,948.0,0.0,0.0
+de-filderstadt,jja,25,C3-private,none,0.0,72663,464,0,72199,66582,,,,
+de-filderstadt,jja,25,daily mean,none,0.0,72663,529,0,72134,61452,,,,
+de-filderstadt,jja,25,C3-private,A6_low,0.4,72663,126,0,72537,68226,464.0,338.0,0.0,0.0
+de-filderstadt,jja,25,daily mean,A6_low,0.4,72663,114,0,72549,64214,529.0,415.0,0.0,0.0
+de-filderstadt,mam,25,C3-private,none,0.0,75838,525,0,75313,65155,,,,
+de-filderstadt,mam,25,daily mean,none,0.0,75838,577,0,75261,59788,,,,
+de-filderstadt,mam,25,C3-private,A6_low,0.4,75838,77,0,75761,68268,525.0,448.0,0.0,0.0
+de-filderstadt,mam,25,daily mean,A6_low,0.4,75838,231,0,75607,63937,577.0,346.0,0.0,0.0
+de-filderstadt,son,25,C3-private,none,0.0,46925,156,0,46769,43900,,,,
+de-filderstadt,son,25,daily mean,none,0.0,46925,141,0,46784,40885,,,,
+de-filderstadt,son,25,C3-private,A6_low,0.4,46925,0,0,46925,44460,156.0,156.0,0.0,0.0
+de-filderstadt,son,25,daily mean,A6_low,0.4,46925,0,0,46925,42521,141.0,141.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,djf,25,C3-private,none,0.0,57653,1268,384,56385,42887,,,,
+nl-hilversum-j-gerardtsweg,djf,25,daily mean,none,0.0,57653,1293,378,56360,33800,,,,
+nl-hilversum-j-gerardtsweg,djf,25,C3-private,A6_low,0.4,57653,204,82,57449,47324,1268.0,1064.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,djf,25,daily mean,A6_low,0.4,57653,203,82,57450,38934,1293.0,1090.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,jja,25,C3-private,none,0.0,58465,567,0,57898,45140,,,,
+nl-hilversum-j-gerardtsweg,jja,25,daily mean,none,0.0,58465,617,0,57848,39093,,,,
+nl-hilversum-j-gerardtsweg,jja,25,C3-private,A6_low,0.4,58465,495,0,57970,45930,567.0,72.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,jja,25,daily mean,A6_low,0.4,58465,528,0,57937,40649,617.0,89.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,mam,25,C3-private,none,0.0,57040,1405,265,55635,46802,,,,
+nl-hilversum-j-gerardtsweg,mam,25,daily mean,none,0.0,57040,1432,265,55608,39166,,,,
+nl-hilversum-j-gerardtsweg,mam,25,C3-private,A6_low,0.4,57040,250,0,56790,48721,1405.0,1155.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,mam,25,daily mean,A6_low,0.4,57040,252,0,56788,41713,1432.0,1180.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,son,25,C3-private,none,0.0,37343,51,0,37292,35134,,,,
+nl-hilversum-j-gerardtsweg,son,25,daily mean,none,0.0,37343,49,0,37294,31516,,,,
+nl-hilversum-j-gerardtsweg,son,25,C3-private,A6_low,0.4,37343,31,0,37312,35933,51.0,20.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,son,25,daily mean,A6_low,0.4,37343,10,0,37333,33171,49.0,39.0,0.0,0.0
+de-filderstadt,djf,50,C3-private,none,0.0,72550,186,0,72364,69448,,,,
+de-filderstadt,djf,50,daily mean,none,0.0,72550,185,0,72365,67469,,,,
+de-filderstadt,djf,50,C3-private,A6_low,0.4,72550,186,0,72364,70335,186.0,0.0,0.0,0.0
+de-filderstadt,djf,50,daily mean,A6_low,0.4,72550,185,0,72365,68533,185.0,0.0,0.0,0.0
+de-filderstadt,jja,50,C3-private,none,0.0,72663,26,0,72637,71395,,,,
+de-filderstadt,jja,50,daily mean,none,0.0,72663,27,0,72636,70695,,,,
+de-filderstadt,jja,50,C3-private,A6_low,0.4,72663,26,0,72637,71431,26.0,0.0,0.0,0.0
+de-filderstadt,jja,50,daily mean,A6_low,0.4,72663,27,0,72636,70965,27.0,0.0,0.0,0.0
+de-filderstadt,mam,50,C3-private,none,0.0,75838,0,0,75838,75628,,,,
+de-filderstadt,mam,50,daily mean,none,0.0,75838,10,0,75828,74557,,,,
+de-filderstadt,mam,50,C3-private,A6_low,0.4,75838,0,0,75838,75652,0.0,0.0,0.0,0.0
+de-filderstadt,mam,50,daily mean,A6_low,0.4,75838,0,0,75838,75119,10.0,10.0,0.0,0.0
+de-filderstadt,son,50,C3-private,none,0.0,46925,0,0,46925,45262,,,,
+de-filderstadt,son,50,daily mean,none,0.0,46925,0,0,46925,45068,,,,
+de-filderstadt,son,50,C3-private,A6_low,0.4,46925,0,0,46925,45276,0.0,0.0,0.0,0.0
+de-filderstadt,son,50,daily mean,A6_low,0.4,46925,0,0,46925,45145,0.0,0.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,djf,50,C3-private,none,0.0,57653,17,0,57636,56039,,,,
+nl-hilversum-j-gerardtsweg,djf,50,daily mean,none,0.0,57653,17,0,57636,53646,,,,
+nl-hilversum-j-gerardtsweg,djf,50,C3-private,A6_low,0.4,57653,0,0,57653,56430,17.0,17.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,djf,50,daily mean,A6_low,0.4,57653,0,0,57653,54388,17.0,17.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,jja,50,C3-private,none,0.0,58465,213,0,58252,51475,,,,
+nl-hilversum-j-gerardtsweg,jja,50,daily mean,none,0.0,58465,304,0,58161,45443,,,,
+nl-hilversum-j-gerardtsweg,jja,50,C3-private,A6_low,0.4,58465,212,0,58253,51575,213.0,1.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,jja,50,daily mean,A6_low,0.4,58465,303,0,58162,45709,304.0,1.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,mam,50,C3-private,none,0.0,57040,21,0,57019,55125,,,,
+nl-hilversum-j-gerardtsweg,mam,50,daily mean,none,0.0,57040,21,0,57019,49532,,,,
+nl-hilversum-j-gerardtsweg,mam,50,C3-private,A6_low,0.4,57040,0,0,57040,55603,21.0,21.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,mam,50,daily mean,A6_low,0.4,57040,0,0,57040,50310,21.0,21.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,son,50,C3-private,none,0.0,37343,0,0,37343,37166,,,,
+nl-hilversum-j-gerardtsweg,son,50,daily mean,none,0.0,37343,0,0,37343,35917,,,,
+nl-hilversum-j-gerardtsweg,son,50,C3-private,A6_low,0.4,37343,0,0,37343,37226,0.0,0.0,0.0,0.0
+nl-hilversum-j-gerardtsweg,son,50,daily mean,A6_low,0.4,37343,0,0,37343,35956,0.0,0.0,0.0,0.0

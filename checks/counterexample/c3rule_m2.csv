@@ -1,0 +1,2 @@
+file,cell,hour,alert,robust_exact,m_alert,m_clear,accept_exact,reject_flipped
+dec_rule.json,0,0,1,0,1,0,1,1

@@ -1,0 +1,98 @@
+key,value,meaning,printed_in
+v34.snd.runs,105,attack runs per town and design in the module comparison,paper S1
+v34.snd.ref.de.vruns,0,"Filderstadt, reference band (ours): runs with a margin violation of 105",paper
+v34.snd.ref.nl.vruns,0,"Hilversum, reference band (ours): runs with a margin violation of 105",paper
+v34.snd.anc.de.vruns,49,"Filderstadt, anchored band: runs with a margin violation of 105",paper
+v34.snd.anc.nl.vruns,46,"Hilversum, anchored band: runs with a margin violation of 105",paper
+v34.snd.qcref.de.vruns,26,"Filderstadt, reference band + FILTER QC: runs with a margin violation of 105",paper
+v34.snd.qcref.nl.vruns,22,"Hilversum, reference band + FILTER QC: runs with a margin violation of 105",paper
+v34.snd.qcnone.de.vruns,64,"Filderstadt, FILTER QC, no band: runs with a margin violation of 105",paper
+v34.snd.qcnone.nl.vruns,71,"Hilversum, FILTER QC, no band: runs with a margin violation of 105",paper
+v34.snd.avecq.de.vruns,0,"Filderstadt, AVeCQ: runs with a margin violation of 105",paper
+v34.snd.avecq.nl.vruns,0,"Hilversum, AVeCQ: runs with a margin violation of 105",paper
+v34.snd.avecqref.de.vruns,0,"Filderstadt, AVeCQ + reference band: runs with a margin violation of 105",paper
+v34.snd.avecqref.nl.vruns,0,"Hilversum, AVeCQ + reference band: runs with a margin violation of 105",paper
+v34.snd.ref.de.viol,0,"Filderstadt, reference band (ours): margin violations",paper
+v34.snd.ref.nl.viol,0,"Hilversum, reference band (ours): margin violations",paper
+v34.snd.anc.de.viol,"17,268","Filderstadt, anchored band: margin violations",paper
+v34.snd.anc.nl.viol,"16,947","Hilversum, anchored band: margin violations",paper
+v34.snd.qcref.de.viol,119,"Filderstadt, reference band + FILTER QC: margin violations",paper
+v34.snd.qcref.nl.viol,177,"Hilversum, reference band + FILTER QC: margin violations",paper
+v34.snd.qcnone.de.viol,"2,904","Filderstadt, FILTER QC, no band: margin violations",paper
+v34.snd.qcnone.nl.viol,"3,181","Hilversum, FILTER QC, no band: margin violations",paper
+v34.snd.avecq.de.viol,0,"Filderstadt, AVeCQ: margin violations",paper
+v34.snd.avecq.nl.viol,0,"Hilversum, AVeCQ: margin violations",paper
+v34.snd.avecqref.de.viol,0,"Filderstadt, AVeCQ + reference band: margin violations",paper
+v34.snd.avecqref.nl.viol,0,"Hilversum, AVeCQ + reference band: margin violations",paper
+v34.snd.ref.de.flips,"589,723","Filderstadt, reference band (ours): decisions changed by attacks",paper
+v34.snd.ref.nl.flips,"445,477","Hilversum, reference band (ours): decisions changed by attacks",paper
+v34.snd.anc.de.flips,"407,034","Filderstadt, anchored band: decisions changed by attacks",paper
+v34.snd.anc.nl.flips,"334,557","Hilversum, anchored band: decisions changed by attacks",paper
+v34.snd.qcref.de.flips,"388,961","Filderstadt, reference band + FILTER QC: decisions changed by attacks",paper
+v34.snd.qcref.nl.flips,"300,806","Hilversum, reference band + FILTER QC: decisions changed by attacks",paper
+v34.snd.qcnone.de.flips,"371,919","Filderstadt, FILTER QC, no band: decisions changed by attacks",paper
+v34.snd.qcnone.nl.flips,"303,403","Hilversum, FILTER QC, no band: decisions changed by attacks",paper
+v34.snd.avecq.de.flips,"826,541","Filderstadt, AVeCQ: decisions changed by attacks",paper
+v34.snd.avecq.nl.flips,"635,755","Hilversum, AVeCQ: decisions changed by attacks",paper
+v34.snd.avecqref.de.flips,"589,723","Filderstadt, AVeCQ + reference band: decisions changed by attacks",paper
+v34.snd.avecqref.nl.flips,"445,477","Hilversum, AVeCQ + reference band: decisions changed by attacks",paper
+v34.dec.ref.de.r1,0.080,"Filderstadt, four seasonal blocks pooled, reference band (VeriAir-Twin): share of alerts robust to one device",paper
+v34.dec.ref.nl.r1,0.244,"Hilversum, four seasonal blocks pooled, reference band (VeriAir-Twin): share of alerts robust to one device",paper
+v34.dec.anc.de.r1,0.136,"Filderstadt, four seasonal blocks pooled, anchored band: share of alerts robust to one device",paper
+v34.dec.anc.nl.r1,0.351,"Hilversum, four seasonal blocks pooled, anchored band: share of alerts robust to one device",paper
+v34.dec.qcref.de.r1,0.081,"Filderstadt, four seasonal blocks pooled, reference band with FILTER-style QC: share of alerts robust to one device",paper
+v34.dec.qcref.nl.r1,0.245,"Hilversum, four seasonal blocks pooled, reference band with FILTER-style QC: share of alerts robust to one device",paper
+v34.dec.qcnone.de.r1,0.032,"Filderstadt, four seasonal blocks pooled, FILTER-style QC without a band: share of alerts robust to one device",paper
+v34.dec.qcnone.nl.r1,0.137,"Hilversum, four seasonal blocks pooled, FILTER-style QC without a band: share of alerts robust to one device",paper
+v34.dec.avecq.de.r1,0.030,"Filderstadt, four seasonal blocks pooled, AVeCQ checks without a band: share of alerts robust to one device",paper
+v34.dec.avecq.nl.r1,0.131,"Hilversum, four seasonal blocks pooled, AVeCQ checks without a band: share of alerts robust to one device",paper
+v34.dec.avecqref.de.r1,0.080,"Filderstadt, four seasonal blocks pooled, AVeCQ checks with the reference band: share of alerts robust to one device",paper
+v34.dec.avecqref.nl.r1,0.244,"Hilversum, four seasonal blocks pooled, AVeCQ checks with the reference band: share of alerts robust to one device",paper
+v34.dec.ref.de.clr,0.486,"Filderstadt, four seasonal blocks pooled, reference band (VeriAir-Twin): share of clear decisions robust to one device",paper
+v34.dec.ref.nl.clr,0.471,"Hilversum, four seasonal blocks pooled, reference band (VeriAir-Twin): share of clear decisions robust to one device",paper
+v34.dec.anc.de.clr,0.848,"Filderstadt, four seasonal blocks pooled, anchored band: share of clear decisions robust to one device",paper
+v34.dec.anc.nl.clr,0.824,"Hilversum, four seasonal blocks pooled, anchored band: share of clear decisions robust to one device",paper
+v34.dec.qcref.de.clr,0.488,"Filderstadt, four seasonal blocks pooled, reference band with FILTER-style QC: share of clear decisions robust to one device",paper
+v34.dec.qcref.nl.clr,0.471,"Hilversum, four seasonal blocks pooled, reference band with FILTER-style QC: share of clear decisions robust to one device",paper
+v34.dec.qcnone.de.clr,0.000,"Filderstadt, four seasonal blocks pooled, FILTER-style QC without a band: share of clear decisions robust to one device",paper
+v34.dec.qcnone.nl.clr,0.000,"Hilversum, four seasonal blocks pooled, FILTER-style QC without a band: share of clear decisions robust to one device",paper
+v34.dec.avecq.de.clr,0.000,"Filderstadt, four seasonal blocks pooled, AVeCQ checks without a band: share of clear decisions robust to one device",paper
+v34.dec.avecq.nl.clr,0.000,"Hilversum, four seasonal blocks pooled, AVeCQ checks without a band: share of clear decisions robust to one device",paper
+v34.dec.avecqref.de.clr,0.486,"Filderstadt, four seasonal blocks pooled, AVeCQ checks with the reference band: share of clear decisions robust to one device",paper
+v34.dec.avecqref.nl.clr,0.471,"Hilversum, four seasonal blocks pooled, AVeCQ checks with the reference band: share of clear decisions robust to one device",paper
+v34.dec.ref.de.rec,0.616,"Filderstadt, four seasonal blocks pooled, reference band (VeriAir-Twin): alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.ref.nl.rec,0.603,"Hilversum, four seasonal blocks pooled, reference band (VeriAir-Twin): alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.anc.de.rec,0.511,"Filderstadt, four seasonal blocks pooled, anchored band: alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.anc.nl.rec,0.456,"Hilversum, four seasonal blocks pooled, anchored band: alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.qcref.de.rec,0.612,"Filderstadt, four seasonal blocks pooled, reference band with FILTER-style QC: alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.qcref.nl.rec,0.599,"Hilversum, four seasonal blocks pooled, reference band with FILTER-style QC: alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.qcnone.de.rec,0.937,"Filderstadt, four seasonal blocks pooled, FILTER-style QC without a band: alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.qcnone.nl.rec,0.947,"Hilversum, four seasonal blocks pooled, FILTER-style QC without a band: alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.avecq.de.rec,0.994,"Filderstadt, four seasonal blocks pooled, AVeCQ checks without a band: alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.avecq.nl.rec,0.993,"Hilversum, four seasonal blocks pooled, AVeCQ checks without a band: alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.avecqref.de.rec,0.616,"Filderstadt, four seasonal blocks pooled, AVeCQ checks with the reference band: alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.avecqref.nl.rec,0.603,"Hilversum, four seasonal blocks pooled, AVeCQ checks with the reference band: alert recall against the honest sensors' unclipped 24-h mean",paper
+v34.dec.ref.de.prec,0.960,"Filderstadt, four seasonal blocks pooled, reference band (VeriAir-Twin): alert precision against the same",paper
+v34.dec.ref.nl.prec,0.968,"Hilversum, four seasonal blocks pooled, reference band (VeriAir-Twin): alert precision against the same",paper
+v34.dec.anc.de.prec,0.950,"Filderstadt, four seasonal blocks pooled, anchored band: alert precision against the same",paper
+v34.dec.anc.nl.prec,0.975,"Hilversum, four seasonal blocks pooled, anchored band: alert precision against the same",paper
+v34.dec.qcref.de.prec,0.958,"Filderstadt, four seasonal blocks pooled, reference band with FILTER-style QC: alert precision against the same",paper
+v34.dec.qcref.nl.prec,0.968,"Hilversum, four seasonal blocks pooled, reference band with FILTER-style QC: alert precision against the same",paper
+v34.dec.qcnone.de.prec,0.984,"Filderstadt, four seasonal blocks pooled, FILTER-style QC without a band: alert precision against the same",paper
+v34.dec.qcnone.nl.prec,0.976,"Hilversum, four seasonal blocks pooled, FILTER-style QC without a band: alert precision against the same",paper
+v34.dec.avecq.de.prec,0.988,"Filderstadt, four seasonal blocks pooled, AVeCQ checks without a band: alert precision against the same",paper
+v34.dec.avecq.nl.prec,0.976,"Hilversum, four seasonal blocks pooled, AVeCQ checks without a band: alert precision against the same",paper
+v34.dec.avecqref.de.prec,0.960,"Filderstadt, four seasonal blocks pooled, AVeCQ checks with the reference band: alert precision against the same",paper
+v34.dec.avecqref.nl.prec,0.968,"Hilversum, four seasonal blocks pooled, AVeCQ checks with the reference band: alert precision against the same",paper
+v34.dec.ref.de.eea,0.234,"Filderstadt, four seasonal blocks pooled, reference band (VeriAir-Twin): recall of the EEA exceedances",paper S1
+v34.dec.ref.nl.eea,0.266,"Hilversum, four seasonal blocks pooled, reference band (VeriAir-Twin): recall of the EEA exceedances",paper S1
+v34.dec.anc.de.eea,0.166,"Filderstadt, four seasonal blocks pooled, anchored band: recall of the EEA exceedances",paper
+v34.dec.anc.nl.eea,0.239,"Hilversum, four seasonal blocks pooled, anchored band: recall of the EEA exceedances",paper
+v34.dec.qcref.de.eea,0.233,"Filderstadt, four seasonal blocks pooled, reference band with FILTER-style QC: recall of the EEA exceedances",paper
+v34.dec.qcref.nl.eea,0.266,"Hilversum, four seasonal blocks pooled, reference band with FILTER-style QC: recall of the EEA exceedances",paper
+v34.dec.qcnone.de.eea,0.259,"Filderstadt, four seasonal blocks pooled, FILTER-style QC without a band: recall of the EEA exceedances",paper
+v34.dec.qcnone.nl.eea,0.279,"Hilversum, four seasonal blocks pooled, FILTER-style QC without a band: recall of the EEA exceedances",paper
+v34.dec.avecq.de.eea,0.263,"Filderstadt, four seasonal blocks pooled, AVeCQ checks without a band: recall of the EEA exceedances",paper
+v34.dec.avecq.nl.eea,0.287,"Hilversum, four seasonal blocks pooled, AVeCQ checks without a band: recall of the EEA exceedances",paper
+v34.dec.avecqref.de.eea,0.234,"Filderstadt, four seasonal blocks pooled, AVeCQ checks with the reference band: recall of the EEA exceedances",paper
+v34.dec.avecqref.nl.eea,0.266,"Hilversum, four seasonal blocks pooled, AVeCQ checks with the reference band: recall of the EEA exceedances",paper

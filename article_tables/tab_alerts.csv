@@ -1,0 +1,62 @@
+key,value,meaning,printed_in
+design.c3.k,144,ten-minute windows of one 24-hour alert proof,paper S1
+design.cores,56,cores of the proving workstation,S1
+design.theta,15,"alert threshold: WHO 2021 24-hour guideline, ug/m3",paper S1
+design.seeds,5,seeds per attack setting,S1
+s1.alert.rule.prove.r0,17.3,"C3 rule alert proof with RISC Zero on 56 cores, seconds",S1
+s1.alert.rule.constraints,"52,536",C3 alert circuit rule over K windows: Circom constraints,S1
+s1.alert.rule.prove.groth16,0.298,"C3 alert circuit rule: median prove time (s), Groth16, 56 cores",S1
+s1.alert.rule.prove.ultrahonk,2.121,"C3 alert circuit rule: median prove time (s), UltraHonk, 56 cores",S1
+s1.alert.rule.prove.plonky3,0.080,"C3 alert circuit rule: median prove time (s), Plonky3, 56 cores",S1
+rq1.alert.f1.rule.de.djf,0.239,"alert F1 vs EEA, P2 no attack, 15 ug/m3, 24-hour mean rule, Filderstadt, fold djf, mean of 5 seeds",S1
+rq1.alert.f1.rule.de.mam,0.120,"alert F1 vs EEA, P2 no attack, 15 ug/m3, 24-hour mean rule, Filderstadt, fold mam, mean of 5 seeds",S1
+rq1.alert.f1.rule.de.jja,0.245,"alert F1 vs EEA, P2 no attack, 15 ug/m3, 24-hour mean rule, Filderstadt, fold jja, mean of 5 seeds",S1
+rq1.alert.f1.rule.de.son,0.253,"alert F1 vs EEA, P2 no attack, 15 ug/m3, 24-hour mean rule, Filderstadt, fold son, mean of 5 seeds",S1
+rq1.alert.f1.rule.nl.djf,0.280,"alert F1 vs EEA, P2 no attack, 15 ug/m3, 24-hour mean rule, Hilversum, fold djf, mean of 5 seeds",S1
+rq1.alert.f1.rule.nl.mam,0.348,"alert F1 vs EEA, P2 no attack, 15 ug/m3, 24-hour mean rule, Hilversum, fold mam, mean of 5 seeds",S1
+rq1.alert.f1.rule.nl.son,0.218,"alert F1 vs EEA, P2 no attack, 15 ug/m3, 24-hour mean rule, Hilversum, fold son, mean of 5 seeds",S1
+s1.alert.pers.constraints,"52,669",C3 alert circuit pers over K windows: Circom constraints,S1
+s1.alert.pers.prove.groth16,0.294,"C3 alert circuit pers: median prove time (s), Groth16, 56 cores",S1
+s1.alert.pers.prove.ultrahonk,2.131,"C3 alert circuit pers: median prove time (s), UltraHonk, 56 cores",S1
+s1.alert.pers.prove.plonky3,0.085,"C3 alert circuit pers: median prove time (s), Plonky3, 56 cores",S1
+rq1.alert.f1.pers.de.djf,0.334,"alert F1 vs EEA, P2 no attack, 15 ug/m3, persistence, Filderstadt, fold djf, mean of 5 seeds",S1
+rq1.alert.f1.pers.de.mam,0.249,"alert F1 vs EEA, P2 no attack, 15 ug/m3, persistence, Filderstadt, fold mam, mean of 5 seeds",S1
+rq1.alert.f1.pers.de.jja,0.317,"alert F1 vs EEA, P2 no attack, 15 ug/m3, persistence, Filderstadt, fold jja, mean of 5 seeds",S1
+rq1.alert.f1.pers.de.son,0.433,"alert F1 vs EEA, P2 no attack, 15 ug/m3, persistence, Filderstadt, fold son, mean of 5 seeds",S1
+rq1.alert.f1.pers.nl.djf,0.422,"alert F1 vs EEA, P2 no attack, 15 ug/m3, persistence, Hilversum, fold djf, mean of 5 seeds",S1
+rq1.alert.f1.pers.nl.mam,0.433,"alert F1 vs EEA, P2 no attack, 15 ug/m3, persistence, Hilversum, fold mam, mean of 5 seeds",S1
+rq1.alert.f1.pers.nl.son,0.459,"alert F1 vs EEA, P2 no attack, 15 ug/m3, persistence, Hilversum, fold son, mean of 5 seeds",S1
+s1.alert.ar.constraints,"61,694",C3 alert circuit ar over K windows: Circom constraints,S1
+s1.alert.ar.prove.groth16,0.310,"C3 alert circuit ar: median prove time (s), Groth16, 56 cores",S1
+s1.alert.ar.prove.ultrahonk,2.303,"C3 alert circuit ar: median prove time (s), UltraHonk, 56 cores",S1
+s1.alert.f1.ar.de.djf,0.252,"Alert F1 against EEA stations, ar, de, djf fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.ar.de.mam,0.127,"Alert F1 against EEA stations, ar, de, mam fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.ar.de.jja,0.271,"Alert F1 against EEA stations, ar, de, jja fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.ar.de.son,0.275,"Alert F1 against EEA stations, ar, de, son fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.ar.nl.djf,0.294,"Alert F1 against EEA stations, ar, nl, djf fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.ar.nl.mam,0.348,"Alert F1 against EEA stations, ar, nl, mam fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.ar.nl.son,0.230,"Alert F1 against EEA stations, ar, nl, son fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.gru.constraints,"290,863",C3 alert circuit gru over K windows: Circom constraints,S1
+s1.alert.gru.prove.groth16,1.180,"C3 alert circuit gru: median prove time (s), Groth16, 56 cores",S1
+s1.alert.gru.prove.ultrahonk,4.634,"C3 alert circuit gru: median prove time (s), UltraHonk, 56 cores",S1
+s1.alert.f1.gru.de.djf,0.250,"Alert F1 against EEA stations, gru, de, djf fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.gru.de.mam,0.141,"Alert F1 against EEA stations, gru, de, mam fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.gru.de.jja,0.274,"Alert F1 against EEA stations, gru, de, jja fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.gru.de.son,0.300,"Alert F1 against EEA stations, gru, de, son fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.gru.nl.djf,0.290,"Alert F1 against EEA stations, gru, nl, djf fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.gru.nl.mam,0.350,"Alert F1 against EEA stations, gru, nl, mam fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.gru.nl.son,0.230,"Alert F1 against EEA stations, gru, nl, son fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.lgbm.de.djf,0.240,"Alert F1 against EEA stations, lgbm, de, djf fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.lgbm.de.mam,0.166,"Alert F1 against EEA stations, lgbm, de, mam fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.lgbm.de.jja,0.281,"Alert F1 against EEA stations, lgbm, de, jja fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.lgbm.de.son,0.288,"Alert F1 against EEA stations, lgbm, de, son fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.lgbm.nl.djf,0.288,"Alert F1 against EEA stations, lgbm, nl, djf fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.lgbm.nl.mam,0.348,"Alert F1 against EEA stations, lgbm, nl, mam fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.lgbm.nl.son,0.285,"Alert F1 against EEA stations, lgbm, nl, son fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.tsfm.de.djf,0.300,"Alert F1 against EEA stations, tsfm, de, djf fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.tsfm.de.mam,0.149,"Alert F1 against EEA stations, tsfm, de, mam fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.tsfm.de.jja,0.285,"Alert F1 against EEA stations, tsfm, de, jja fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.tsfm.de.son,0.351,"Alert F1 against EEA stations, tsfm, de, son fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.tsfm.nl.djf,0.360,"Alert F1 against EEA stations, tsfm, nl, djf fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.tsfm.nl.mam,0.391,"Alert F1 against EEA stations, tsfm, nl, mam fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1
+s1.alert.f1.tsfm.nl.son,0.308,"Alert F1 against EEA stations, tsfm, nl, son fold, P2 no attack, 15 ug/m3, mean of 5 seeds",S1

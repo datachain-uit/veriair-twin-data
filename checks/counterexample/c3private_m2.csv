@@ -1,0 +1,2 @@
+file,cell,hour,defined,alert,robust_model,robust_exact,js_equal_model,accept,reject_robust,reject_alert,reject_defined,mutations,mutations_rejected
+dec_priv.json,0,0,1,1,0,0,1,accept,reject,reject,reject,6,6

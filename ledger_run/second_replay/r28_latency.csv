@@ -1,0 +1,9 @@
+path,run,measure,n,p50_s,p95_s,max_s,share_before_close,within_one_window_share
+pq,20261221-005455_e4b_pq_x1_r28,"acceptance 3 of 4, per reading (negative = before close)",3432,-294.9780173301697,-28.684339869022388,-0.5715591907501221,1.0,1.0
+pq,20261221-005455_e4b_pq_x1_r28,"aggregate final, per published unit-window",392,34.096694231033325,34.319814920425415,35.93228888511658,0.0,1.0
+pq,20261221-005455_e4b_pq_x1_r28,"alert final (all alert proofs), from the close of the alert hour",66,36.97601616382599,38.02737498283386,38.02737498283386,0.0,1.0
+pq,20261221-005455_e4b_pq_x1_r28,"alert final (raised alerts, alert = 1), from the close of the alert hour",13,38.02737498283386,38.02737498283386,38.02737498283386,0.0,1.0
+classical-evm,20261221-025638_e4b_classical-evm_x1_r28,"acceptance 3 of 4, per reading (negative = before close)",3432,-294.3696572780609,-28.081699419021625,0.029101133346557617,0.9997086247086248,1.0
+classical-evm,20261221-025638_e4b_classical-evm_x1_r28,"aggregate final, per published unit-window",392,34.08735370635986,35.892311334609985,35.96924877166748,0.0,1.0
+classical-evm,20261221-025638_e4b_classical-evm_x1_r28,"alert final (all alert proofs), from the close of the alert hour",66,43.90839505195618,49.86230182647705,49.86230182647705,0.0,1.0
+classical-evm,20261221-025638_e4b_classical-evm_x1_r28,"alert final (raised alerts, alert = 1), from the close of the alert hour",13,47.846131801605225,49.86230182647705,49.86230182647705,0.0,1.0

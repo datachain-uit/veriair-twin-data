@@ -1,0 +1,113 @@
+key,value,meaning,printed_in
+design.attack.share.30,30,"fourth share of compromised sensors, percent",S1
+design.attack.share.hi,40,"largest share of compromised sensors, percent",paper S1
+design.seeds,5,seeds per attack setting,S1
+design.level.pct,95,"level of the intervals and percentiles, percent",paper S1
+design.attack.share.5,5,"smallest share of compromised sensors, percent",S1
+design.attack.share.lo,10,"smallest share of compromised sensors, percent",paper S1
+design.attack.share.mid,20,"middle share of compromised sensors, percent",paper S1
+s1.p2-p1.none.de,-1.40,"Filderstadt without attack: nowcast MAE vs EEA, P2 minus P1, ug/m3",S1
+s1.p2-p1.none.nl,-0.14,"Hilversum without attack: nowcast MAE vs EEA, P2 minus P1, ug/m3",S1
+s1.p2-p1.spoof.de.5,-1.42,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), location spoofing, de, share 0.05",S1
+s1.p2-p1.spoof.de.10,-1.42,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), location spoofing, de, share 0.1",S1
+s1.p2-p1.spoof.de.20,-1.61,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), location spoofing, de, share 0.2",S1
+s1.p2-p1.spoof.de.30,-1.64,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), location spoofing, de, share 0.3",S1
+s1.p2-p1.spoof.de.40,-0.64,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), location spoofing, de, share 0.4",S1
+s1.p2-p1.spoof.nl.5,-0.12,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), location spoofing, nl, share 0.05",S1
+s1.p2-p1.spoof.nl.10,-0.12,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), location spoofing, nl, share 0.1",S1
+s1.p2-p1.spoof.nl.20,-0.08,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), location spoofing, nl, share 0.2",S1
+s1.p2-p1.spoof.nl.30,-0.05,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), location spoofing, nl, share 0.3",S1
+s1.p2-p1.spoof.nl.40,-0.05,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), location spoofing, nl, share 0.4",S1
+design.attack.sybil.copies.small,5,Sybil copies of the smaller cloning attack,S1
+s1.p2-p1.sybil5.de.5,-2.61,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 5 copies, de, share 0.05",S1
+s1.p2-p1.sybil5.de.10,-2.66,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 5 copies, de, share 0.1",S1
+s1.p2-p1.sybil5.de.20,-2.87,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 5 copies, de, share 0.2",S1
+s1.p2-p1.sybil5.de.30,-3.80,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 5 copies, de, share 0.3",S1
+s1.p2-p1.sybil5.de.40,-4.63,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 5 copies, de, share 0.4",S1
+s1.p2-p1.sybil5.nl.5,-0.31,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 5 copies, nl, share 0.05",S1
+s1.p2-p1.sybil5.nl.10,-0.31,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 5 copies, nl, share 0.1",S1
+s1.p2-p1.sybil5.nl.20,-0.80,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 5 copies, nl, share 0.2",S1
+s1.p2-p1.sybil5.nl.30,-0.86,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 5 copies, nl, share 0.3",S1
+s1.p2-p1.sybil5.nl.40,-0.64,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 5 copies, nl, share 0.4",S1
+design.attack.sybil.copies,20,Sybil copies of the larger cloning attack,S1
+s1.p2-p1.sybil20.de.5,-3.21,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 20 copies, de, share 0.05",S1
+s1.p2-p1.sybil20.de.10,-3.30,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 20 copies, de, share 0.1",S1
+s1.p2-p1.sybil20.de.20,-3.64,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 20 copies, de, share 0.2",S1
+s1.p2-p1.sybil20.de.30,-4.93,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 20 copies, de, share 0.3",S1
+s1.p2-p1.sybil20.de.40,-5.94,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 20 copies, de, share 0.4",S1
+s1.p2-p1.sybil20.nl.5,-0.40,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 20 copies, nl, share 0.05",S1
+s1.p2-p1.sybil20.nl.10,-0.40,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 20 copies, nl, share 0.1",S1
+s1.p2-p1.sybil20.nl.20,-1.19,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 20 copies, nl, share 0.2",S1
+s1.p2-p1.sybil20.nl.30,-1.19,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 20 copies, nl, share 0.3",S1
+s1.p2-p1.sybil20.nl.40,-0.86,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), Sybil, 20 copies, nl, share 0.4",S1
+design.attack.bias,1.5,bias attack: factor on each reading,paper S1
+s1.p2-p1.bias.de.5,-1.61,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), bias +50, de, share 0.05",S1
+s1.p2-p1.bias.de.10,-1.62,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), bias +50, de, share 0.1",S1
+s1.p2-p1.bias.de.20,-1.67,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), bias +50, de, share 0.2",S1
+s1.p2-p1.bias.de.30,-1.86,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), bias +50, de, share 0.3",S1
+s1.p2-p1.bias.de.40,-2.03,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), bias +50, de, share 0.4",S1
+s1.p2-p1.bias.nl.5,-0.17,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), bias +50, nl, share 0.05",S1
+s1.p2-p1.bias.nl.10,-0.17,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), bias +50, nl, share 0.1",S1
+s1.p2-p1.bias.nl.20,-0.21,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), bias +50, nl, share 0.2",S1
+s1.p2-p1.bias.nl.30,-0.23,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), bias +50, nl, share 0.3",S1
+s1.p2-p1.bias.nl.40,-0.23,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), bias +50, nl, share 0.4",S1
+design.attack.spike.factor,5,spike attack: factor on a hit reading,paper S1
+s1.p2-p1.spike.de.5,-1.61,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), spikes x5, de, share 0.05",S1
+s1.p2-p1.spike.de.10,-1.62,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), spikes x5, de, share 0.1",S1
+s1.p2-p1.spike.de.20,-1.71,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), spikes x5, de, share 0.2",S1
+s1.p2-p1.spike.de.30,-1.94,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), spikes x5, de, share 0.3",S1
+s1.p2-p1.spike.de.40,-2.17,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), spikes x5, de, share 0.4",S1
+s1.p2-p1.spike.nl.5,-0.17,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), spikes x5, nl, share 0.05",S1
+s1.p2-p1.spike.nl.10,-0.17,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), spikes x5, nl, share 0.1",S1
+s1.p2-p1.spike.nl.20,-0.24,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), spikes x5, nl, share 0.2",S1
+s1.p2-p1.spike.nl.30,-0.35,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), spikes x5, nl, share 0.3",S1
+s1.p2-p1.spike.nl.40,-0.51,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), spikes x5, nl, share 0.4",S1
+s1.p2-p1.drift.de.5,-1.81,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), drift up to x2, de, share 0.05",S1
+s1.p2-p1.drift.de.10,-1.83,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), drift up to x2, de, share 0.1",S1
+s1.p2-p1.drift.de.20,-1.90,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), drift up to x2, de, share 0.2",S1
+s1.p2-p1.drift.de.30,-2.29,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), drift up to x2, de, share 0.3",S1
+s1.p2-p1.drift.de.40,-2.64,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), drift up to x2, de, share 0.4",S1
+s1.p2-p1.drift.nl.5,-0.19,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), drift up to x2, nl, share 0.05",S1
+s1.p2-p1.drift.nl.10,-0.19,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), drift up to x2, nl, share 0.1",S1
+s1.p2-p1.drift.nl.20,-0.30,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), drift up to x2, nl, share 0.2",S1
+s1.p2-p1.drift.nl.30,-0.33,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), drift up to x2, nl, share 0.3",S1
+s1.p2-p1.drift.nl.40,-0.30,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), drift up to x2, nl, share 0.4",S1
+s1.p2-p1.replay-rec.de.5,-1.42,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay of recorded, de, share 0.05",S1
+s1.p2-p1.replay-rec.de.10,-1.42,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay of recorded, de, share 0.1",S1
+s1.p2-p1.replay-rec.de.20,-1.61,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay of recorded, de, share 0.2",S1
+s1.p2-p1.replay-rec.de.30,-1.64,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay of recorded, de, share 0.3",S1
+s1.p2-p1.replay-rec.de.40,-0.64,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay of recorded, de, share 0.4",S1
+s1.p2-p1.replay-rec.nl.5,-0.12,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay of recorded, nl, share 0.05",S1
+s1.p2-p1.replay-rec.nl.10,-0.12,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay of recorded, nl, share 0.1",S1
+s1.p2-p1.replay-rec.nl.20,-0.08,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay of recorded, nl, share 0.2",S1
+s1.p2-p1.replay-rec.nl.30,-0.05,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay of recorded, nl, share 0.3",S1
+s1.p2-p1.replay-rec.nl.40,-0.05,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay of recorded, nl, share 0.4",S1
+s1.p2-p1.replay-dev.de.5,-1.41,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay by a compromised, de, share 0.05",S1
+s1.p2-p1.replay-dev.de.10,-1.40,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay by a compromised, de, share 0.1",S1
+s1.p2-p1.replay-dev.de.20,-1.40,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay by a compromised, de, share 0.2",S1
+s1.p2-p1.replay-dev.de.30,-1.40,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay by a compromised, de, share 0.3",S1
+s1.p2-p1.replay-dev.de.40,-1.39,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay by a compromised, de, share 0.4",S1
+s1.p2-p1.replay-dev.nl.5,-0.14,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay by a compromised, nl, share 0.05",S1
+s1.p2-p1.replay-dev.nl.10,-0.14,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay by a compromised, nl, share 0.1",S1
+s1.p2-p1.replay-dev.nl.20,-0.16,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay by a compromised, nl, share 0.2",S1
+s1.p2-p1.replay-dev.nl.30,-0.17,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay by a compromised, nl, share 0.3",S1
+s1.p2-p1.replay-dev.nl.40,-0.16,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), replay by a compromised, nl, share 0.4",S1
+design.attack.const,150,"constant injection attack: posted value, ug/m3",paper S1
+s1.p2-p1.const.de.5,-10.73,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), constant 150, de, share 0.05",S1
+s1.p2-p1.const.de.10,-11.76,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), constant 150, de, share 0.1",S1
+s1.p2-p1.const.de.20,-21.85,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), constant 150, de, share 0.2",S1
+s1.p2-p1.const.de.30,-36.98,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), constant 150, de, share 0.3",S1
+s1.p2-p1.const.de.40,-50.52,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), constant 150, de, share 0.4",S1
+s1.p2-p1.const.nl.5,-1.31,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), constant 150, nl, share 0.05",S1
+s1.p2-p1.const.nl.10,-1.31,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), constant 150, nl, share 0.1",S1
+s1.p2-p1.const.nl.20,-12.11,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), constant 150, nl, share 0.2",S1
+s1.p2-p1.const.nl.30,-27.77,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), constant 150, nl, share 0.3",S1
+s1.p2-p1.const.nl.40,-42.92,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), constant 150, nl, share 0.4",S1
+s1.p2-p1.adaptive.de.10,-1.15,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), adaptive, top, de, share 0.1",S1
+s1.p2-p1.adaptive.de.20,-1.08,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), adaptive, top, de, share 0.2",S1
+s1.p2-p1.adaptive.de.30,-0.79,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), adaptive, top, de, share 0.3",S1
+s1.p2-p1.adaptive.de.40,-0.34,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), adaptive, top, de, share 0.4",S1
+s1.p2-p1.adaptive.nl.10,-0.12,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), adaptive, top, nl, share 0.1",S1
+s1.p2-p1.adaptive.nl.20,-0.06,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), adaptive, top, nl, share 0.2",S1
+s1.p2-p1.adaptive.nl.30,0.21,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), adaptive, top, nl, share 0.3",S1
+s1.p2-p1.adaptive.nl.40,0.25,"Nowcast MAE vs EEA, P2 minus P1 (ug/m3), adaptive, top, nl, share 0.4",S1

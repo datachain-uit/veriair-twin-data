@@ -1,0 +1,16 @@
+key,value,meaning,printed_in
+v57.flips.blocks,"1,009,225",flips with the reference band in the four seasonal blocks,paper S1
+v33.sound.runs.de,216,"Filderstadt, reference band, eight attacks: attack runs",paper S1
+v33.sound.flips.anc.de,"659,904","Filderstadt, anchored band, eight attacks: flips",S1
+v33.sound.viol.anchor.de,"20,698","Filderstadt, anchored band, eight attacks: violations of the exact margin",S1
+v33.sound.vruns.anchor.de,87,"Filderstadt, anchored band, eight attacks: runs with a violation",S1
+v33.sound.flips.ref.de,"907,927","Filderstadt, reference band, eight attacks: flips",S1
+v33.sound.viol.ref.de,0,"Filderstadt, reference band, eight attacks: violations of the exact margin",S1
+v33.sound.vruns.ref.de,0,"Filderstadt, reference band, eight attacks: runs with a violation",S1
+v33.sound.runs.nl,216,"Hilversum, reference band, eight attacks: attack runs",S1
+v33.sound.flips.anc.nl,"563,571","Hilversum, anchored band, eight attacks: flips",S1
+v33.sound.viol.anchor.nl,"21,367","Hilversum, anchored band, eight attacks: violations of the exact margin",S1
+v33.sound.vruns.anchor.nl,81,"Hilversum, anchored band, eight attacks: runs with a violation",S1
+v33.sound.flips.ref.nl,"731,163","Hilversum, reference band, eight attacks: flips",S1
+v33.sound.viol.ref.nl,0,"Hilversum, reference band, eight attacks: violations of the exact margin",S1
+v33.sound.vruns.ref.nl,0,"Hilversum, reference band, eight attacks: runs with a violation",S1

@@ -1,0 +1,13 @@
+region,block,pipe,attack,frac,seed,theta,k_min,m_max,decisions,alerts,honest_alerts,flips,flips_with_attackers,violations,violations_no_attacker,capped,rule
+nl-hilversum-j-gerardtsweg,jja,P2-refband,A3_const,0.4,0,15.0,3,24,58465,16182,2104,14078,14078,0,0,0,persist_term
+nl-hilversum-j-gerardtsweg,jja,P2-refband,A3_const,0.4,0,15.0,3,24,58465,24292,2997,21395,21395,0,0,0,mean24_or_persist
+nl-hilversum-j-gerardtsweg,jja,P2-refband,A3_const,0.4,0,15.0,3,24,58465,20275,1689,18698,18698,0,0,0,mean24
+nl-hilversum-j-gerardtsweg,jja,P2-refband,A6_band,0.4,0,15.0,3,24,58465,11923,2104,9819,9819,0,0,0,persist_term
+nl-hilversum-j-gerardtsweg,jja,P2-refband,A6_band,0.4,0,15.0,3,24,58465,16166,2997,13169,13169,0,0,0,mean24_or_persist
+nl-hilversum-j-gerardtsweg,jja,P2-refband,A6_band,0.4,0,15.0,3,24,58465,11690,1689,10001,10001,0,0,0,mean24
+nl-hilversum-j-gerardtsweg,mam,P2-refband,A3_const,0.4,0,15.0,3,24,57040,24332,6230,18102,18102,0,0,0,persist_term
+nl-hilversum-j-gerardtsweg,mam,P2-refband,A3_const,0.4,0,15.0,3,24,57040,31820,7743,24145,24145,0,0,0,mean24_or_persist
+nl-hilversum-j-gerardtsweg,mam,P2-refband,A3_const,0.4,0,15.0,3,24,57040,26713,5495,21292,21292,0,0,0,mean24
+nl-hilversum-j-gerardtsweg,mam,P2-refband,A6_band,0.4,0,15.0,3,24,57040,23928,6230,17698,17698,0,0,0,persist_term
+nl-hilversum-j-gerardtsweg,mam,P2-refband,A6_band,0.4,0,15.0,3,24,57040,30170,7743,22427,22427,0,0,0,mean24_or_persist
+nl-hilversum-j-gerardtsweg,mam,P2-refband,A6_band,0.4,0,15.0,3,24,57040,24744,5495,19249,19249,0,0,0,mean24

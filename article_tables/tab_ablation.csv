@@ -1,0 +1,868 @@
+key,value,meaning,printed_in
+design.level.pct,95,"level of the intervals and percentiles, percent",paper S1
+design.attack.share.5,5,"smallest share of compromised sensors, percent",S1
+abl.de.spoofclean.5.band,-1.42,"Filderstadt, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofclean.5.band.lo,-3.94,"Filderstadt, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofclean.5.band.hi,-0.06,"Filderstadt, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofclean.5.null,0,"Filderstadt, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofclean.5.reg,0,"Filderstadt, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofclean.5.clip,-1.42,"Filderstadt, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofclean.5.clip.lo,-3.94,"Filderstadt, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofclean.5.clip.hi,-0.06,"Filderstadt, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+design.attack.share.lo,10,"smallest share of compromised sensors, percent",paper S1
+abl.de.spoofclean.10.band,-1.42,"Filderstadt, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofclean.10.band.lo,-3.94,"Filderstadt, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofclean.10.band.hi,-0.07,"Filderstadt, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofclean.10.null,0,"Filderstadt, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofclean.10.reg,0,"Filderstadt, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofclean.10.clip,-1.42,"Filderstadt, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofclean.10.clip.lo,-3.94,"Filderstadt, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofclean.10.clip.hi,-0.07,"Filderstadt, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+design.attack.share.mid,20,"middle share of compromised sensors, percent",paper S1
+abl.de.spoofclean.20.band,-1.61,"Filderstadt, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofclean.20.band.lo,-4.46,"Filderstadt, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofclean.20.band.hi,-0.09,"Filderstadt, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofclean.20.null,0,"Filderstadt, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofclean.20.reg,0,"Filderstadt, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofclean.20.clip,-1.61,"Filderstadt, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofclean.20.clip.lo,-4.46,"Filderstadt, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofclean.20.clip.hi,-0.09,"Filderstadt, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+design.attack.share.30,30,"fourth share of compromised sensors, percent",S1
+abl.de.spoofclean.30.band,-1.64,"Filderstadt, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofclean.30.band.lo,-4.49,"Filderstadt, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofclean.30.band.hi,-0.11,"Filderstadt, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofclean.30.null,0,"Filderstadt, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofclean.30.reg,0,"Filderstadt, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofclean.30.clip,-1.64,"Filderstadt, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofclean.30.clip.lo,-4.49,"Filderstadt, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofclean.30.clip.hi,-0.11,"Filderstadt, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+design.attack.share.hi,40,"largest share of compromised sensors, percent",paper S1
+abl.de.spoofclean.40.band,-0.64,"Filderstadt, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofclean.40.band.lo,-1.58,"Filderstadt, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofclean.40.band.hi,-0.11,"Filderstadt, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofclean.40.null,0,"Filderstadt, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofclean.40.reg,0,"Filderstadt, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofclean.40.clip,-0.64,"Filderstadt, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofclean.40.clip.lo,-1.58,"Filderstadt, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofclean.40.clip.hi,-0.11,"Filderstadt, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofpoll.5.band,-1.42,"Filderstadt, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofpoll.5.band.lo,-3.94,"Filderstadt, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofpoll.5.band.hi,-0.06,"Filderstadt, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofpoll.5.null,0,"Filderstadt, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofpoll.5.reg,0,"Filderstadt, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofpoll.5.clip,-1.42,"Filderstadt, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofpoll.5.clip.lo,-3.94,"Filderstadt, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofpoll.5.clip.hi,-0.06,"Filderstadt, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofpoll.10.band,-1.42,"Filderstadt, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofpoll.10.band.lo,-3.94,"Filderstadt, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofpoll.10.band.hi,-0.07,"Filderstadt, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofpoll.10.null,0,"Filderstadt, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofpoll.10.reg,0,"Filderstadt, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofpoll.10.clip,-1.42,"Filderstadt, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofpoll.10.clip.lo,-3.94,"Filderstadt, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofpoll.10.clip.hi,-0.07,"Filderstadt, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofpoll.20.band,-1.61,"Filderstadt, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofpoll.20.band.lo,-4.46,"Filderstadt, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofpoll.20.band.hi,-0.09,"Filderstadt, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofpoll.20.null,0,"Filderstadt, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofpoll.20.reg,0,"Filderstadt, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofpoll.20.clip,-1.61,"Filderstadt, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofpoll.20.clip.lo,-4.46,"Filderstadt, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofpoll.20.clip.hi,-0.09,"Filderstadt, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofpoll.30.band,-1.64,"Filderstadt, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofpoll.30.band.lo,-4.49,"Filderstadt, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofpoll.30.band.hi,-0.11,"Filderstadt, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofpoll.30.null,0,"Filderstadt, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofpoll.30.reg,0,"Filderstadt, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofpoll.30.clip,-1.64,"Filderstadt, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofpoll.30.clip.lo,-4.49,"Filderstadt, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofpoll.30.clip.hi,-0.11,"Filderstadt, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofpoll.40.band,-0.64,"Filderstadt, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofpoll.40.band.lo,-1.58,"Filderstadt, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofpoll.40.band.hi,-0.11,"Filderstadt, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spoofpoll.40.null,0,"Filderstadt, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofpoll.40.reg,0,"Filderstadt, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spoofpoll.40.clip,-0.64,"Filderstadt, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spoofpoll.40.clip.lo,-1.58,"Filderstadt, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spoofpoll.40.clip.hi,-0.11,"Filderstadt, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+design.attack.sybil.copies,20,Sybil copies of the larger cloning attack,S1
+abl.de.sybil20.5.band,-1.47,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.5.band.lo,-3.99,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.5.band.hi,-0.12,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.5.null,-0.70,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.5.null.lo,-0.85,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.5.null.hi,-0.58,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.5.reg,0,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.sybil20.5.clip,-1.61,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.5.clip.lo,-4.41,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.5.clip.hi,-0.12,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.10.band,-1.47,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.10.band.lo,-4.00,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.10.band.hi,-0.13,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.10.null,-0.79,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.10.null.lo,-0.95,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.10.null.hi,-0.66,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.10.reg,0,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.sybil20.10.clip,-1.62,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.10.clip.lo,-4.42,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.10.clip.hi,-0.13,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.20.band,-1.53,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.20.band.lo,-4.06,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.20.band.hi,-0.17,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.20.null,-1.20,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.20.null.lo,-1.53,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.20.null.hi,-0.91,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.20.reg,0,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.sybil20.20.clip,-1.67,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.20.clip.lo,-4.49,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.20.clip.hi,-0.17,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.30.band,-1.56,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.30.band.lo,-4.10,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.30.band.hi,-0.21,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.30.null,-1.81,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.30.null.lo,-2.18,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.30.null.hi,-1.49,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.30.reg,0,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.sybil20.30.clip,-1.86,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.30.clip.lo,-4.96,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.30.clip.hi,-0.21,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.40.band,-1.58,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.40.band.lo,-4.10,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.40.band.hi,-0.24,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.40.null,-1.94,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.40.null.lo,-2.23,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.40.null.hi,-1.70,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil20.40.reg,0,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.sybil20.40.clip,-2.03,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil20.40.clip.lo,-5.42,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil20.40.clip.hi,-0.25,"Filderstadt, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+design.attack.sybil.copies.small,5,Sybil copies of the smaller cloning attack,S1
+abl.de.sybil5.5.band,-1.45,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.5.band.lo,-3.94,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.5.band.hi,-0.12,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.5.null,-0.42,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.5.null.lo,-0.50,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.5.null.hi,-0.35,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.5.reg,0,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.sybil5.5.clip,-1.61,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.5.clip.lo,-4.41,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.5.clip.hi,-0.12,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.10.band,-1.46,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.10.band.lo,-3.95,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.10.band.hi,-0.13,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.10.null,-0.46,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.10.null.lo,-0.55,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.10.null.hi,-0.39,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.10.reg,0,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.sybil5.10.clip,-1.62,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.10.clip.lo,-4.42,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.10.clip.hi,-0.13,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.20.band,-1.51,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.20.band.lo,-4.02,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.20.band.hi,-0.17,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.20.null,-0.70,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.20.null.lo,-0.87,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.20.null.hi,-0.53,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.20.reg,0,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.sybil5.20.clip,-1.67,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.20.clip.lo,-4.49,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.20.clip.hi,-0.17,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.30.band,-1.53,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.30.band.lo,-4.01,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.30.band.hi,-0.21,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.30.null,-1.10,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.30.null.lo,-1.30,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.30.null.hi,-0.90,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.30.reg,0,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.sybil5.30.clip,-1.86,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.30.clip.lo,-4.96,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.30.clip.hi,-0.21,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.40.band,-1.55,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.40.band.lo,-4.02,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.40.band.hi,-0.24,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.40.null,-1.23,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.40.null.lo,-1.40,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.40.null.hi,-1.06,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.sybil5.40.reg,0,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.sybil5.40.clip,-2.03,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.sybil5.40.clip.lo,-5.42,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.sybil5.40.clip.hi,-0.25,"Filderstadt, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+design.attack.bias,1.5,bias attack: factor on each reading,paper S1
+abl.de.bias.5.band,-1.44,"Filderstadt, bias +50 %, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.bias.5.band.lo,-3.92,"Filderstadt, bias +50 %, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.bias.5.band.hi,-0.12,"Filderstadt, bias +50 %, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.bias.5.null,0,"Filderstadt, bias +50 %, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.bias.5.reg,0,"Filderstadt, bias +50 %, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.bias.5.clip,-1.61,"Filderstadt, bias +50 %, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.bias.5.clip.lo,-4.41,"Filderstadt, bias +50 %, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.bias.5.clip.hi,-0.12,"Filderstadt, bias +50 %, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.bias.10.band,-1.45,"Filderstadt, bias +50 %, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.bias.10.band.lo,-3.93,"Filderstadt, bias +50 %, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.bias.10.band.hi,-0.13,"Filderstadt, bias +50 %, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.bias.10.null,0,"Filderstadt, bias +50 %, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.bias.10.reg,0,"Filderstadt, bias +50 %, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.bias.10.clip,-1.62,"Filderstadt, bias +50 %, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.bias.10.clip.lo,-4.42,"Filderstadt, bias +50 %, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.bias.10.clip.hi,-0.13,"Filderstadt, bias +50 %, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.bias.20.band,-1.50,"Filderstadt, bias +50 %, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.bias.20.band.lo,-4.00,"Filderstadt, bias +50 %, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.bias.20.band.hi,-0.17,"Filderstadt, bias +50 %, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.bias.20.null,0,"Filderstadt, bias +50 %, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.bias.20.reg,0,"Filderstadt, bias +50 %, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.bias.20.clip,-1.67,"Filderstadt, bias +50 %, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.bias.20.clip.lo,-4.49,"Filderstadt, bias +50 %, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.bias.20.clip.hi,-0.17,"Filderstadt, bias +50 %, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.bias.30.band,-1.52,"Filderstadt, bias +50 %, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.bias.30.band.lo,-3.98,"Filderstadt, bias +50 %, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.bias.30.band.hi,-0.21,"Filderstadt, bias +50 %, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.bias.30.null,0,"Filderstadt, bias +50 %, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.bias.30.reg,0,"Filderstadt, bias +50 %, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.bias.30.clip,-1.86,"Filderstadt, bias +50 %, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.bias.30.clip.lo,-4.96,"Filderstadt, bias +50 %, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.bias.30.clip.hi,-0.21,"Filderstadt, bias +50 %, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.bias.40.band,-1.52,"Filderstadt, bias +50 %, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.bias.40.band.lo,-3.94,"Filderstadt, bias +50 %, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.bias.40.band.hi,-0.23,"Filderstadt, bias +50 %, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.bias.40.null,0,"Filderstadt, bias +50 %, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.bias.40.reg,0,"Filderstadt, bias +50 %, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.bias.40.clip,-2.03,"Filderstadt, bias +50 %, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.bias.40.clip.lo,-5.42,"Filderstadt, bias +50 %, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.bias.40.clip.hi,-0.25,"Filderstadt, bias +50 %, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+design.attack.const,150,"constant injection attack: posted value, ug/m3",paper S1
+abl.de.const.5.band,-10.77,"Filderstadt, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.const.5.band.lo,-13.21,"Filderstadt, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.const.5.band.hi,-9.05,"Filderstadt, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.const.5.null,0,"Filderstadt, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.const.5.reg,0,"Filderstadt, constant 150 ug/m3, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.const.5.clip,-10.77,"Filderstadt, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.const.5.clip.lo,-13.21,"Filderstadt, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.const.5.clip.hi,-9.05,"Filderstadt, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.const.10.band,-11.80,"Filderstadt, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.const.10.band.lo,-14.23,"Filderstadt, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.const.10.band.hi,-10.12,"Filderstadt, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.const.10.null,0,"Filderstadt, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.const.10.reg,0,"Filderstadt, constant 150 ug/m3, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.const.10.clip,-11.80,"Filderstadt, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.const.10.clip.lo,-14.23,"Filderstadt, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.const.10.clip.hi,-10.12,"Filderstadt, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.const.20.band,-21.86,"Filderstadt, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.const.20.band.lo,-24.32,"Filderstadt, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.const.20.band.hi,-19.96,"Filderstadt, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.const.20.null,0,"Filderstadt, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.const.20.reg,0,"Filderstadt, constant 150 ug/m3, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.const.20.clip,-21.86,"Filderstadt, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.const.20.clip.lo,-24.32,"Filderstadt, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.const.20.clip.hi,-19.96,"Filderstadt, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.const.30.band,-36.98,"Filderstadt, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.const.30.band.lo,-38.94,"Filderstadt, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.const.30.band.hi,-35.29,"Filderstadt, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.const.30.null,0,"Filderstadt, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.const.30.reg,0,"Filderstadt, constant 150 ug/m3, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.const.30.clip,-36.98,"Filderstadt, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.const.30.clip.lo,-38.94,"Filderstadt, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.const.30.clip.hi,-35.29,"Filderstadt, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.const.40.band,-50.50,"Filderstadt, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.const.40.band.lo,-52.16,"Filderstadt, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.const.40.band.hi,-48.47,"Filderstadt, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.const.40.null,0,"Filderstadt, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.const.40.reg,0,"Filderstadt, constant 150 ug/m3, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.const.40.clip,-50.50,"Filderstadt, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.const.40.clip.lo,-52.16,"Filderstadt, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.const.40.clip.hi,-48.47,"Filderstadt, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+design.attack.spike.factor,5,spike attack: factor on a hit reading,paper S1
+abl.de.spike.5.band,-1.51,"Filderstadt, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spike.5.band.lo,-4.07,"Filderstadt, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spike.5.band.hi,-0.14,"Filderstadt, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spike.5.null,0,"Filderstadt, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spike.5.reg,0,"Filderstadt, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spike.5.clip,-1.61,"Filderstadt, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spike.5.clip.lo,-4.34,"Filderstadt, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spike.5.clip.hi,-0.14,"Filderstadt, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spike.10.band,-1.52,"Filderstadt, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spike.10.band.lo,-4.08,"Filderstadt, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spike.10.band.hi,-0.15,"Filderstadt, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spike.10.null,0,"Filderstadt, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spike.10.reg,0,"Filderstadt, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spike.10.clip,-1.62,"Filderstadt, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spike.10.clip.lo,-4.35,"Filderstadt, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spike.10.clip.hi,-0.15,"Filderstadt, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spike.20.band,-1.61,"Filderstadt, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spike.20.band.lo,-4.17,"Filderstadt, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spike.20.band.hi,-0.22,"Filderstadt, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spike.20.null,0,"Filderstadt, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spike.20.reg,0,"Filderstadt, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spike.20.clip,-1.71,"Filderstadt, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spike.20.clip.lo,-4.45,"Filderstadt, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spike.20.clip.hi,-0.22,"Filderstadt, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spike.30.band,-1.72,"Filderstadt, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spike.30.band.lo,-4.29,"Filderstadt, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spike.30.band.hi,-0.29,"Filderstadt, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spike.30.null,0,"Filderstadt, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spike.30.reg,0,"Filderstadt, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spike.30.clip,-1.94,"Filderstadt, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spike.30.clip.lo,-4.93,"Filderstadt, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spike.30.clip.hi,-0.30,"Filderstadt, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spike.40.band,-1.86,"Filderstadt, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.spike.40.band.lo,-4.47,"Filderstadt, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spike.40.band.hi,-0.41,"Filderstadt, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.spike.40.null,0,"Filderstadt, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spike.40.reg,0,"Filderstadt, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.spike.40.clip,-2.17,"Filderstadt, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.spike.40.clip.lo,-5.36,"Filderstadt, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.spike.40.clip.hi,-0.42,"Filderstadt, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.drift.5.band,-1.51,"Filderstadt, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.drift.5.band.lo,-4.05,"Filderstadt, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.drift.5.band.hi,-0.17,"Filderstadt, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.drift.5.null,0,"Filderstadt, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.drift.5.reg,0,"Filderstadt, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.drift.5.clip,-1.82,"Filderstadt, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.drift.5.clip.lo,-4.91,"Filderstadt, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.drift.5.clip.hi,-0.17,"Filderstadt, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.drift.10.band,-1.52,"Filderstadt, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.drift.10.band.lo,-4.06,"Filderstadt, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.drift.10.band.hi,-0.18,"Filderstadt, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.drift.10.null,0,"Filderstadt, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.drift.10.reg,0,"Filderstadt, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.drift.10.clip,-1.83,"Filderstadt, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.drift.10.clip.lo,-4.92,"Filderstadt, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.drift.10.clip.hi,-0.18,"Filderstadt, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.drift.20.band,-1.59,"Filderstadt, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.drift.20.band.lo,-4.14,"Filderstadt, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.drift.20.band.hi,-0.22,"Filderstadt, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.drift.20.null,0,"Filderstadt, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.drift.20.reg,0,"Filderstadt, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.drift.20.clip,-1.90,"Filderstadt, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.drift.20.clip.lo,-5.00,"Filderstadt, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.drift.20.clip.hi,-0.23,"Filderstadt, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.drift.30.band,-1.68,"Filderstadt, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.drift.30.band.lo,-4.22,"Filderstadt, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.drift.30.band.hi,-0.29,"Filderstadt, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.drift.30.null,0,"Filderstadt, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.drift.30.reg,0,"Filderstadt, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.drift.30.clip,-2.29,"Filderstadt, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.drift.30.clip.lo,-5.96,"Filderstadt, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.drift.30.clip.hi,-0.30,"Filderstadt, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.drift.40.band,-1.73,"Filderstadt, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.drift.40.band.lo,-4.25,"Filderstadt, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.drift.40.band.hi,-0.33,"Filderstadt, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.drift.40.null,0,"Filderstadt, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.drift.40.reg,0,"Filderstadt, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.drift.40.clip,-2.64,"Filderstadt, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.drift.40.clip.lo,-6.86,"Filderstadt, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.drift.40.clip.hi,-0.36,"Filderstadt, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replaydev.5.band,-1.41,"Filderstadt, replay by a compromised device, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.replaydev.5.band.lo,-3.40,"Filderstadt, replay by a compromised device, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replaydev.5.band.hi,-0.13,"Filderstadt, replay by a compromised device, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replaydev.5.null,0,"Filderstadt, replay by a compromised device, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replaydev.5.reg,0,"Filderstadt, replay by a compromised device, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replaydev.5.clip,-1.41,"Filderstadt, replay by a compromised device, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.replaydev.5.clip.lo,-3.40,"Filderstadt, replay by a compromised device, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replaydev.5.clip.hi,-0.13,"Filderstadt, replay by a compromised device, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replaydev.10.band,-1.40,"Filderstadt, replay by a compromised device, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.replaydev.10.band.lo,-3.39,"Filderstadt, replay by a compromised device, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replaydev.10.band.hi,-0.12,"Filderstadt, replay by a compromised device, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replaydev.10.null,0,"Filderstadt, replay by a compromised device, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replaydev.10.reg,0,"Filderstadt, replay by a compromised device, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replaydev.10.clip,-1.40,"Filderstadt, replay by a compromised device, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.replaydev.10.clip.lo,-3.39,"Filderstadt, replay by a compromised device, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replaydev.10.clip.hi,-0.12,"Filderstadt, replay by a compromised device, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replaydev.20.band,-1.40,"Filderstadt, replay by a compromised device, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.replaydev.20.band.lo,-3.37,"Filderstadt, replay by a compromised device, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replaydev.20.band.hi,-0.13,"Filderstadt, replay by a compromised device, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replaydev.20.null,0,"Filderstadt, replay by a compromised device, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replaydev.20.reg,0,"Filderstadt, replay by a compromised device, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replaydev.20.clip,-1.40,"Filderstadt, replay by a compromised device, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.replaydev.20.clip.lo,-3.37,"Filderstadt, replay by a compromised device, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replaydev.20.clip.hi,-0.13,"Filderstadt, replay by a compromised device, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replaydev.30.band,-1.40,"Filderstadt, replay by a compromised device, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.replaydev.30.band.lo,-3.00,"Filderstadt, replay by a compromised device, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replaydev.30.band.hi,-0.12,"Filderstadt, replay by a compromised device, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replaydev.30.null,0,"Filderstadt, replay by a compromised device, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replaydev.30.reg,0,"Filderstadt, replay by a compromised device, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replaydev.30.clip,-1.40,"Filderstadt, replay by a compromised device, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.replaydev.30.clip.lo,-3.00,"Filderstadt, replay by a compromised device, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replaydev.30.clip.hi,-0.12,"Filderstadt, replay by a compromised device, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replaydev.40.band,-1.39,"Filderstadt, replay by a compromised device, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.replaydev.40.band.lo,-2.96,"Filderstadt, replay by a compromised device, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replaydev.40.band.hi,-0.11,"Filderstadt, replay by a compromised device, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replaydev.40.null,0,"Filderstadt, replay by a compromised device, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replaydev.40.reg,0,"Filderstadt, replay by a compromised device, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replaydev.40.clip,-1.39,"Filderstadt, replay by a compromised device, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.replaydev.40.clip.lo,-2.96,"Filderstadt, replay by a compromised device, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replaydev.40.clip.hi,-0.11,"Filderstadt, replay by a compromised device, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replayrec.5.band,-1.42,"Filderstadt, replay of recorded messages, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.replayrec.5.band.lo,-3.94,"Filderstadt, replay of recorded messages, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replayrec.5.band.hi,-0.06,"Filderstadt, replay of recorded messages, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replayrec.5.null,0,"Filderstadt, replay of recorded messages, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replayrec.5.reg,0,"Filderstadt, replay of recorded messages, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replayrec.5.clip,-1.42,"Filderstadt, replay of recorded messages, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.replayrec.5.clip.lo,-3.94,"Filderstadt, replay of recorded messages, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replayrec.5.clip.hi,-0.06,"Filderstadt, replay of recorded messages, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replayrec.10.band,-1.42,"Filderstadt, replay of recorded messages, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.replayrec.10.band.lo,-3.94,"Filderstadt, replay of recorded messages, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replayrec.10.band.hi,-0.07,"Filderstadt, replay of recorded messages, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replayrec.10.null,0,"Filderstadt, replay of recorded messages, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replayrec.10.reg,0,"Filderstadt, replay of recorded messages, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replayrec.10.clip,-1.42,"Filderstadt, replay of recorded messages, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.replayrec.10.clip.lo,-3.94,"Filderstadt, replay of recorded messages, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replayrec.10.clip.hi,-0.07,"Filderstadt, replay of recorded messages, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replayrec.20.band,-1.61,"Filderstadt, replay of recorded messages, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.replayrec.20.band.lo,-4.46,"Filderstadt, replay of recorded messages, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replayrec.20.band.hi,-0.09,"Filderstadt, replay of recorded messages, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replayrec.20.null,0,"Filderstadt, replay of recorded messages, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replayrec.20.reg,0,"Filderstadt, replay of recorded messages, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replayrec.20.clip,-1.61,"Filderstadt, replay of recorded messages, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.replayrec.20.clip.lo,-4.46,"Filderstadt, replay of recorded messages, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replayrec.20.clip.hi,-0.09,"Filderstadt, replay of recorded messages, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replayrec.30.band,-1.64,"Filderstadt, replay of recorded messages, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.replayrec.30.band.lo,-4.49,"Filderstadt, replay of recorded messages, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replayrec.30.band.hi,-0.11,"Filderstadt, replay of recorded messages, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replayrec.30.null,0,"Filderstadt, replay of recorded messages, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replayrec.30.reg,0,"Filderstadt, replay of recorded messages, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replayrec.30.clip,-1.64,"Filderstadt, replay of recorded messages, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.replayrec.30.clip.lo,-4.49,"Filderstadt, replay of recorded messages, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replayrec.30.clip.hi,-0.11,"Filderstadt, replay of recorded messages, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replayrec.40.band,-0.64,"Filderstadt, replay of recorded messages, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.replayrec.40.band.lo,-1.58,"Filderstadt, replay of recorded messages, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replayrec.40.band.hi,-0.11,"Filderstadt, replay of recorded messages, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.replayrec.40.null,0,"Filderstadt, replay of recorded messages, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replayrec.40.reg,0,"Filderstadt, replay of recorded messages, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.replayrec.40.clip,-0.64,"Filderstadt, replay of recorded messages, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.replayrec.40.clip.lo,-1.58,"Filderstadt, replay of recorded messages, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.replayrec.40.clip.hi,-0.11,"Filderstadt, replay of recorded messages, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.none.0.band,-1.40,"Filderstadt, no attack, share 0.0: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.de.none.0.band.lo,-3.91,"Filderstadt, no attack, share 0.0: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.none.0.band.hi,-0.05,"Filderstadt, no attack, share 0.0: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.de.none.0.null,0,"Filderstadt, no attack, share 0.0: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.none.0.reg,0,"Filderstadt, no attack, share 0.0: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.de.none.0.clip,-1.40,"Filderstadt, no attack, share 0.0: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.de.none.0.clip.lo,-3.91,"Filderstadt, no attack, share 0.0: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.de.none.0.clip.hi,-0.05,"Filderstadt, no attack, share 0.0: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofclean.5.band,-0.12,"Hilversum, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofclean.5.band.lo,-0.31,"Hilversum, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofclean.5.band.hi,0.00,"Hilversum, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofclean.5.null,0,"Hilversum, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofclean.5.reg,0,"Hilversum, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofclean.5.clip,-0.12,"Hilversum, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofclean.5.clip.lo,-0.31,"Hilversum, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofclean.5.clip.hi,0.00,"Hilversum, location spoofing into a clean cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofclean.10.band,-0.12,"Hilversum, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofclean.10.band.lo,-0.31,"Hilversum, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofclean.10.band.hi,0.00,"Hilversum, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofclean.10.null,0,"Hilversum, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofclean.10.reg,0,"Hilversum, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofclean.10.clip,-0.12,"Hilversum, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofclean.10.clip.lo,-0.31,"Hilversum, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofclean.10.clip.hi,0.00,"Hilversum, location spoofing into a clean cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofclean.20.band,-0.09,"Hilversum, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofclean.20.band.lo,-0.22,"Hilversum, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofclean.20.band.hi,0.00,"Hilversum, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofclean.20.null,0,"Hilversum, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofclean.20.reg,0,"Hilversum, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofclean.20.clip,-0.09,"Hilversum, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofclean.20.clip.lo,-0.22,"Hilversum, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofclean.20.clip.hi,0.00,"Hilversum, location spoofing into a clean cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofclean.30.band,-0.05,"Hilversum, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofclean.30.band.lo,-0.13,"Hilversum, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofclean.30.band.hi,0.00,"Hilversum, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofclean.30.null,0,"Hilversum, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofclean.30.reg,0,"Hilversum, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofclean.30.clip,-0.05,"Hilversum, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofclean.30.clip.lo,-0.13,"Hilversum, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofclean.30.clip.hi,0.00,"Hilversum, location spoofing into a clean cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofclean.40.band,-0.05,"Hilversum, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofclean.40.band.lo,-0.13,"Hilversum, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofclean.40.band.hi,0.00,"Hilversum, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofclean.40.null,0,"Hilversum, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofclean.40.reg,0,"Hilversum, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofclean.40.clip,-0.05,"Hilversum, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofclean.40.clip.lo,-0.13,"Hilversum, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofclean.40.clip.hi,0.00,"Hilversum, location spoofing into a clean cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofpoll.5.band,-0.12,"Hilversum, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofpoll.5.band.lo,-0.31,"Hilversum, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofpoll.5.band.hi,0.00,"Hilversum, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofpoll.5.null,0,"Hilversum, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofpoll.5.reg,0,"Hilversum, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofpoll.5.clip,-0.12,"Hilversum, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofpoll.5.clip.lo,-0.31,"Hilversum, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofpoll.5.clip.hi,0.00,"Hilversum, location spoofing into a polluted cell, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofpoll.10.band,-0.12,"Hilversum, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofpoll.10.band.lo,-0.31,"Hilversum, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofpoll.10.band.hi,0.00,"Hilversum, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofpoll.10.null,0,"Hilversum, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofpoll.10.reg,0,"Hilversum, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofpoll.10.clip,-0.12,"Hilversum, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofpoll.10.clip.lo,-0.31,"Hilversum, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofpoll.10.clip.hi,0.00,"Hilversum, location spoofing into a polluted cell, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofpoll.20.band,-0.09,"Hilversum, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofpoll.20.band.lo,-0.22,"Hilversum, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofpoll.20.band.hi,0.00,"Hilversum, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofpoll.20.null,0,"Hilversum, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofpoll.20.reg,0,"Hilversum, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofpoll.20.clip,-0.09,"Hilversum, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofpoll.20.clip.lo,-0.22,"Hilversum, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofpoll.20.clip.hi,0.00,"Hilversum, location spoofing into a polluted cell, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofpoll.30.band,-0.05,"Hilversum, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofpoll.30.band.lo,-0.13,"Hilversum, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofpoll.30.band.hi,0.00,"Hilversum, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofpoll.30.null,0,"Hilversum, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofpoll.30.reg,0,"Hilversum, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofpoll.30.clip,-0.05,"Hilversum, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofpoll.30.clip.lo,-0.13,"Hilversum, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofpoll.30.clip.hi,0.00,"Hilversum, location spoofing into a polluted cell, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofpoll.40.band,-0.05,"Hilversum, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofpoll.40.band.lo,-0.13,"Hilversum, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofpoll.40.band.hi,0.00,"Hilversum, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spoofpoll.40.null,0,"Hilversum, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofpoll.40.reg,0,"Hilversum, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spoofpoll.40.clip,-0.05,"Hilversum, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spoofpoll.40.clip.lo,-0.13,"Hilversum, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spoofpoll.40.clip.hi,0.00,"Hilversum, location spoofing into a polluted cell, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.5.band,-0.17,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.5.band.lo,-0.44,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.5.band.hi,0.00,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.5.null,-0.09,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.5.null.lo,-0.16,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.5.null.hi,-0.03,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.5.reg,0,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.sybil20.5.clip,-0.17,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.5.clip.lo,-0.44,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.5.clip.hi,0.00,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.10.band,-0.17,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.10.band.lo,-0.44,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.10.band.hi,0.00,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.10.null,-0.09,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.10.null.lo,-0.16,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.10.null.hi,-0.03,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.10.reg,0,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.sybil20.10.clip,-0.17,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.10.clip.lo,-0.44,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.10.clip.hi,0.00,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.20.band,-0.21,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.20.band.lo,-0.55,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.20.band.hi,0.00,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.20.null,-0.55,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.20.null.lo,-0.86,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.20.null.hi,-0.28,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.20.reg,0,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.sybil20.20.clip,-0.21,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.20.clip.lo,-0.55,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.20.clip.hi,0.00,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.30.band,-0.23,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.30.band.lo,-0.57,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.30.band.hi,0.00,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.30.null,-0.65,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.30.null.lo,-0.97,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.30.null.hi,-0.37,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.30.reg,0,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.sybil20.30.clip,-0.23,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.30.clip.lo,-0.57,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.30.clip.hi,0.00,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.40.band,-0.23,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.40.band.lo,-0.57,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.40.band.hi,-0.01,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.40.null,-0.35,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.40.null.lo,-0.54,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.40.null.hi,-0.18,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil20.40.reg,0,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.sybil20.40.clip,-0.23,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil20.40.clip.lo,-0.57,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil20.40.clip.hi,-0.01,"Hilversum, Sybil, 20 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.5.band,-0.17,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.5.band.lo,-0.44,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.5.band.hi,0.00,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.5.null,-0.04,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.5.null.lo,-0.08,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.5.null.hi,-0.01,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.5.reg,0,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.sybil5.5.clip,-0.17,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.5.clip.lo,-0.44,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.5.clip.hi,0.00,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.10.band,-0.17,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.10.band.lo,-0.44,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.10.band.hi,0.00,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.10.null,-0.04,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.10.null.lo,-0.08,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.10.null.hi,-0.01,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.10.reg,0,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.sybil5.10.clip,-0.17,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.10.clip.lo,-0.44,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.10.clip.hi,0.00,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.20.band,-0.21,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.20.band.lo,-0.55,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.20.band.hi,0.00,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.20.null,-0.32,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.20.null.lo,-0.51,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.20.null.hi,-0.15,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.20.reg,0,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.sybil5.20.clip,-0.21,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.20.clip.lo,-0.55,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.20.clip.hi,0.00,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.30.band,-0.23,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.30.band.lo,-0.57,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.30.band.hi,0.00,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.30.null,-0.43,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.30.null.lo,-0.64,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.30.null.hi,-0.23,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.30.reg,0,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.sybil5.30.clip,-0.23,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.30.clip.lo,-0.57,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.30.clip.hi,0.00,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.40.band,-0.23,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.40.band.lo,-0.57,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.40.band.hi,-0.01,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.40.null,-0.23,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.40.null.lo,-0.35,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.40.null.hi,-0.12,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.sybil5.40.reg,0,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.sybil5.40.clip,-0.23,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.sybil5.40.clip.lo,-0.57,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.sybil5.40.clip.hi,-0.01,"Hilversum, Sybil, 5 copies of a +50 % stream, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.bias.5.band,-0.17,"Hilversum, bias +50 %, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.bias.5.band.lo,-0.44,"Hilversum, bias +50 %, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.bias.5.band.hi,0.00,"Hilversum, bias +50 %, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.bias.5.null,0,"Hilversum, bias +50 %, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.bias.5.reg,0,"Hilversum, bias +50 %, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.bias.5.clip,-0.17,"Hilversum, bias +50 %, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.bias.5.clip.lo,-0.44,"Hilversum, bias +50 %, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.bias.5.clip.hi,0.00,"Hilversum, bias +50 %, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.bias.10.band,-0.17,"Hilversum, bias +50 %, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.bias.10.band.lo,-0.44,"Hilversum, bias +50 %, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.bias.10.band.hi,0.00,"Hilversum, bias +50 %, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.bias.10.null,0,"Hilversum, bias +50 %, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.bias.10.reg,0,"Hilversum, bias +50 %, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.bias.10.clip,-0.17,"Hilversum, bias +50 %, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.bias.10.clip.lo,-0.44,"Hilversum, bias +50 %, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.bias.10.clip.hi,0.00,"Hilversum, bias +50 %, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.bias.20.band,-0.21,"Hilversum, bias +50 %, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.bias.20.band.lo,-0.55,"Hilversum, bias +50 %, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.bias.20.band.hi,0.00,"Hilversum, bias +50 %, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.bias.20.null,0,"Hilversum, bias +50 %, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.bias.20.reg,0,"Hilversum, bias +50 %, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.bias.20.clip,-0.21,"Hilversum, bias +50 %, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.bias.20.clip.lo,-0.55,"Hilversum, bias +50 %, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.bias.20.clip.hi,0.00,"Hilversum, bias +50 %, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.bias.30.band,-0.23,"Hilversum, bias +50 %, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.bias.30.band.lo,-0.57,"Hilversum, bias +50 %, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.bias.30.band.hi,0.00,"Hilversum, bias +50 %, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.bias.30.null,0,"Hilversum, bias +50 %, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.bias.30.reg,0,"Hilversum, bias +50 %, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.bias.30.clip,-0.23,"Hilversum, bias +50 %, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.bias.30.clip.lo,-0.57,"Hilversum, bias +50 %, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.bias.30.clip.hi,0.00,"Hilversum, bias +50 %, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.bias.40.band,-0.23,"Hilversum, bias +50 %, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.bias.40.band.lo,-0.57,"Hilversum, bias +50 %, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.bias.40.band.hi,-0.01,"Hilversum, bias +50 %, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.bias.40.null,0,"Hilversum, bias +50 %, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.bias.40.reg,0,"Hilversum, bias +50 %, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.bias.40.clip,-0.23,"Hilversum, bias +50 %, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.bias.40.clip.lo,-0.57,"Hilversum, bias +50 %, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.bias.40.clip.hi,-0.01,"Hilversum, bias +50 %, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.const.5.band,-1.32,"Hilversum, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.const.5.band.lo,-1.79,"Hilversum, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.const.5.band.hi,-0.81,"Hilversum, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.const.5.null,0,"Hilversum, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.const.5.reg,0,"Hilversum, constant 150 ug/m3, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.const.5.clip,-1.32,"Hilversum, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.const.5.clip.lo,-1.79,"Hilversum, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.const.5.clip.hi,-0.81,"Hilversum, constant 150 ug/m3, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.const.10.band,-1.32,"Hilversum, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.const.10.band.lo,-1.79,"Hilversum, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.const.10.band.hi,-0.81,"Hilversum, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.const.10.null,0,"Hilversum, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.const.10.reg,0,"Hilversum, constant 150 ug/m3, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.const.10.clip,-1.32,"Hilversum, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.const.10.clip.lo,-1.79,"Hilversum, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.const.10.clip.hi,-0.81,"Hilversum, constant 150 ug/m3, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.const.20.band,-12.11,"Hilversum, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.const.20.band.lo,-13.11,"Hilversum, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.const.20.band.hi,-10.97,"Hilversum, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.const.20.null,0,"Hilversum, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.const.20.reg,0,"Hilversum, constant 150 ug/m3, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.const.20.clip,-12.11,"Hilversum, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.const.20.clip.lo,-13.11,"Hilversum, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.const.20.clip.hi,-10.97,"Hilversum, constant 150 ug/m3, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.const.30.band,-27.77,"Hilversum, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.const.30.band.lo,-28.77,"Hilversum, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.const.30.band.hi,-26.82,"Hilversum, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.const.30.null,0,"Hilversum, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.const.30.reg,0,"Hilversum, constant 150 ug/m3, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.const.30.clip,-27.77,"Hilversum, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.const.30.clip.lo,-28.77,"Hilversum, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.const.30.clip.hi,-26.82,"Hilversum, constant 150 ug/m3, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.const.40.band,-42.93,"Hilversum, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.const.40.band.lo,-44.43,"Hilversum, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.const.40.band.hi,-41.48,"Hilversum, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.const.40.null,0,"Hilversum, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.const.40.reg,0,"Hilversum, constant 150 ug/m3, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.const.40.clip,-42.93,"Hilversum, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.const.40.clip.lo,-44.43,"Hilversum, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.const.40.clip.hi,-41.48,"Hilversum, constant 150 ug/m3, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spike.5.band,-0.17,"Hilversum, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spike.5.band.lo,-0.44,"Hilversum, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spike.5.band.hi,0.00,"Hilversum, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spike.5.null,0,"Hilversum, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spike.5.reg,0,"Hilversum, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spike.5.clip,-0.17,"Hilversum, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spike.5.clip.lo,-0.44,"Hilversum, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spike.5.clip.hi,0.00,"Hilversum, spikes x5 with probability 0.1, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spike.10.band,-0.17,"Hilversum, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spike.10.band.lo,-0.44,"Hilversum, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spike.10.band.hi,0.00,"Hilversum, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spike.10.null,0,"Hilversum, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spike.10.reg,0,"Hilversum, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spike.10.clip,-0.17,"Hilversum, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spike.10.clip.lo,-0.44,"Hilversum, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spike.10.clip.hi,0.00,"Hilversum, spikes x5 with probability 0.1, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spike.20.band,-0.24,"Hilversum, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spike.20.band.lo,-0.55,"Hilversum, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spike.20.band.hi,-0.02,"Hilversum, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spike.20.null,0,"Hilversum, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spike.20.reg,0,"Hilversum, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spike.20.clip,-0.24,"Hilversum, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spike.20.clip.lo,-0.56,"Hilversum, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spike.20.clip.hi,-0.02,"Hilversum, spikes x5 with probability 0.1, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spike.30.band,-0.35,"Hilversum, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spike.30.band.lo,-0.68,"Hilversum, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spike.30.band.hi,-0.10,"Hilversum, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spike.30.null,0,"Hilversum, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spike.30.reg,0,"Hilversum, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spike.30.clip,-0.35,"Hilversum, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spike.30.clip.lo,-0.69,"Hilversum, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spike.30.clip.hi,-0.10,"Hilversum, spikes x5 with probability 0.1, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spike.40.band,-0.50,"Hilversum, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spike.40.band.lo,-0.85,"Hilversum, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spike.40.band.hi,-0.23,"Hilversum, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.spike.40.null,0,"Hilversum, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spike.40.reg,0,"Hilversum, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.spike.40.clip,-0.51,"Hilversum, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.spike.40.clip.lo,-0.87,"Hilversum, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.spike.40.clip.hi,-0.23,"Hilversum, spikes x5 with probability 0.1, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.drift.5.band,-0.19,"Hilversum, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.drift.5.band.lo,-0.49,"Hilversum, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.drift.5.band.hi,0.00,"Hilversum, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.drift.5.null,0,"Hilversum, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.drift.5.reg,0,"Hilversum, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.drift.5.clip,-0.19,"Hilversum, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.drift.5.clip.lo,-0.49,"Hilversum, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.drift.5.clip.hi,0.00,"Hilversum, drift up to x2 over 30 days, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.drift.10.band,-0.19,"Hilversum, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.drift.10.band.lo,-0.49,"Hilversum, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.drift.10.band.hi,0.00,"Hilversum, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.drift.10.null,0,"Hilversum, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.drift.10.reg,0,"Hilversum, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.drift.10.clip,-0.19,"Hilversum, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.drift.10.clip.lo,-0.49,"Hilversum, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.drift.10.clip.hi,0.00,"Hilversum, drift up to x2 over 30 days, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.drift.20.band,-0.30,"Hilversum, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.drift.20.band.lo,-0.74,"Hilversum, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.drift.20.band.hi,0.00,"Hilversum, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.drift.20.null,0,"Hilversum, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.drift.20.reg,0,"Hilversum, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.drift.20.clip,-0.30,"Hilversum, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.drift.20.clip.lo,-0.74,"Hilversum, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.drift.20.clip.hi,0.00,"Hilversum, drift up to x2 over 30 days, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.drift.30.band,-0.33,"Hilversum, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.drift.30.band.lo,-0.79,"Hilversum, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.drift.30.band.hi,-0.01,"Hilversum, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.drift.30.null,0,"Hilversum, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.drift.30.reg,0,"Hilversum, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.drift.30.clip,-0.33,"Hilversum, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.drift.30.clip.lo,-0.79,"Hilversum, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.drift.30.clip.hi,-0.01,"Hilversum, drift up to x2 over 30 days, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.drift.40.band,-0.30,"Hilversum, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.drift.40.band.lo,-0.74,"Hilversum, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.drift.40.band.hi,-0.01,"Hilversum, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.drift.40.null,0,"Hilversum, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.drift.40.reg,0,"Hilversum, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.drift.40.clip,-0.30,"Hilversum, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.drift.40.clip.lo,-0.74,"Hilversum, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.drift.40.clip.hi,-0.01,"Hilversum, drift up to x2 over 30 days, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replaydev.5.band,-0.14,"Hilversum, replay by a compromised device, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replaydev.5.band.lo,-0.33,"Hilversum, replay by a compromised device, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replaydev.5.band.hi,0.00,"Hilversum, replay by a compromised device, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replaydev.5.null,0,"Hilversum, replay by a compromised device, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replaydev.5.reg,0,"Hilversum, replay by a compromised device, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replaydev.5.clip,-0.14,"Hilversum, replay by a compromised device, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replaydev.5.clip.lo,-0.33,"Hilversum, replay by a compromised device, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replaydev.5.clip.hi,0.00,"Hilversum, replay by a compromised device, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replaydev.10.band,-0.14,"Hilversum, replay by a compromised device, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replaydev.10.band.lo,-0.33,"Hilversum, replay by a compromised device, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replaydev.10.band.hi,0.00,"Hilversum, replay by a compromised device, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replaydev.10.null,0,"Hilversum, replay by a compromised device, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replaydev.10.reg,0,"Hilversum, replay by a compromised device, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replaydev.10.clip,-0.14,"Hilversum, replay by a compromised device, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replaydev.10.clip.lo,-0.33,"Hilversum, replay by a compromised device, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replaydev.10.clip.hi,0.00,"Hilversum, replay by a compromised device, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replaydev.20.band,-0.15,"Hilversum, replay by a compromised device, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replaydev.20.band.lo,-0.33,"Hilversum, replay by a compromised device, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replaydev.20.band.hi,-0.02,"Hilversum, replay by a compromised device, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replaydev.20.null,0,"Hilversum, replay by a compromised device, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replaydev.20.reg,0,"Hilversum, replay by a compromised device, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replaydev.20.clip,-0.15,"Hilversum, replay by a compromised device, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replaydev.20.clip.lo,-0.33,"Hilversum, replay by a compromised device, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replaydev.20.clip.hi,-0.02,"Hilversum, replay by a compromised device, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replaydev.30.band,-0.17,"Hilversum, replay by a compromised device, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replaydev.30.band.lo,-0.36,"Hilversum, replay by a compromised device, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replaydev.30.band.hi,-0.01,"Hilversum, replay by a compromised device, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replaydev.30.null,0,"Hilversum, replay by a compromised device, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replaydev.30.reg,0,"Hilversum, replay by a compromised device, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replaydev.30.clip,-0.17,"Hilversum, replay by a compromised device, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replaydev.30.clip.lo,-0.36,"Hilversum, replay by a compromised device, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replaydev.30.clip.hi,-0.01,"Hilversum, replay by a compromised device, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replaydev.40.band,-0.16,"Hilversum, replay by a compromised device, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replaydev.40.band.lo,-0.33,"Hilversum, replay by a compromised device, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replaydev.40.band.hi,0.00,"Hilversum, replay by a compromised device, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replaydev.40.null,0,"Hilversum, replay by a compromised device, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replaydev.40.reg,0,"Hilversum, replay by a compromised device, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replaydev.40.clip,-0.16,"Hilversum, replay by a compromised device, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replaydev.40.clip.lo,-0.33,"Hilversum, replay by a compromised device, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replaydev.40.clip.hi,0.00,"Hilversum, replay by a compromised device, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replayrec.5.band,-0.12,"Hilversum, replay of recorded messages, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replayrec.5.band.lo,-0.31,"Hilversum, replay of recorded messages, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replayrec.5.band.hi,0.00,"Hilversum, replay of recorded messages, share 0.05: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replayrec.5.null,0,"Hilversum, replay of recorded messages, share 0.05: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replayrec.5.reg,0,"Hilversum, replay of recorded messages, share 0.05: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replayrec.5.clip,-0.12,"Hilversum, replay of recorded messages, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replayrec.5.clip.lo,-0.31,"Hilversum, replay of recorded messages, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replayrec.5.clip.hi,0.00,"Hilversum, replay of recorded messages, share 0.05: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replayrec.10.band,-0.12,"Hilversum, replay of recorded messages, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replayrec.10.band.lo,-0.31,"Hilversum, replay of recorded messages, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replayrec.10.band.hi,0.00,"Hilversum, replay of recorded messages, share 0.1: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replayrec.10.null,0,"Hilversum, replay of recorded messages, share 0.1: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replayrec.10.reg,0,"Hilversum, replay of recorded messages, share 0.1: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replayrec.10.clip,-0.12,"Hilversum, replay of recorded messages, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replayrec.10.clip.lo,-0.31,"Hilversum, replay of recorded messages, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replayrec.10.clip.hi,0.00,"Hilversum, replay of recorded messages, share 0.1: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replayrec.20.band,-0.09,"Hilversum, replay of recorded messages, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replayrec.20.band.lo,-0.22,"Hilversum, replay of recorded messages, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replayrec.20.band.hi,0.00,"Hilversum, replay of recorded messages, share 0.2: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replayrec.20.null,0,"Hilversum, replay of recorded messages, share 0.2: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replayrec.20.reg,0,"Hilversum, replay of recorded messages, share 0.2: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replayrec.20.clip,-0.09,"Hilversum, replay of recorded messages, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replayrec.20.clip.lo,-0.22,"Hilversum, replay of recorded messages, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replayrec.20.clip.hi,0.00,"Hilversum, replay of recorded messages, share 0.2: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replayrec.30.band,-0.05,"Hilversum, replay of recorded messages, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replayrec.30.band.lo,-0.13,"Hilversum, replay of recorded messages, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replayrec.30.band.hi,0.00,"Hilversum, replay of recorded messages, share 0.3: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replayrec.30.null,0,"Hilversum, replay of recorded messages, share 0.3: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replayrec.30.reg,0,"Hilversum, replay of recorded messages, share 0.3: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replayrec.30.clip,-0.05,"Hilversum, replay of recorded messages, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replayrec.30.clip.lo,-0.13,"Hilversum, replay of recorded messages, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replayrec.30.clip.hi,0.00,"Hilversum, replay of recorded messages, share 0.3: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replayrec.40.band,-0.05,"Hilversum, replay of recorded messages, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replayrec.40.band.lo,-0.13,"Hilversum, replay of recorded messages, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replayrec.40.band.hi,0.00,"Hilversum, replay of recorded messages, share 0.4: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.replayrec.40.null,0,"Hilversum, replay of recorded messages, share 0.4: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replayrec.40.reg,0,"Hilversum, replay of recorded messages, share 0.4: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.replayrec.40.clip,-0.05,"Hilversum, replay of recorded messages, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.replayrec.40.clip.lo,-0.13,"Hilversum, replay of recorded messages, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.replayrec.40.clip.hi,0.00,"Hilversum, replay of recorded messages, share 0.4: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.none.0.band,-0.14,"Hilversum, no attack, share 0.0: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3",S1
+abl.nl.none.0.band.lo,-0.39,"Hilversum, no attack, share 0.0: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.none.0.band.hi,0.00,"Hilversum, no attack, share 0.0: P2-anch minus P2 without the band, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1
+abl.nl.none.0.null,0,"Hilversum, no attack, share 0.0: P2-anch minus P2 without the nullifier, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.none.0.reg,0,"Hilversum, no attack, share 0.0: P2-anch minus P2 without registration, nowcast MAE against EEA, ug/m3 (no difference in any draw)",S1
+abl.nl.none.0.clip,-0.14,"Hilversum, no attack, share 0.0: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3",S1
+abl.nl.none.0.clip.lo,-0.39,"Hilversum, no attack, share 0.0: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, lower end of the 95 % CI",S1
+abl.nl.none.0.clip.hi,0.00,"Hilversum, no attack, share 0.0: P2-anch minus P2 without the clip, nowcast MAE against EEA, ug/m3, upper end of the 95 % CI",S1

@@ -1,0 +1,115 @@
+key,value,meaning,printed_in
+design.level.pct,95,"level of the intervals and percentiles, percent",paper S1
+v33.nboot,"2,000",bootstrap resamples of cells or cell-days,paper S1
+v55.p.de.d1.alerts,"20,436","Filderstadt, C3-private, reference 1 h late: alerts",S1
+v55.p.de.d1.m2,9.0,"Filderstadt, C3-private, reference 1 h late: percent of alerts with margin at least two",S1
+v55.p.de.d1.lo,4.9,"Filderstadt, C3-private, reference 1 h late: 95 % interval over cells, lower end",S1
+v55.p.de.d1.hi,14.4,"Filderstadt, C3-private, reference 1 h late: upper end",S1
+v55.p.de.d1.rec,0.618,"Filderstadt, C3-private, reference 1 h late: recall against the honest sensors",S1
+v55.p.de.d1.prec,0.965,"Filderstadt, C3-private, reference 1 h late: precision against the honest sensors",S1
+v55.p.de.d1.eea,0.228,"Filderstadt, C3-private, reference 1 h late: recall of station exceedances",S1
+v55.p.de.d2.alerts,"20,467","Filderstadt, C3-private, reference 2 h late: alerts",S1
+v55.p.de.d2.m2,9.0,"Filderstadt, C3-private, reference 2 h late: percent of alerts with margin at least two",S1
+v55.p.de.d2.lo,4.9,"Filderstadt, C3-private, reference 2 h late: 95 % interval over cells, lower end",S1
+v55.p.de.d2.hi,14.4,"Filderstadt, C3-private, reference 2 h late: upper end",S1
+v55.p.de.d2.rec,0.619,"Filderstadt, C3-private, reference 2 h late: recall against the honest sensors",S1
+v55.p.de.d2.prec,0.964,"Filderstadt, C3-private, reference 2 h late: precision against the honest sensors",S1
+v55.p.de.d2.eea,0.228,"Filderstadt, C3-private, reference 2 h late: recall of station exceedances",S1
+v55.p.de.d3.alerts,"20,436","Filderstadt, C3-private, reference 3 h late: alerts",S1
+v55.p.de.d3.m2,9.0,"Filderstadt, C3-private, reference 3 h late: percent of alerts with margin at least two",S1
+v55.p.de.d3.lo,4.9,"Filderstadt, C3-private, reference 3 h late: 95 % interval over cells, lower end",S1
+v55.p.de.d3.hi,14.5,"Filderstadt, C3-private, reference 3 h late: upper end",S1
+v55.p.de.d3.rec,0.618,"Filderstadt, C3-private, reference 3 h late: recall against the honest sensors",S1
+v55.p.de.d3.prec,0.964,"Filderstadt, C3-private, reference 3 h late: precision against the honest sensors",S1
+v55.p.de.d3.eea,0.228,"Filderstadt, C3-private, reference 3 h late: recall of station exceedances",S1
+v55.p.de.d5.alerts,"20,380","Filderstadt, C3-private, reference 5 h late: alerts",S1
+v55.p.de.d5.m2,9.0,"Filderstadt, C3-private, reference 5 h late: percent of alerts with margin at least two",S1
+v55.p.de.d5.lo,5.0,"Filderstadt, C3-private, reference 5 h late: 95 % interval over cells, lower end",S1
+v55.p.de.d5.hi,14.5,"Filderstadt, C3-private, reference 5 h late: upper end",S1
+v55.p.de.d5.rec,0.615,"Filderstadt, C3-private, reference 5 h late: recall against the honest sensors",S1
+v55.p.de.d5.prec,0.963,"Filderstadt, C3-private, reference 5 h late: precision against the honest sensors",S1
+v55.p.de.d5.eea,0.227,"Filderstadt, C3-private, reference 5 h late: recall of station exceedances",S1
+v55.m.de.d1.alerts,"20,459","Filderstadt, daily mean, reference 1 h late: alerts",S1
+v55.m.de.d1.m2,8.0,"Filderstadt, daily mean, reference 1 h late: percent of alerts with margin at least two",S1
+v55.m.de.d1.lo,4.2,"Filderstadt, daily mean, reference 1 h late: 95 % interval over cells, lower end",S1
+v55.m.de.d1.hi,13.2,"Filderstadt, daily mean, reference 1 h late: upper end",S1
+v55.m.de.d1.rec,0.616,"Filderstadt, daily mean, reference 1 h late: recall against the honest sensors",S1
+v55.m.de.d1.prec,0.960,"Filderstadt, daily mean, reference 1 h late: precision against the honest sensors",S1
+v55.m.de.d1.eea,0.234,"Filderstadt, daily mean, reference 1 h late: recall of station exceedances",S1
+v55.m.de.d2.alerts,"20,476","Filderstadt, daily mean, reference 2 h late: alerts",S1
+v55.m.de.d2.m2,8.0,"Filderstadt, daily mean, reference 2 h late: percent of alerts with margin at least two",S1
+v55.m.de.d2.lo,4.2,"Filderstadt, daily mean, reference 2 h late: 95 % interval over cells, lower end",S1
+v55.m.de.d2.hi,13.2,"Filderstadt, daily mean, reference 2 h late: upper end",S1
+v55.m.de.d2.rec,0.616,"Filderstadt, daily mean, reference 2 h late: recall against the honest sensors",S1
+v55.m.de.d2.prec,0.959,"Filderstadt, daily mean, reference 2 h late: precision against the honest sensors",S1
+v55.m.de.d2.eea,0.234,"Filderstadt, daily mean, reference 2 h late: recall of station exceedances",S1
+v55.m.de.d3.alerts,"20,456","Filderstadt, daily mean, reference 3 h late: alerts",S1
+v55.m.de.d3.m2,8.1,"Filderstadt, daily mean, reference 3 h late: percent of alerts with margin at least two",S1
+v55.m.de.d3.lo,4.3,"Filderstadt, daily mean, reference 3 h late: 95 % interval over cells, lower end",S1
+v55.m.de.d3.hi,13.3,"Filderstadt, daily mean, reference 3 h late: upper end",S1
+v55.m.de.d3.rec,0.615,"Filderstadt, daily mean, reference 3 h late: recall against the honest sensors",S1
+v55.m.de.d3.prec,0.959,"Filderstadt, daily mean, reference 3 h late: precision against the honest sensors",S1
+v55.m.de.d3.eea,0.234,"Filderstadt, daily mean, reference 3 h late: recall of station exceedances",S1
+v55.m.de.d5.alerts,"20,383","Filderstadt, daily mean, reference 5 h late: alerts",S1
+v55.m.de.d5.m2,8.1,"Filderstadt, daily mean, reference 5 h late: percent of alerts with margin at least two",S1
+v55.m.de.d5.lo,4.3,"Filderstadt, daily mean, reference 5 h late: 95 % interval over cells, lower end",S1
+v55.m.de.d5.hi,13.3,"Filderstadt, daily mean, reference 5 h late: upper end",S1
+v55.m.de.d5.rec,0.612,"Filderstadt, daily mean, reference 5 h late: recall against the honest sensors",S1
+v55.m.de.d5.prec,0.958,"Filderstadt, daily mean, reference 5 h late: precision against the honest sensors",S1
+v55.m.de.d5.eea,0.233,"Filderstadt, daily mean, reference 5 h late: recall of station exceedances",S1
+v55.p.nl.d1.alerts,"18,275","Hilversum, C3-private, reference 1 h late: alerts",S1
+v55.p.nl.d1.m2,25.4,"Hilversum, C3-private, reference 1 h late: percent of alerts with margin at least two",S1
+v55.p.nl.d1.lo,11.9,"Hilversum, C3-private, reference 1 h late: 95 % interval over cells, lower end",S1
+v55.p.nl.d1.hi,41.3,"Hilversum, C3-private, reference 1 h late: upper end",S1
+v55.p.nl.d1.rec,0.595,"Hilversum, C3-private, reference 1 h late: recall against the honest sensors",S1
+v55.p.nl.d1.prec,0.985,"Hilversum, C3-private, reference 1 h late: precision against the honest sensors",S1
+v55.p.nl.d1.eea,0.294,"Hilversum, C3-private, reference 1 h late: recall of station exceedances",S1
+v55.p.nl.d2.alerts,"18,258","Hilversum, C3-private, reference 2 h late: alerts",S1
+v55.p.nl.d2.m2,25.5,"Hilversum, C3-private, reference 2 h late: percent of alerts with margin at least two",S1
+v55.p.nl.d2.lo,12.0,"Hilversum, C3-private, reference 2 h late: 95 % interval over cells, lower end",S1
+v55.p.nl.d2.hi,41.4,"Hilversum, C3-private, reference 2 h late: upper end",S1
+v55.p.nl.d2.rec,0.594,"Hilversum, C3-private, reference 2 h late: recall against the honest sensors",S1
+v55.p.nl.d2.prec,0.984,"Hilversum, C3-private, reference 2 h late: precision against the honest sensors",S1
+v55.p.nl.d2.eea,0.295,"Hilversum, C3-private, reference 2 h late: recall of station exceedances",S1
+v55.p.nl.d3.alerts,"18,302","Hilversum, C3-private, reference 3 h late: alerts",S1
+v55.p.nl.d3.m2,25.6,"Hilversum, C3-private, reference 3 h late: percent of alerts with margin at least two",S1
+v55.p.nl.d3.lo,12.2,"Hilversum, C3-private, reference 3 h late: 95 % interval over cells, lower end",S1
+v55.p.nl.d3.hi,41.1,"Hilversum, C3-private, reference 3 h late: upper end",S1
+v55.p.nl.d3.rec,0.594,"Hilversum, C3-private, reference 3 h late: recall against the honest sensors",S1
+v55.p.nl.d3.prec,0.982,"Hilversum, C3-private, reference 3 h late: precision against the honest sensors",S1
+v55.p.nl.d3.eea,0.295,"Hilversum, C3-private, reference 3 h late: recall of station exceedances",S1
+v55.p.nl.d5.alerts,"18,308","Hilversum, C3-private, reference 5 h late: alerts",S1
+v55.p.nl.d5.m2,25.7,"Hilversum, C3-private, reference 5 h late: percent of alerts with margin at least two",S1
+v55.p.nl.d5.lo,12.4,"Hilversum, C3-private, reference 5 h late: 95 % interval over cells, lower end",S1
+v55.p.nl.d5.hi,41.4,"Hilversum, C3-private, reference 5 h late: upper end",S1
+v55.p.nl.d5.rec,0.594,"Hilversum, C3-private, reference 5 h late: recall against the honest sensors",S1
+v55.p.nl.d5.prec,0.981,"Hilversum, C3-private, reference 5 h late: precision against the honest sensors",S1
+v55.p.nl.d5.eea,0.295,"Hilversum, C3-private, reference 5 h late: recall of station exceedances",S1
+v55.m.nl.d1.alerts,"18,827","Hilversum, daily mean, reference 1 h late: alerts",S1
+v55.m.nl.d1.m2,24.4,"Hilversum, daily mean, reference 1 h late: percent of alerts with margin at least two",S1
+v55.m.nl.d1.lo,11.3,"Hilversum, daily mean, reference 1 h late: 95 % interval over cells, lower end",S1
+v55.m.nl.d1.hi,39.8,"Hilversum, daily mean, reference 1 h late: upper end",S1
+v55.m.nl.d1.rec,0.603,"Hilversum, daily mean, reference 1 h late: recall against the honest sensors",S1
+v55.m.nl.d1.prec,0.968,"Hilversum, daily mean, reference 1 h late: precision against the honest sensors",S1
+v55.m.nl.d1.eea,0.266,"Hilversum, daily mean, reference 1 h late: recall of station exceedances",S1
+v55.m.nl.d2.alerts,"18,719","Hilversum, daily mean, reference 2 h late: alerts",S1
+v55.m.nl.d2.m2,24.6,"Hilversum, daily mean, reference 2 h late: percent of alerts with margin at least two",S1
+v55.m.nl.d2.lo,11.4,"Hilversum, daily mean, reference 2 h late: 95 % interval over cells, lower end",S1
+v55.m.nl.d2.hi,40.1,"Hilversum, daily mean, reference 2 h late: upper end",S1
+v55.m.nl.d2.rec,0.600,"Hilversum, daily mean, reference 2 h late: recall against the honest sensors",S1
+v55.m.nl.d2.prec,0.970,"Hilversum, daily mean, reference 2 h late: precision against the honest sensors",S1
+v55.m.nl.d2.eea,0.266,"Hilversum, daily mean, reference 2 h late: recall of station exceedances",S1
+v55.m.nl.d3.alerts,"18,764","Hilversum, daily mean, reference 3 h late: alerts",S1
+v55.m.nl.d3.m2,24.7,"Hilversum, daily mean, reference 3 h late: percent of alerts with margin at least two",S1
+v55.m.nl.d3.lo,11.6,"Hilversum, daily mean, reference 3 h late: 95 % interval over cells, lower end",S1
+v55.m.nl.d3.hi,40.1,"Hilversum, daily mean, reference 3 h late: upper end",S1
+v55.m.nl.d3.rec,0.600,"Hilversum, daily mean, reference 3 h late: recall against the honest sensors",S1
+v55.m.nl.d3.prec,0.967,"Hilversum, daily mean, reference 3 h late: precision against the honest sensors",S1
+v55.m.nl.d3.eea,0.266,"Hilversum, daily mean, reference 3 h late: recall of station exceedances",S1
+v55.m.nl.d5.alerts,"18,764","Hilversum, daily mean, reference 5 h late: alerts",S1
+v55.m.nl.d5.m2,24.7,"Hilversum, daily mean, reference 5 h late: percent of alerts with margin at least two",S1
+v55.m.nl.d5.lo,11.5,"Hilversum, daily mean, reference 5 h late: 95 % interval over cells, lower end",S1
+v55.m.nl.d5.hi,40.1,"Hilversum, daily mean, reference 5 h late: upper end",S1
+v55.m.nl.d5.rec,0.600,"Hilversum, daily mean, reference 5 h late: recall against the honest sensors",S1
+v55.m.nl.d5.prec,0.966,"Hilversum, daily mean, reference 5 h late: precision against the honest sensors",S1
+v55.m.nl.d5.eea,0.265,"Hilversum, daily mean, reference 5 h late: recall of station exceedances",S1

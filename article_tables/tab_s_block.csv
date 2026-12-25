@@ -1,0 +1,26 @@
+key,value,meaning,printed_in
+design.day.hours,24,hours covered by one alert decision (24-hour rule),paper S1
+v33.blk.de.test,0.000,"Filderstadt, test block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.de.djf,0.134,"Filderstadt, djf block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.de.mam,0.029,"Filderstadt, mam block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.de.jja,0.017,"Filderstadt, jja block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.de.son,0.000,"Filderstadt, son block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.de.year,0.080,"Filderstadt, four seasonal blocks pooled: share of alerts robust to one device, exact margin",S1
+v33.ancblk.de.test,0.012,"Filderstadt, test block: share of anchored-band alerts robust to one device (lower bound)",S1
+v33.ancblk.de.djf,0.191,"Filderstadt, djf block: share of anchored-band alerts robust to one device (lower bound)",S1
+v33.ancblk.de.mam,0.081,"Filderstadt, mam block: share of anchored-band alerts robust to one device (lower bound)",S1
+v33.ancblk.de.jja,0.055,"Filderstadt, jja block: share of anchored-band alerts robust to one device (lower bound)",S1
+v33.ancblk.de.son,0.000,"Filderstadt, son block: share of anchored-band alerts robust to one device (lower bound)",S1
+v33.anc.de.r1,0.136,"Filderstadt, year: alerts robust to one device with the anchored band (lower bound)",S1
+v33.blk.nl.test,0.100,"Hilversum, test block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.nl.djf,0.271,"Hilversum, djf block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.nl.mam,0.296,"Hilversum, mam block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.nl.jja,0.008,"Hilversum, jja block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.nl.son,0.087,"Hilversum, son block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.nl.year,0.244,"Hilversum, same",S1
+v33.ancblk.nl.test,0.191,"Hilversum, test block: share of anchored-band alerts robust to one device (lower bound)",S1
+v33.ancblk.nl.djf,0.356,"Hilversum, djf block: share of anchored-band alerts robust to one device (lower bound)",S1
+v33.ancblk.nl.mam,0.394,"Hilversum, mam block: share of anchored-band alerts robust to one device (lower bound)",S1
+v33.ancblk.nl.jja,0.054,"Hilversum, jja block: share of anchored-band alerts robust to one device (lower bound)",S1
+v33.ancblk.nl.son,0.183,"Hilversum, son block: share of anchored-band alerts robust to one device (lower bound)",S1
+v33.anc.nl.r1,0.351,"Hilversum, same, robust to one device (lower bound)",S1

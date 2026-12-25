@@ -1,0 +1,9 @@
+region,block,readings,flagged_readings,devices,devices_flagged,decisions,alerts,alerts_with_flagged,alerts_gone,alerts_new,robust_alerts,robust_alerts_gone,flips,flips_no_flagged,violations,undefined_after
+de-filderstadt,djf,2017317,37216,180,170,72550,10627,3773,589,35,1420,104,624,0,0,1705
+de-filderstadt,jja,1884421,48539,175,159,72663,2880,1748,687,1,50,1,688,0,0,123
+de-filderstadt,mam,2001926,52828,175,161,75838,5874,2688,522,4,172,0,526,0,0,1602
+de-filderstadt,son,1165275,41970,151,140,46925,1078,809,291,0,0,0,291,0,0,360
+nl-hilversum-j-gerardtsweg,djf,2114801,15514,200,179,57653,10497,2980,544,8,2849,58,552,0,0,194
+nl-hilversum-j-gerardtsweg,jja,2070147,48612,190,174,58465,1689,998,433,2,13,13,435,0,0,5
+nl-hilversum-j-gerardtsweg,mam,2118656,37379,206,186,57040,5495,2446,451,4,1628,12,455,0,0,22
+nl-hilversum-j-gerardtsweg,son,1360963,58982,180,169,37343,1146,1042,466,1,100,22,467,0,0,3

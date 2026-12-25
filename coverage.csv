@@ -1,0 +1,39 @@
+item,status,files,note
+fig:intro_overview,diagram,,overview drawing
+tab:properties,diagram,,"scores read from the cited papers, evidence per entry in Supplementary Section S1.10"
+fig:trust,diagram,,trust model drawing
+fig:requirements,diagram,,requirements drawing
+fig:arch,diagram,,architecture drawing
+fig:setup,diagram,,evaluation setup drawing
+fig:server,data,figures/fig05_server_aggregation_and_alert_proofs.json; figures/figS2_window_demand.json,
+fig:margins,data,results/decisions/; results/thinning/thinned_cells.csv; reproduce/from_records.py; reproduce/figure7_margins.py,"one row per decision, recomputed by from_records.py"
+tab:modules,data,results/decisions/; results/attack_runs/modules.csv.gz; results/attack_runs/bands.csv.gz; article_tables/tab_modules.csv; reproduce/from_records.py,one row per decision and per attack run
+fig:violations,data,results/attack_runs/bands.csv.gz; reproduce/from_records.py; reproduce/figure8_violations.py,one row per attack run
+fig:privacy,data,figures/fig04_privacy_utility.json; figures/fig04_release_combinations.json,
+tab:symbols,diagram,,list of symbols
+tab:alerts,data,article_tables/tab_alerts.csv,
+fig:agree,data,results/agreement/r26_m33_daily_de-filderstadt.csv.gz; results/agreement/r26_m33_daily_nl-hilversum-j-gerardtsweg.csv.gz; results/agreement/r26_m33_summary.csv,
+tab:ablation,data,article_tables/tab_ablation.csv,
+tab:s_p1,data,article_tables/tab_s_p1.csv,
+tab:s_toggle,data,results/toggle/r35_all_cells.csv; results/toggle/r37_presence_only.csv; results/toggle/r30_reference_band.csv; article_tables/tab_s_toggle.csv,
+tab:s_grid,data,article_tables/tab_s_grid.csv,
+tab:cost,data,article_tables/tab_cost.csv,
+tab:transfer,data,article_tables/tab_transfer.csv,
+tab:s_sound,data,article_tables/tab_s_sound.csv,
+tab:s_sound_att,data,article_tables/tab_s_sound_att.csv,
+tab:s_margins,data,results/decisions/; article_tables/tab_s_margins.csv; reproduce/from_records.py,
+tab:s_block,data,article_tables/tab_s_block.csv,
+tab:s_density,data,article_tables/tab_s_density.csv,
+tab:s_thin,data,article_tables/tab_s_thin.csv,
+tab:s_rules,data,results/decisions/; article_tables/tab_s_rules.csv; reproduce/from_records.py,
+tab:s_mod_att,data,article_tables/tab_s_mod_att.csv,
+tab:s_mod_pair,data,article_tables/tab_s_mod_pair.csv,
+tab:s_target,data,results/attack_runs/targeted.csv; article_tables/tab_s_target.csv,
+tab:s_underattack,data,results/attack_runs/c3private.csv.gz; results/attack_runs/open_band.csv; results/attack_runs/c3private_withdrawal.csv; article_tables/tab_s_underattack.csv; reproduce/from_records.py,
+tab:s_c3p,data,results/decisions/; results/attack_runs/c3private.csv.gz; article_tables/tab_s_c3p.csv,files *_c3private_delay1h.parquet and *_reference_band.parquet
+tab:s_delay,data,results/decisions/; results/late_reference/summary.csv; article_tables/tab_s_delay.csv,files *_c3private_delay*h.parquet
+fig:grid,data,figures/figS1_h3_grid.json,
+fig:demand,data,figures/figS2_window_demand.json,
+fig:gas,data,figures/figS3_gas.json,
+tab:s_table1,diagram,,"evidence for the scores, read from the cited papers"
+tab:s_notions,diagram,,"comparison of definitions, from the cited papers"

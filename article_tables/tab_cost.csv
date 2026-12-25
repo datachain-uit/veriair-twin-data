@@ -1,0 +1,83 @@
+key,value,meaning,printed_in
+design.p3.security.bits,100,"security target of the Plonky3 parameters, bits: conjectured by default, proven in the variant p100",paper S1
+design.retention.months,12,"retention of aggregation and alert proofs in the cost model, months",paper S1
+design.nodes,4,consortium nodes that verify natively,S1
+design.timing.ms,10,"timing resolution of the harness: polling interval and the shift of the sensitivity run, ms",S1
+rq4.cost.cl-native.de,0.1068,"Filderstadt: classical native path, USD per sensor-month, central prices",S1
+s1.cost.cl-native.de.lo,0.05403,"CL-native: USD per sensor-month, de, low price scenario",S1
+s1.cost.cl-native.de.hi,0.1595,"CL-native: USD per sensor-month, de, high price scenario",S1
+s1.cost.cl-native.nl,0.08197,"CL-native: USD per sensor-month, nl, central prices, 12 months standard storage",S1
+s1.cost.cl-native.nl.lo,0.04154,"CL-native: USD per sensor-month, nl, low price scenario",S1
+s1.cost.cl-native.nl.hi,0.1223,"CL-native: USD per sensor-month, nl, high price scenario",S1
+s1.cost.pq-native-p3.de,0.1056,"PQ-native-P3: USD per sensor-month, de, central prices, 12 months standard storage",S1
+s1.cost.pq-native-p3.de.lo,0.05284,"PQ-native-P3: USD per sensor-month, de, low price scenario",S1
+s1.cost.pq-native-p3.de.hi,0.1583,"PQ-native-P3: USD per sensor-month, de, high price scenario",S1
+s1.cost.pq-native-p3.nl,0.08063,"PQ-native-P3: USD per sensor-month, nl, central prices, 12 months standard storage",S1
+s1.cost.pq-native-p3.nl.lo,0.04037,"PQ-native-P3: USD per sensor-month, nl, low price scenario",S1
+s1.cost.pq-native-p3.nl.hi,0.1209,"PQ-native-P3: USD per sensor-month, nl, high price scenario",S1
+rq4.ratio.de,0.989,"Filderstadt: cost per sensor-month of the quantum-safe path over the classical path, central prices, 12 months",S1
+rq4.ratio.nl,0.984,Hilversum: same ratio,S1
+s1.cost.ratio10ms.pq-native-p3.de,0.988,"PQ-native-P3 over CL-native, de, every wall time 10 ms lower",S1
+s1.cost.ratio10ms.pq-native-p3.nl,0.982,"PQ-native-P3 over CL-native, nl, every wall time 10 ms lower",S1
+s1.cost.pq-native-p3-p100.de,0.1549,"PQ-native-P3-p100: USD per sensor-month, de, central prices, 12 months standard storage",S1
+s1.cost.pq-native-p3-p100.de.lo,0.07762,"PQ-native-P3-p100: USD per sensor-month, de, low price scenario",S1
+s1.cost.pq-native-p3-p100.de.hi,0.2323,"PQ-native-P3-p100: USD per sensor-month, de, high price scenario",S1
+s1.cost.pq-native-p3-p100.nl,0.1178,"PQ-native-P3-p100: USD per sensor-month, nl, central prices, 12 months standard storage",S1
+s1.cost.pq-native-p3-p100.nl.lo,0.05902,"PQ-native-P3-p100: USD per sensor-month, nl, low price scenario",S1
+s1.cost.pq-native-p3-p100.nl.hi,0.1766,"PQ-native-P3-p100: USD per sensor-month, nl, high price scenario",S1
+rq4.ratio.p100.std.de.base,1.451,"Filderstadt: ratio with proven 100-bit parameters, 12 months standard storage, three decimals",S1
+rq4.ratio.p100.std.nl.base,1.437,"Hilversum: ratio with proven 100-bit parameters, 12 months standard storage, three decimals",S1
+s1.cost.ratio10ms.pq-native-p3-p100.de,1.497,"PQ-native-P3-p100 over CL-native, de, every wall time 10 ms lower",S1
+s1.cost.ratio10ms.pq-native-p3-p100.nl,1.483,"PQ-native-P3-p100 over CL-native, nl, every wall time 10 ms lower",S1
+s1.cost.pq-native-pk.de,2.004,"PQ-native-PK: USD per sensor-month, de, central prices, 12 months standard storage",S1
+s1.cost.pq-native-pk.de.lo,1.003,"PQ-native-PK: USD per sensor-month, de, low price scenario",S1
+s1.cost.pq-native-pk.de.hi,3.006,"PQ-native-PK: USD per sensor-month, de, high price scenario",S1
+s1.cost.pq-native-pk.nl,1.511,"PQ-native-PK: USD per sensor-month, nl, central prices, 12 months standard storage",S1
+s1.cost.pq-native-pk.nl.lo,0.7561,"PQ-native-PK: USD per sensor-month, nl, low price scenario",S1
+s1.cost.pq-native-pk.nl.hi,2.266,"PQ-native-PK: USD per sensor-month, nl, high price scenario",S1
+s1.cost.ratio.pq-native-pk.de,18.8,"PQ-native-PK over CL-native, de, central prices",S1
+s1.cost.ratio.pq-native-pk.nl,18.4,"PQ-native-PK over CL-native, nl, central prices",S1
+s1.cost.pq-native-r0.de,9.643,"PQ-native-R0: USD per sensor-month, de, central prices, 12 months standard storage",S1
+s1.cost.pq-native-r0.de.lo,5.158,"PQ-native-R0: USD per sensor-month, de, low price scenario",S1
+s1.cost.pq-native-r0.de.hi,14.1,"PQ-native-R0: USD per sensor-month, de, high price scenario",S1
+s1.cost.pq-native-r0.nl,7.471,"PQ-native-R0: USD per sensor-month, nl, central prices, 12 months standard storage",S1
+s1.cost.pq-native-r0.nl.lo,4.025,"PQ-native-R0: USD per sensor-month, nl, low price scenario",S1
+s1.cost.pq-native-r0.nl.hi,10.89,"PQ-native-R0: USD per sensor-month, nl, high price scenario",S1
+s1.cost.ratio.pq-native-r0.de,90.3,"PQ-native-R0 over CL-native, de, central prices",S1
+s1.cost.ratio.pq-native-r0.nl,91.1,"PQ-native-R0 over CL-native, nl, central prices",S1
+rq4.cost.cl-evm-l2.de,1.548,"Filderstadt: classical path settled on a layer-2 chain, USD per sensor-month, central",S1
+s1.cost.cl-evm-l2.de.lo,1.401,"CL-EVM-L2: USD per sensor-month, de, low price scenario",S1
+s1.cost.cl-evm-l2.de.hi,3.012,"CL-EVM-L2: USD per sensor-month, de, high price scenario",S1
+s1.cost.cl-evm-l2.nl,1.163,"CL-EVM-L2: USD per sensor-month, nl, central prices, 12 months standard storage",S1
+s1.cost.cl-evm-l2.nl.lo,1.053,"CL-EVM-L2: USD per sensor-month, nl, low price scenario",S1
+s1.cost.cl-evm-l2.nl.hi,2.263,"CL-EVM-L2: USD per sensor-month, nl, high price scenario",S1
+s1.cost.uh-evm-l2.de,17.81,"UH-EVM-L2: USD per sensor-month, de, central prices, 12 months standard storage",S1
+s1.cost.uh-evm-l2.de.lo,14.2,"UH-EVM-L2: USD per sensor-month, de, low price scenario",S1
+s1.cost.uh-evm-l2.de.hi,36.07,"UH-EVM-L2: USD per sensor-month, de, high price scenario",S1
+s1.cost.uh-evm-l2.nl,13.37,"UH-EVM-L2: USD per sensor-month, nl, central prices, 12 months standard storage",S1
+s1.cost.uh-evm-l2.nl.lo,10.66,"UH-EVM-L2: USD per sensor-month, nl, low price scenario",S1
+s1.cost.uh-evm-l2.nl.hi,27.08,"UH-EVM-L2: USD per sensor-month, nl, high price scenario",S1
+s1.cost.cl-evm-l1.de,231.2,"CL-EVM-L1: USD per sensor-month, de, central prices, 12 months standard storage",S1
+s1.cost.cl-evm-l1.de.lo,29.75,"CL-EVM-L1: USD per sensor-month, de, low price scenario",S1
+s1.cost.cl-evm-l1.de.hi,"2,995","CL-EVM-L1: USD per sensor-month, de, high price scenario",S1
+s1.cost.cl-evm-l1.nl,173.5,"CL-EVM-L1: USD per sensor-month, nl, central prices, 12 months standard storage",S1
+s1.cost.cl-evm-l1.nl.lo,22.33,"CL-EVM-L1: USD per sensor-month, nl, low price scenario",S1
+s1.cost.cl-evm-l1.nl.hi,"2,247","CL-EVM-L1: USD per sensor-month, nl, high price scenario",S1
+s1.cost.g16-falcon-onchain-l1.de,"2,262","G16+Falcon-onchain-L1: USD per sensor-month, de, central prices, 12 months standard storage",S1
+s1.cost.g16-falcon-onchain-l1.de.lo,290.7,"G16+Falcon-onchain-L1: USD per sensor-month, de, low price scenario",S1
+s1.cost.g16-falcon-onchain-l1.de.hi,"29,307","G16+Falcon-onchain-L1: USD per sensor-month, de, high price scenario",S1
+s1.cost.g16-falcon-onchain-l1.nl,"1,698","G16+Falcon-onchain-L1: USD per sensor-month, nl, central prices, 12 months standard storage",S1
+s1.cost.g16-falcon-onchain-l1.nl.lo,218.2,"G16+Falcon-onchain-L1: USD per sensor-month, nl, low price scenario",S1
+s1.cost.g16-falcon-onchain-l1.nl.hi,"21,994","G16+Falcon-onchain-L1: USD per sensor-month, nl, high price scenario",S1
+s1.cost.g16-mldsa-onchain-l1.de,"4,538","G16+MLDSA-onchain-L1: USD per sensor-month, de, central prices, 12 months standard storage",S1
+s1.cost.g16-mldsa-onchain-l1.de.lo,583.1,"G16+MLDSA-onchain-L1: USD per sensor-month, de, low price scenario",S1
+s1.cost.g16-mldsa-onchain-l1.de.hi,"58,790","G16+MLDSA-onchain-L1: USD per sensor-month, de, high price scenario",S1
+s1.cost.g16-mldsa-onchain-l1.nl,"3,406","G16+MLDSA-onchain-L1: USD per sensor-month, nl, central prices, 12 months standard storage",S1
+s1.cost.g16-mldsa-onchain-l1.nl.lo,437.6,"G16+MLDSA-onchain-L1: USD per sensor-month, nl, low price scenario",S1
+s1.cost.g16-mldsa-onchain-l1.nl.hi,"44,119","G16+MLDSA-onchain-L1: USD per sensor-month, nl, high price scenario",S1
+s1.cost.pq-r0-wrapped-l1.de,265.9,"PQ-R0-wrapped-L1: USD per sensor-month, de, central prices, 12 months standard storage",S1
+s1.cost.pq-r0-wrapped-l1.de.lo,38.04,"PQ-R0-wrapped-L1: USD per sensor-month, de, low price scenario",S1
+s1.cost.pq-r0-wrapped-l1.de.hi,"3,335","PQ-R0-wrapped-L1: USD per sensor-month, de, high price scenario",S1
+s1.cost.pq-r0-wrapped-l1.nl,199.7,"PQ-R0-wrapped-L1: USD per sensor-month, nl, central prices, 12 months standard storage",S1
+s1.cost.pq-r0-wrapped-l1.nl.lo,28.7,"PQ-R0-wrapped-L1: USD per sensor-month, nl, low price scenario",S1
+s1.cost.pq-r0-wrapped-l1.nl.hi,"2,503","PQ-R0-wrapped-L1: USD per sensor-month, nl, high price scenario",S1

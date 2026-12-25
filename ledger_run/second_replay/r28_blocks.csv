@@ -1,0 +1,3 @@
+path,run,readings,accepted_3of4,accepted_before_close,aggregates_final,unit_windows_eligible,withheld_release_rule,windows_late,alerts_proved,alerts_final,alerts_raised,alerts_raised_final,blocks,block_time_mean_s,block_time_max_s,blocks_not_2s_share,blocks_round_gt0,rounds_max,tx_failed,drained
+pq,20261221-005455_e4b_pq_x1_r28,3432,3432,3432,392,396,4,0,66,66,13,13,3620,2.0022105554020446,6.0,0.0005526388505111909,2,1,0,1
+classical-evm,20261221-025638_e4b_classical-evm_x1_r28,3432,3432,3431,392,396,4,0,66,66,13,13,3629,2.0,2.0,0.0,0,0,0,1

@@ -1,0 +1,17 @@
+key,value,meaning,printed_in
+v42.t.alert.de.ge.rule,0.941,"targeted attack, strongest attacker, alert, Filderstadt: P(flip given m >= mu), C3-rule",S1
+v42.t.alert.de.ge.priv,0.942,"targeted attack, strongest attacker, alert, Filderstadt: same, C3-private",S1
+v42.t.alert.de.eq.rule,0.820,"targeted attack, strongest attacker, alert, Filderstadt: P(flip given m = mu), C3-rule",S1
+v42.t.alert.de.eq.priv,0.825,"targeted attack, strongest attacker, alert, Filderstadt: same, C3-private",S1
+v42.t.alert.nl.ge.rule,0.880,"targeted attack, strongest attacker, alert, Hilversum: P(flip given m >= mu), C3-rule",S1
+v42.t.alert.nl.ge.priv,0.878,"targeted attack, strongest attacker, alert, Hilversum: same, C3-private",S1
+v42.t.alert.nl.eq.rule,0.609,"targeted attack, strongest attacker, alert, Hilversum: P(flip given m = mu), C3-rule",S1
+v42.t.alert.nl.eq.priv,0.596,"targeted attack, strongest attacker, alert, Hilversum: same, C3-private",S1
+v42.t.clear.de.ge.rule,0.950,"targeted attack, strongest attacker, clear, Filderstadt: P(flip given m >= mu), C3-rule",S1
+v42.t.clear.de.ge.priv,0.930,"targeted attack, strongest attacker, clear, Filderstadt: same, C3-private",S1
+v42.t.clear.de.eq.rule,0.824,"targeted attack, strongest attacker, clear, Filderstadt: P(flip given m = mu), C3-rule",S1
+v42.t.clear.de.eq.priv,0.781,"targeted attack, strongest attacker, clear, Filderstadt: same, C3-private",S1
+v42.t.clear.nl.ge.rule,0.939,"targeted attack, strongest attacker, clear, Hilversum: P(flip given m >= mu), C3-rule",S1
+v42.t.clear.nl.ge.priv,0.920,"targeted attack, strongest attacker, clear, Hilversum: same, C3-private",S1
+v42.t.clear.nl.eq.rule,0.781,"targeted attack, strongest attacker, clear, Hilversum: P(flip given m = mu), C3-rule",S1
+v42.t.clear.nl.eq.priv,0.739,"targeted attack, strongest attacker, clear, Hilversum: same, C3-private",S1

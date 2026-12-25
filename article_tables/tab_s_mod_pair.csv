@@ -1,0 +1,77 @@
+key,value,meaning,printed_in
+design.level.pct,95,"level of the intervals and percentiles, percent",paper S1
+v33.nboot,"2,000",bootstrap resamples of cells or cell-days,paper S1
+v34.pair.avecq.de.r1,0.050,"Filderstadt, year: VeriAir-Twin minus AVeCQ checks without a band, share of alerts robust to one device, paired difference",S1
+v34.pair.avecq.de.r1.lo,0.025,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.avecq.de.r1.hi,0.090,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.avecq.de.clr,0.486,"Filderstadt, year: VeriAir-Twin minus AVeCQ checks without a band, share of clear decisions robust to one device, paired difference",S1
+v34.pair.avecq.de.clr.lo,0.416,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.avecq.de.clr.hi,0.552,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.avecq.de.rec,-0.378,"Filderstadt, year: VeriAir-Twin minus AVeCQ checks without a band, alert recall against the honest sensors' unclipped 24-h mean, paired difference",S1
+v34.pair.avecq.de.rec.lo,-0.536,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.avecq.de.rec.hi,-0.170,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.avecq.de.eea,-0.029,"Filderstadt, year: VeriAir-Twin minus AVeCQ checks without a band, recall of the EEA exceedances, paired difference",S1
+v34.pair.avecq.de.eea.lo,-0.093,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.avecq.de.eea.hi,0.012,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.qcnone.de.r1,0.048,"Filderstadt, year: VeriAir-Twin minus FILTER-style QC without a band, share of alerts robust to one device, paired difference",S1
+v34.pair.qcnone.de.r1.lo,0.024,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.qcnone.de.r1.hi,0.085,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.qcnone.de.rec,-0.321,"Filderstadt, year: VeriAir-Twin minus FILTER-style QC without a band, alert recall against the honest sensors' unclipped 24-h mean, paired difference",S1
+v34.pair.qcnone.de.rec.lo,-0.441,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.qcnone.de.rec.hi,-0.144,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.qcref.de.r1,-0.001,"Filderstadt, year: VeriAir-Twin minus reference band with FILTER-style QC, share of alerts robust to one device, paired difference",S1
+v34.pair.qcref.de.r1.lo,-0.002,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.qcref.de.r1.hi,0.000,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.qcref.de.rec,0.004,"Filderstadt, year: VeriAir-Twin minus reference band with FILTER-style QC, alert recall against the honest sensors' unclipped 24-h mean, paired difference",S1
+v34.pair.qcref.de.rec.lo,0.002,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.qcref.de.rec.hi,0.007,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.k1.de.r1,-0.259,"Filderstadt, year: VeriAir-Twin minus reference band with kappa 1, d 5, share of alerts robust to one device, paired difference",S1
+v34.pair.k1.de.r1.lo,-0.340,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.k1.de.r1.hi,-0.172,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.k1.de.rec,0.115,"Filderstadt, year: VeriAir-Twin minus reference band with kappa 1, d 5, alert recall against the honest sensors' unclipped 24-h mean, paired difference",S1
+v34.pair.k1.de.rec.lo,0.016,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.k1.de.rec.hi,0.206,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.k1.de.eea,-0.293,"Filderstadt, year: VeriAir-Twin minus reference band with kappa 1, d 5, recall of the EEA exceedances, paired difference",S1
+v34.pair.k1.de.eea.lo,-0.374,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.k1.de.eea.hi,-0.180,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.k2.de.r1,-0.042,"Filderstadt, year: VeriAir-Twin minus reference band with kappa 2, d 5, share of alerts robust to one device, paired difference",S1
+v34.pair.k2.de.r1.lo,-0.066,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.k2.de.r1.hi,-0.025,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.k2.de.rec,0.049,"Filderstadt, year: VeriAir-Twin minus reference band with kappa 2, d 5, alert recall against the honest sensors' unclipped 24-h mean, paired difference",S1
+v34.pair.k2.de.rec.lo,0.015,"Filderstadt, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.k2.de.rec.hi,0.088,"Filderstadt, same, 97.5th percentile",S1
+v34.pair.avecq.nl.r1,0.113,"Hilversum, year: VeriAir-Twin minus AVeCQ checks without a band, share of alerts robust to one device, paired difference",S1
+v34.pair.avecq.nl.r1.lo,0.060,"Hilversum, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.avecq.nl.r1.hi,0.152,"Hilversum, same, 97.5th percentile",S1
+v34.pair.avecq.nl.clr,0.471,"Hilversum, year: VeriAir-Twin minus AVeCQ checks without a band, share of clear decisions robust to one device, paired difference",S1
+v34.pair.avecq.nl.clr.lo,0.382,"Hilversum, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.avecq.nl.clr.hi,0.562,"Hilversum, same, 97.5th percentile",S1
+v34.pair.avecq.nl.rec,-0.391,"Hilversum, year: VeriAir-Twin minus AVeCQ checks without a band, alert recall against the honest sensors' unclipped 24-h mean, paired difference",S1
+v34.pair.avecq.nl.rec.lo,-0.527,"Hilversum, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.avecq.nl.rec.hi,-0.127,"Hilversum, same, 97.5th percentile",S1
+v34.pair.avecq.nl.eea,-0.021,"Hilversum, year: VeriAir-Twin minus AVeCQ checks without a band, recall of the EEA exceedances, paired difference",S1
+v34.pair.qcnone.nl.r1,0.107,"Hilversum, year: VeriAir-Twin minus FILTER-style QC without a band, share of alerts robust to one device, paired difference",S1
+v34.pair.qcnone.nl.r1.lo,0.053,"Hilversum, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.qcnone.nl.r1.hi,0.142,"Hilversum, same, 97.5th percentile",S1
+v34.pair.qcnone.nl.rec,-0.344,"Hilversum, year: VeriAir-Twin minus FILTER-style QC without a band, alert recall against the honest sensors' unclipped 24-h mean, paired difference",S1
+v34.pair.qcnone.nl.rec.lo,-0.493,"Hilversum, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.qcnone.nl.rec.hi,-0.072,"Hilversum, same, 97.5th percentile",S1
+v34.pair.qcref.nl.r1,-0.001,"Hilversum, year: VeriAir-Twin minus reference band with FILTER-style QC, share of alerts robust to one device, paired difference",S1
+v34.pair.qcref.nl.r1.lo,-0.003,"Hilversum, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.qcref.nl.r1.hi,0.000,"Hilversum, same, 97.5th percentile",S1
+v34.pair.qcref.nl.rec,0.004,"Hilversum, year: VeriAir-Twin minus reference band with FILTER-style QC, alert recall against the honest sensors' unclipped 24-h mean, paired difference",S1
+v34.pair.qcref.nl.rec.lo,0.001,"Hilversum, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.qcref.nl.rec.hi,0.008,"Hilversum, same, 97.5th percentile",S1
+v34.pair.k1.nl.r1,-0.200,"Hilversum, year: VeriAir-Twin minus reference band with kappa 1, d 5, share of alerts robust to one device, paired difference",S1
+v34.pair.k1.nl.r1.lo,-0.300,"Hilversum, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.k1.nl.r1.hi,-0.097,"Hilversum, same, 97.5th percentile",S1
+v34.pair.k1.nl.rec,0.103,"Hilversum, year: VeriAir-Twin minus reference band with kappa 1, d 5, alert recall against the honest sensors' unclipped 24-h mean, paired difference",S1
+v34.pair.k1.nl.rec.lo,0.064,"Hilversum, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.k1.nl.rec.hi,0.125,"Hilversum, same, 97.5th percentile",S1
+v34.pair.k1.nl.eea,-0.302,"Hilversum, year: VeriAir-Twin minus reference band with kappa 1, d 5, recall of the EEA exceedances, paired difference",S1
+v34.pair.k2.nl.r1,-0.055,"Hilversum, year: VeriAir-Twin minus reference band with kappa 2, d 5, share of alerts robust to one device, paired difference",S1
+v34.pair.k2.nl.r1.lo,-0.074,"Hilversum, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.k2.nl.r1.hi,-0.033,"Hilversum, same, 97.5th percentile",S1
+v34.pair.k2.nl.rec,0.045,"Hilversum, year: VeriAir-Twin minus reference band with kappa 2, d 5, alert recall against the honest sensors' unclipped 24-h mean, paired difference",S1
+v34.pair.k2.nl.rec.lo,0.013,"Hilversum, same, 2.5th percentile over 2,000 resamples of cells",S1
+v34.pair.k2.nl.rec.hi,0.062,"Hilversum, same, 97.5th percentile",S1

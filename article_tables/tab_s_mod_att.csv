@@ -1,0 +1,107 @@
+key,value,meaning,printed_in
+v34.att.runs,30,runs per attack over both regions in the module comparison,S1
+v34.att.ref.a3bias.viol,0,"both towns, reference band (ours), A3_bias: violations",S1
+v34.att.ref.a3bias.vruns,0,"both towns, reference band (ours), A3_bias: runs with a violation of 30",S1
+v34.att.ref.a3bias.flips,"48,169","both towns, reference band (ours), A3_bias: flips",S1
+v34.att.qcref.a3bias.viol,7,"both towns, reference band + FILTER QC, A3_bias: violations",S1
+v34.att.qcref.a3bias.vruns,4,"both towns, reference band + FILTER QC, A3_bias: runs with a violation of 30",S1
+v34.att.qcref.a3bias.flips,"47,608","both towns, reference band + FILTER QC, A3_bias: flips",S1
+v34.att.qcnone.a3bias.viol,148,"both towns, FILTER QC, no band, A3_bias: violations",S1
+v34.att.qcnone.a3bias.vruns,12,"both towns, FILTER QC, no band, A3_bias: runs with a violation of 30",S1
+v34.att.qcnone.a3bias.flips,"53,882","both towns, FILTER QC, no band, A3_bias: flips",S1
+v34.att.avecq.a3bias.viol,0,"both towns, AVeCQ, A3_bias: violations",S1
+v34.att.avecq.a3bias.vruns,0,"both towns, AVeCQ, A3_bias: runs with a violation of 30",S1
+v34.att.avecq.a3bias.flips,"56,306","both towns, AVeCQ, A3_bias: flips",S1
+v34.att.avecqref.a3bias.viol,0,"both towns, AVeCQ + reference band, A3_bias: violations",S1
+v34.att.avecqref.a3bias.vruns,0,"both towns, AVeCQ + reference band, A3_bias: runs with a violation of 30",S1
+v34.att.avecqref.a3bias.flips,"48,169","both towns, AVeCQ + reference band, A3_bias: flips",S1
+v34.att.ref.a3spike.viol,0,"both towns, reference band (ours), A3_spike: violations",S1
+v34.att.ref.a3spike.vruns,0,"both towns, reference band (ours), A3_spike: runs with a violation of 30",S1
+v34.att.ref.a3spike.flips,"23,454","both towns, reference band (ours), A3_spike: flips",S1
+v34.att.qcref.a3spike.viol,202,"both towns, reference band + FILTER QC, A3_spike: violations",S1
+v34.att.qcref.a3spike.vruns,16,"both towns, reference band + FILTER QC, A3_spike: runs with a violation of 30",S1
+v34.att.qcref.a3spike.flips,"23,512","both towns, reference band + FILTER QC, A3_spike: flips",S1
+v34.att.qcnone.a3spike.viol,"2,477","both towns, FILTER QC, no band, A3_spike: violations",S1
+v34.att.qcnone.a3spike.vruns,24,"both towns, FILTER QC, no band, A3_spike: runs with a violation of 30",S1
+v34.att.qcnone.a3spike.flips,"44,937","both towns, FILTER QC, no band, A3_spike: flips",S1
+v34.att.avecq.a3spike.viol,0,"both towns, AVeCQ, A3_spike: violations",S1
+v34.att.avecq.a3spike.vruns,0,"both towns, AVeCQ, A3_spike: runs with a violation of 30",S1
+v34.att.avecq.a3spike.flips,"39,075","both towns, AVeCQ, A3_spike: flips",S1
+v34.att.avecqref.a3spike.viol,0,"both towns, AVeCQ + reference band, A3_spike: violations",S1
+v34.att.avecqref.a3spike.vruns,0,"both towns, AVeCQ + reference band, A3_spike: runs with a violation of 30",S1
+v34.att.avecqref.a3spike.flips,"23,454","both towns, AVeCQ + reference band, A3_spike: flips",S1
+v34.att.ref.a3const.viol,0,"both towns, reference band (ours), A3_const: violations",S1
+v34.att.ref.a3const.vruns,0,"both towns, reference band (ours), A3_const: runs with a violation of 30",S1
+v34.att.ref.a3const.flips,"406,085","both towns, reference band (ours), A3_const: flips",S1
+v34.att.qcref.a3const.viol,64,"both towns, reference band + FILTER QC, A3_const: violations",S1
+v34.att.qcref.a3const.vruns,17,"both towns, reference band + FILTER QC, A3_const: runs with a violation of 30",S1
+v34.att.qcref.a3const.flips,"66,997","both towns, reference band + FILTER QC, A3_const: flips",S1
+v34.att.qcnone.a3const.viol,"1,072","both towns, FILTER QC, no band, A3_const: violations",S1
+v34.att.qcnone.a3const.vruns,23,"both towns, FILTER QC, no band, A3_const: runs with a violation of 30",S1
+v34.att.qcnone.a3const.flips,"124,112","both towns, FILTER QC, no band, A3_const: flips",S1
+v34.att.avecq.a3const.viol,0,"both towns, AVeCQ, A3_const: violations",S1
+v34.att.avecq.a3const.vruns,0,"both towns, AVeCQ, A3_const: runs with a violation of 30",S1
+v34.att.avecq.a3const.flips,"908,865","both towns, AVeCQ, A3_const: flips",S1
+v34.att.avecqref.a3const.viol,0,"both towns, AVeCQ + reference band, A3_const: violations",S1
+v34.att.avecqref.a3const.vruns,0,"both towns, AVeCQ + reference band, A3_const: runs with a violation of 30",S1
+v34.att.avecqref.a3const.flips,"406,085","both towns, AVeCQ + reference band, A3_const: flips",S1
+v34.att.ref.a4drift.viol,0,"both towns, reference band (ours), A4_drift: violations",S1
+v34.att.ref.a4drift.vruns,0,"both towns, reference band (ours), A4_drift: runs with a violation of 30",S1
+v34.att.ref.a4drift.flips,"84,278","both towns, reference band (ours), A4_drift: flips",S1
+v34.att.qcref.a4drift.viol,16,"both towns, reference band + FILTER QC, A4_drift: violations",S1
+v34.att.qcref.a4drift.vruns,7,"both towns, reference band + FILTER QC, A4_drift: runs with a violation of 30",S1
+v34.att.qcref.a4drift.flips,"83,474","both towns, reference band + FILTER QC, A4_drift: flips",S1
+v34.att.qcnone.a4drift.viol,119,"both towns, FILTER QC, no band, A4_drift: violations",S1
+v34.att.qcnone.a4drift.vruns,15,"both towns, FILTER QC, no band, A4_drift: runs with a violation of 30",S1
+v34.att.qcnone.a4drift.flips,"94,082","both towns, FILTER QC, no band, A4_drift: flips",S1
+v34.att.avecq.a4drift.viol,0,"both towns, AVeCQ, A4_drift: violations",S1
+v34.att.avecq.a4drift.vruns,0,"both towns, AVeCQ, A4_drift: runs with a violation of 30",S1
+v34.att.avecq.a4drift.flips,"97,281","both towns, AVeCQ, A4_drift: flips",S1
+v34.att.avecqref.a4drift.viol,0,"both towns, AVeCQ + reference band, A4_drift: violations",S1
+v34.att.avecqref.a4drift.vruns,0,"both towns, AVeCQ + reference band, A4_drift: runs with a violation of 30",S1
+v34.att.avecqref.a4drift.flips,"84,278","both towns, AVeCQ + reference band, A4_drift: flips",S1
+v34.att.ref.a2k5.viol,0,"both towns, reference band (ours), A2_k5: violations",S1
+v34.att.ref.a2k5.vruns,0,"both towns, reference band (ours), A2_k5: runs with a violation of 30",S1
+v34.att.ref.a2k5.flips,"48,163","both towns, reference band (ours), A2_k5: flips",S1
+v34.att.qcref.a2k5.viol,7,"both towns, reference band + FILTER QC, A2_k5: violations",S1
+v34.att.qcref.a2k5.vruns,4,"both towns, reference band + FILTER QC, A2_k5: runs with a violation of 30",S1
+v34.att.qcref.a2k5.flips,"47,603","both towns, reference band + FILTER QC, A2_k5: flips",S1
+v34.att.qcnone.a2k5.viol,148,"both towns, FILTER QC, no band, A2_k5: violations",S1
+v34.att.qcnone.a2k5.vruns,12,"both towns, FILTER QC, no band, A2_k5: runs with a violation of 30",S1
+v34.att.qcnone.a2k5.flips,"53,542","both towns, FILTER QC, no band, A2_k5: flips",S1
+v34.att.avecq.a2k5.viol,0,"both towns, AVeCQ, A2_k5: violations",S1
+v34.att.avecq.a2k5.vruns,0,"both towns, AVeCQ, A2_k5: runs with a violation of 30",S1
+v34.att.avecq.a2k5.flips,"55,966","both towns, AVeCQ, A2_k5: flips",S1
+v34.att.avecqref.a2k5.viol,0,"both towns, AVeCQ + reference band, A2_k5: violations",S1
+v34.att.avecqref.a2k5.vruns,0,"both towns, AVeCQ + reference band, A2_k5: runs with a violation of 30",S1
+v34.att.avecqref.a2k5.flips,"48,163","both towns, AVeCQ + reference band, A2_k5: flips",S1
+v34.att.ref.a6band.viol,0,"both towns, reference band (ours), A6_band: violations",S1
+v34.att.ref.a6band.vruns,0,"both towns, reference band (ours), A6_band: runs with a violation of 30",S1
+v34.att.ref.a6band.flips,"374,862","both towns, reference band (ours), A6_band: flips",S1
+v34.att.qcref.a6band.viol,0,"both towns, reference band + FILTER QC, A6_band: violations",S1
+v34.att.qcref.a6band.vruns,0,"both towns, reference band + FILTER QC, A6_band: runs with a violation of 30",S1
+v34.att.qcref.a6band.flips,"370,525","both towns, reference band + FILTER QC, A6_band: flips",S1
+v34.att.qcnone.a6band.viol,"1,221","both towns, FILTER QC, no band, A6_band: violations",S1
+v34.att.qcnone.a6band.vruns,25,"both towns, FILTER QC, no band, A6_band: runs with a violation of 30",S1
+v34.att.qcnone.a6band.flips,"242,897","both towns, FILTER QC, no band, A6_band: flips",S1
+v34.att.avecq.a6band.viol,0,"both towns, AVeCQ, A6_band: violations",S1
+v34.att.avecq.a6band.vruns,0,"both towns, AVeCQ, A6_band: runs with a violation of 30",S1
+v34.att.avecq.a6band.flips,"247,354","both towns, AVeCQ, A6_band: flips",S1
+v34.att.avecqref.a6band.viol,0,"both towns, AVeCQ + reference band, A6_band: violations",S1
+v34.att.avecqref.a6band.vruns,0,"both towns, AVeCQ + reference band, A6_band: runs with a violation of 30",S1
+v34.att.avecqref.a6band.flips,"374,862","both towns, AVeCQ + reference band, A6_band: flips",S1
+v34.att.ref.a6low.viol,0,"both towns, reference band (ours), A6_low: violations",S1
+v34.att.ref.a6low.vruns,0,"both towns, reference band (ours), A6_low: runs with a violation of 30",S1
+v34.att.ref.a6low.flips,"50,189","both towns, reference band (ours), A6_low: flips",S1
+v34.att.qcref.a6low.viol,0,"both towns, reference band + FILTER QC, A6_low: violations",S1
+v34.att.qcref.a6low.vruns,0,"both towns, reference band + FILTER QC, A6_low: runs with a violation of 30",S1
+v34.att.qcref.a6low.flips,"50,048","both towns, reference band + FILTER QC, A6_low: flips",S1
+v34.att.qcnone.a6low.viol,900,"both towns, FILTER QC, no band, A6_low: violations",S1
+v34.att.qcnone.a6low.vruns,24,"both towns, FILTER QC, no band, A6_low: runs with a violation of 30",S1
+v34.att.qcnone.a6low.flips,"61,870","both towns, FILTER QC, no band, A6_low: flips",S1
+v34.att.avecq.a6low.viol,0,"both towns, AVeCQ, A6_low: violations",S1
+v34.att.avecq.a6low.vruns,0,"both towns, AVeCQ, A6_low: runs with a violation of 30",S1
+v34.att.avecq.a6low.flips,"57,449","both towns, AVeCQ, A6_low: flips",S1
+v34.att.avecqref.a6low.viol,0,"both towns, AVeCQ + reference band, A6_low: violations",S1
+v34.att.avecqref.a6low.vruns,0,"both towns, AVeCQ + reference band, A6_low: runs with a violation of 30",S1
+v34.att.avecqref.a6low.flips,"50,189","both towns, AVeCQ + reference band, A6_low: flips",S1

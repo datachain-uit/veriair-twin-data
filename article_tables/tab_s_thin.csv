@@ -1,0 +1,29 @@
+key,value,meaning,printed_in
+v33.thin.de.k3,0.000,"Filderstadt, dense cells thinned to 3 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.de.k4,0.086,"Filderstadt, dense cells thinned to 4 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.de.k5,0.179,"Filderstadt, dense cells thinned to 5 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.de.k6,0.207,"Filderstadt, dense cells thinned to 6 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.de.k7,0.247,"Filderstadt, dense cells thinned to 7 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.de.k9,0.284,"Filderstadt, dense cells thinned to 9 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.de.kall,0.328,"Filderstadt, dense cells thinned to all sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.nl.k3,0.000,"Hilversum, dense cells thinned to 3 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.nl.k4,0.211,"Hilversum, dense cells thinned to 4 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.nl.k5,0.291,"Hilversum, dense cells thinned to 5 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.nl.k6,0.401,"Hilversum, dense cells thinned to 6 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.nl.k7,0.446,"Hilversum, dense cells thinned to 7 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.nl.k9,0.549,"Hilversum, dense cells thinned to 9 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.nl.kall,0.758,"Hilversum, dense cells thinned to all sensors (all: unthinned), same cells and hours, 20 draws, five blocks: alerts robust to one device",S1
+v33.thin.de.k3.clear,0.233,"Filderstadt, dense cells thinned to 3 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.de.k4.clear,0.458,"Filderstadt, dense cells thinned to 4 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.de.k5.clear,0.614,"Filderstadt, dense cells thinned to 5 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.de.k6.clear,0.705,"Filderstadt, dense cells thinned to 6 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.de.k7.clear,0.739,"Filderstadt, dense cells thinned to 7 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.de.k9.clear,0.806,"Filderstadt, dense cells thinned to 9 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.de.kall.clear,0.847,"Filderstadt, dense cells thinned to all sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.nl.k3.clear,0.180,"Hilversum, dense cells thinned to 3 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.nl.k4.clear,0.418,"Hilversum, dense cells thinned to 4 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.nl.k5.clear,0.542,"Hilversum, dense cells thinned to 5 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.nl.k6.clear,0.624,"Hilversum, dense cells thinned to 6 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.nl.k7.clear,0.685,"Hilversum, dense cells thinned to 7 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.nl.k9.clear,0.762,"Hilversum, dense cells thinned to 9 sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1
+v33.thin.nl.kall.clear,0.876,"Hilversum, dense cells thinned to all sensors (all: unthinned), same cells and hours, 20 draws, five blocks: clear decisions robust to one device",S1

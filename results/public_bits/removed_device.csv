@@ -1,0 +1,9 @@
+region,block,devices,device_hours,support_lost,alert_flips,margin_bit_flips,any_public_bit_changes,support_or_alert_changes
+de-filderstadt,djf,180,308558,112695,6387,18092,137174,119082
+de-filderstadt,jja,175,291508,111590,2048,15317,128955,113638
+de-filderstadt,mam,175,313310,115690,4969,15072,135731,120659
+de-filderstadt,son,151,185612,74252,959,6197,81408,75211
+nl-hilversum-j-gerardtsweg,djf,194,325573,77453,6479,16215,100147,83932
+nl-hilversum-j-gerardtsweg,jja,190,333688,77767,1756,9275,88798,79523
+nl-hilversum-j-gerardtsweg,mam,198,326157,86179,2074,10338,98591,88253
+nl-hilversum-j-gerardtsweg,son,174,212288,45641,1375,6950,53966,47016

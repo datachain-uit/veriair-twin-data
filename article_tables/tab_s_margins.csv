@@ -1,0 +1,37 @@
+key,value,meaning,printed_in
+v33.n.de.test,"1,187","Filderstadt, test block: honest 24-h alert decisions, reference band",S1
+v33.n.de.djf,"10,627","Filderstadt, djf block: honest 24-h alert decisions, reference band",S1
+v33.n.de.mam,"5,874","Filderstadt, mam block: honest 24-h alert decisions, reference band",S1
+v33.n.de.jja,"2,880","Filderstadt, jja block: honest 24-h alert decisions, reference band",S1
+v33.n.de.son,"1,078","Filderstadt, son block: honest 24-h alert decisions, reference band",S1
+v33.n.de.year,"20,459",Filderstadt: honest alert decisions over the four blocks,S1
+v33.n.nl.test,"1,228","Hilversum, test block: honest 24-h alert decisions, reference band",S1
+v33.n.nl.djf,"10,497","Hilversum, djf block: honest 24-h alert decisions, reference band",S1
+v33.n.nl.mam,"5,495","Hilversum, mam block: honest 24-h alert decisions, reference band",S1
+v33.n.nl.jja,"1,689","Hilversum, jja block: honest 24-h alert decisions, reference band",S1
+v33.n.nl.son,"1,146","Hilversum, son block: honest 24-h alert decisions, reference band",S1
+v33.n.nl.year,"18,827",Hilversum: same,S1
+v33.blk.de.test,0.000,"Filderstadt, test block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.de.djf,0.134,"Filderstadt, djf block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.de.mam,0.029,"Filderstadt, mam block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.de.jja,0.017,"Filderstadt, jja block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.de.son,0.000,"Filderstadt, son block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.de.year,0.080,"Filderstadt, four seasonal blocks pooled: share of alerts robust to one device, exact margin",S1
+v33.blk.nl.test,0.100,"Hilversum, test block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.nl.djf,0.271,"Hilversum, djf block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.nl.mam,0.296,"Hilversum, mam block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.nl.jja,0.008,"Hilversum, jja block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.nl.son,0.087,"Hilversum, son block: share of alerts robust to one device (exact collusion margin >= 2), reference band",S1
+v33.blk.nl.year,0.244,"Hilversum, same",S1
+v33.blk2.de.test,0.000,"Filderstadt, test block: share of alerts robust to two devices (exact margin >= 3)",S1
+v33.blk2.de.djf,0.026,"Filderstadt, djf block: share of alerts robust to two devices (exact margin >= 3)",S1
+v33.blk2.de.mam,0.000,"Filderstadt, mam block: share of alerts robust to two devices (exact margin >= 3)",S1
+v33.blk2.de.jja,0.000,"Filderstadt, jja block: share of alerts robust to two devices (exact margin >= 3)",S1
+v33.blk2.de.son,0.000,"Filderstadt, son block: share of alerts robust to two devices (exact margin >= 3)",S1
+v33.blk2.de.year,0.013,"Filderstadt, four blocks pooled: share of alerts robust to two devices",S1
+v33.blk2.nl.test,0.033,"Hilversum, test block: share of alerts robust to two devices (exact margin >= 3)",S1
+v33.blk2.nl.djf,0.155,"Hilversum, djf block: share of alerts robust to two devices (exact margin >= 3)",S1
+v33.blk2.nl.mam,0.165,"Hilversum, mam block: share of alerts robust to two devices (exact margin >= 3)",S1
+v33.blk2.nl.jja,0.000,"Hilversum, jja block: share of alerts robust to two devices (exact margin >= 3)",S1
+v33.blk2.nl.son,0.029,"Hilversum, son block: share of alerts robust to two devices (exact margin >= 3)",S1
+v33.blk2.nl.year,0.136,"Hilversum, same",S1

@@ -26,6 +26,7 @@ HeRZ setup peak memory (MiB),20261206-225919_herz_setup.C56.csv,20193.4,missing,
 settlement gas per proof (exec),"HeRZ settlement N=144 (REVM, exec only); VeriAir submit_aggregate exec_gas",999661,306674,3.25969,measured,"HeRZ: REVM 19.7 call gas excl. intrinsic; VeriAir: anvil exec gas (Osaka), excl. 21,000 + calldata"
 verifier gas per proof,"HeRZ Decider verifier N=144; VeriAir Groth16 verifier (log 2.4: 248,745)",870885,missing,,measured,"VeriAir verifier-only gas is in the log table b, not in this summary file"
 settlement gas per cell-day,HeRZ 1 settlement; VeriAir 144 submit_aggregate + 24 submit_alert_rule (exec),999661,5.07732e+07,0.0196887,derived,VeriAir publishes every window; HeRZ publishes once per batch
+settlement gas per cell-day with batch roots,HeRZ 1 settlement; VeriAir 144 submit_aggregate + 144 post_batch_root + 24 submit_alert_rule (exec),999661,5.5115688e+07,0.0181375,derived,The ratio that the supplement prints is the inverse
 HeRZ replication N=100 complete online (s),"N0C14, 5 runs",477.456,missing,,measured,"HeRZ only; authors' S1/S2 on 2 x E5-2680 v4, 14 workers"
 HeRZ replication N=100 online peak (MiB),"N0C14, 5 runs",29190.2,missing,,measured,HeRZ only
 HeRZ replication N=500 complete online (s),"N0C14, 5 runs",681.563,missing,,measured,"HeRZ only; authors' S1/S2 on 2 x E5-2680 v4, 14 workers"

@@ -1,0 +1,25 @@
+key,value,meaning,printed_in
+design.day.hours,24,hours covered by one alert decision (24-hour rule),paper S1
+design.theta,15,"alert threshold: WHO 2021 24-hour guideline, ug/m3",paper S1
+v58.tog.de,"22,752","Filderstadt: honest-supported alert hours muted by the informed device, release rule, history variant",paper S1
+v58.base.de,"22,799",Filderstadt: honest-supported alert hours under the release rule,paper S1
+v58.tog.nl,"16,196",Hilversum: same,paper S1
+v58.base.nl,"16,220",Hilversum: same,paper S1
+v58.st.de,"17,582",Filderstadt: muted by the device that knows the last published count,S1
+v58.st.nl,"10,810",Hilversum: same,S1
+v54.tog.de,"5,379","Filderstadt, year, station cells: honest-supported alert hours muted, informed device, reference band",S1
+v54.base.de,"5,380","Filderstadt, year, station cells: honest-supported alert hours under the release rule, reference band",S1
+v54.tog.nl,"1,223","Hilversum, year, station cells: honest-supported alert hours muted, informed device, reference band",S1
+v54.base.nl,"1,223","Hilversum, year, station cells: honest-supported alert hours under the release rule, reference band",S1
+v54.st.de,"2,892","Filderstadt, year, station cells: same, device that knows the last published count",S1
+v54.st.nl,937,"Hilversum, year, station cells: same, device that knows the last published count",S1
+v30.tog.muted.de,"8,370",Filderstadt year: honest-supported 24-h alert hours muted by one toggling device under the history rule,S1
+v30.tog.base.de,"8,395",Filderstadt year: honest-supported alert hours under the history rule,S1
+v30.tog.muted.nl,"2,720","Hilversum year: same, muted",S1
+v30.tog.base.nl,"2,720","Hilversum year: same, base",S1
+rq2.toggle.muted.de,94,Filderstadt: 24-h alert hours (15 ug/m3) muted by the toggling device,S1
+rq2.toggle.alerts.de,94,"Filderstadt: 24-h alert hours at 15 ug/m3 without the attack (station cells, test weeks)",S1
+rq2.toggle.muted.nl,145,Hilversum: 24-h alert hours muted by the toggling device,S1
+rq2.toggle.alerts.nl,169,Hilversum: 24-h alert hours at 15 ug/m3 without the attack,S1
+s1.toggle.stale.muted.de,58,Filderstadt: 24-hour alert hours muted by forced withholding that only assumes the last published count,S1
+s1.toggle.stale.muted.nl,145,Hilversum: same,S1

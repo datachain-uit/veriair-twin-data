@@ -1,0 +1,74 @@
+key,value,meaning,printed_in
+v33.agg.de.mean.r1,0.080,"Filderstadt, year, mean of each window: alerts robust to one device",S1
+v33.agg.de.mean.prec,0.960,"Filderstadt, year, mean of each window: alert precision against the honest sensors' unclipped 24-h mean",S1
+v33.agg.de.mean.rec,0.616,"Filderstadt, year, mean of each window: alert recall against the same",S1
+v33.agg.nl.mean.r1,0.244,"Hilversum, year, mean of each window: alerts robust to one device",S1
+v33.agg.nl.mean.prec,0.968,"Hilversum, year, mean of each window: alert precision against the honest sensors' unclipped 24-h mean",S1
+v33.agg.nl.mean.rec,0.603,"Hilversum, year, mean of each window: alert recall against the same",S1
+v33.agg.de.median.r1,0.102,"Filderstadt, year, median of each window: alerts robust to one device",S1
+v33.agg.de.median.prec,0.886,"Filderstadt, year, median of each window: alert precision against the honest sensors' unclipped 24-h mean",S1
+v33.agg.de.median.rec,0.489,"Filderstadt, year, median of each window: alert recall against the same",S1
+v33.agg.nl.median.r1,0.337,"Hilversum, year, median of each window: alerts robust to one device",S1
+v33.agg.nl.median.prec,0.924,"Hilversum, year, median of each window: alert precision against the honest sensors' unclipped 24-h mean",S1
+v33.agg.nl.median.rec,0.378,"Hilversum, year, median of each window: alert recall against the same",S1
+design.trim.pct,20,"share of readings cut at each end by the trimmed and winsorised means, percent",S1
+v33.agg.de.trim.r1,0.090,"Filderstadt, year, trim of each window: alerts robust to one device",S1
+v33.agg.de.trim.prec,0.955,"Filderstadt, year, trim of each window: alert precision against the honest sensors' unclipped 24-h mean",S1
+v33.agg.de.trim.rec,0.566,"Filderstadt, year, trim of each window: alert recall against the same",S1
+v33.agg.nl.trim.r1,0.266,"Hilversum, year, trim of each window: alerts robust to one device",S1
+v33.agg.nl.trim.prec,0.967,"Hilversum, year, trim of each window: alert precision against the honest sensors' unclipped 24-h mean",S1
+v33.agg.nl.trim.rec,0.568,"Hilversum, year, trim of each window: alert recall against the same",S1
+v33.agg.de.wins.r1,0.090,"Filderstadt, year, wins of each window: alerts robust to one device",S1
+v33.agg.de.wins.prec,0.956,"Filderstadt, year, wins of each window: alert precision against the honest sensors' unclipped 24-h mean",S1
+v33.agg.de.wins.rec,0.566,"Filderstadt, year, wins of each window: alert recall against the same",S1
+v33.agg.nl.wins.r1,0.276,"Hilversum, year, wins of each window: alerts robust to one device",S1
+v33.agg.nl.wins.prec,0.968,"Hilversum, year, wins of each window: alert precision against the honest sensors' unclipped 24-h mean",S1
+v33.agg.nl.wins.rec,0.576,"Hilversum, year, wins of each window: alert recall against the same",S1
+v33.band.de.k3d2.r1,0.099,"Filderstadt, year, reference band k3d2 (kappa, d in ug/m3): alerts robust to one device",S1
+v33.band.de.k3d2.prec,0.944,"Filderstadt, year, reference band k3d2 (kappa, d in ug/m3): precision against the honest mean",S1
+v33.band.de.k3d2.rec,0.599,"Filderstadt, year, reference band k3d2 (kappa, d in ug/m3): recall against the honest mean",S1
+v33.band.nl.k3d2.r1,0.274,"Hilversum, year, reference band k3d2 (kappa, d in ug/m3): alerts robust to one device",S1
+v33.band.nl.k3d2.prec,0.962,"Hilversum, year, reference band k3d2 (kappa, d in ug/m3): precision against the honest mean",S1
+v33.band.nl.k3d2.rec,0.588,"Hilversum, year, reference band k3d2 (kappa, d in ug/m3): recall against the honest mean",S1
+v33.band.de.k2d5.r1,0.122,"Filderstadt, year, reference band k2d5 (kappa, d in ug/m3): alerts robust to one device",S1
+v33.band.de.k2d5.prec,0.917,"Filderstadt, year, reference band k2d5 (kappa, d in ug/m3): precision against the honest mean",S1
+v33.band.de.k2d5.rec,0.567,"Filderstadt, year, reference band k2d5 (kappa, d in ug/m3): recall against the honest mean",S1
+v33.band.nl.k2d5.r1,0.299,"Hilversum, year, reference band k2d5 (kappa, d in ug/m3): alerts robust to one device",S1
+v33.band.nl.k2d5.prec,0.937,"Hilversum, year, reference band k2d5 (kappa, d in ug/m3): precision against the honest mean",S1
+v33.band.nl.k2d5.rec,0.558,"Hilversum, year, reference band k2d5 (kappa, d in ug/m3): recall against the honest mean",S1
+v33.band.de.k2d2.r1,0.166,"Filderstadt, year, reference band k2d2 (kappa, d in ug/m3): alerts robust to one device",S1
+v33.band.de.k2d2.prec,0.864,"Filderstadt, year, reference band k2d2 (kappa, d in ug/m3): precision against the honest mean",S1
+v33.band.de.k2d2.rec,0.548,"Filderstadt, year, reference band k2d2 (kappa, d in ug/m3): recall against the honest mean",S1
+v33.band.nl.k2d2.r1,0.331,"Hilversum, year, reference band k2d2 (kappa, d in ug/m3): alerts robust to one device",S1
+v33.band.nl.k2d2.prec,0.908,"Hilversum, year, reference band k2d2 (kappa, d in ug/m3): precision against the honest mean",S1
+v33.band.nl.k2d2.rec,0.544,"Hilversum, year, reference band k2d2 (kappa, d in ug/m3): recall against the honest mean",S1
+v33.band.de.k1d5.r1,0.340,"Filderstadt, year, reference band k1d5 (kappa, d in ug/m3): alerts robust to one device",S1
+v33.band.de.k1d5.prec,0.573,"Filderstadt, year, reference band k1d5 (kappa, d in ug/m3): precision against the honest mean",S1
+v33.band.de.k1d5.rec,0.501,"Filderstadt, year, reference band k1d5 (kappa, d in ug/m3): recall against the honest mean",S1
+v33.band.nl.k1d5.r1,0.444,"Hilversum, year, reference band k1d5 (kappa, d in ug/m3): alerts robust to one device",S1
+v33.band.nl.k1d5.prec,0.699,"Hilversum, year, reference band k1d5 (kappa, d in ug/m3): precision against the honest mean",S1
+v33.band.nl.k1d5.rec,0.499,"Hilversum, year, reference band k1d5 (kappa, d in ug/m3): recall against the honest mean",S1
+v33.band.de.k1d2.r1,0.406,"Filderstadt, year, reference band k1d2 (kappa, d in ug/m3): alerts robust to one device",S1
+v33.band.de.k1d2.prec,0.440,"Filderstadt, year, reference band k1d2 (kappa, d in ug/m3): precision against the honest mean",S1
+v33.band.de.k1d2.rec,0.484,"Filderstadt, year, reference band k1d2 (kappa, d in ug/m3): recall against the honest mean",S1
+v33.band.nl.k1d2.r1,0.460,"Hilversum, year, reference band k1d2 (kappa, d in ug/m3): alerts robust to one device",S1
+v33.band.nl.k1d2.prec,0.603,"Hilversum, year, reference band k1d2 (kappa, d in ug/m3): precision against the honest mean",S1
+v33.band.nl.k1d2.rec,0.493,"Hilversum, year, reference band k1d2 (kappa, d in ug/m3): recall against the honest mean",S1
+v33.kmin.de.4.r1,0.136,"Filderstadt, year, k_min 4: alerts robust to one device",S1
+v57.k4.prec.de,0.925,Filderstadt: k_min 4: precision against the honest mean,S1
+v57.k4.rec.de,0.473,Filderstadt: k_min 4: recall,S1
+v33.kmin.nl.4.r1,0.327,"Hilversum, year, k_min 4: alerts robust to one device",S1
+v57.k4.prec.nl,0.974,Hilversum: same,S1
+v57.k4.rec.nl,0.615,Hilversum: same,S1
+v33.kmin.de.5.r1,0.183,"Filderstadt, year, k_min 5: alerts robust to one device",S1
+v57.k5.prec.de,0.953,Filderstadt: k_min 5: precision,S1
+v57.k5.rec.de,0.448,Filderstadt: k_min 5: recall,S1
+v33.kmin.nl.5.r1,0.525,"Hilversum, year, k_min 5: alerts robust to one device",S1
+v57.k5.prec.nl,0.963,Hilversum: same,S1
+v57.k5.rec.nl,0.757,Hilversum: same,S1
+v33.none.de.r1,0.030,"Filderstadt, year, no band: alerts robust to one device",S1
+v33.none.de.prec,0.988,"Filderstadt, year, no band: precision against the honest sensors' mean",S1
+v33.none.de.rec,0.994,"Filderstadt, year, no band: recall against the honest sensors' mean",S1
+v33.none.nl.r1,0.131,"Hilversum, year, no band: alerts robust to one device",S1
+v33.none.nl.prec,0.976,"Hilversum, year, no band: precision against the honest sensors' mean",S1
+v33.none.nl.rec,0.993,"Hilversum, year, no band: recall against the honest sensors' mean",S1
