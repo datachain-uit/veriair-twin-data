@@ -1233,7 +1233,7 @@ s1.ba.kmin.maxdiff,0.004,"largest change of the error by k_min over all settings
 s1.ba.nl.bandalone.better,27,Hilversum: attack settings in which the band alone beats P1,S1
 s1.ba.settings,55,attack settings per region in the 2 x 2 design: ten variants and the adaptive attack at five shares,S1
 s1.band.d.units,50,band constant D in the integer units of the circuits (tenths of ug/m3),S1
-s1.band.refonly.const20.err.pct,42,"extra error under constant injection at 20 % with the interval around the reference alone, percent",paper S1
+s1.band.refonly.const20.err.pct,42,"extra error under constant injection at 20 % with the interval around the reference alone, percent",S1
 s1.band.rho1.err.pct,28,"extra error under constant injection at 20 % of the wider anchor interval, percent",S1
 s1.band.rho1.recall,0.040,"recall against EEA of the band with a wider interval around the anchor (P2-rho1), winter validation",S1
 s1.busiest.b1024.g16.de,100,"Filderstadt: Groth16 C2 time of the busiest window at B = 1024 for every cell, s",S1
@@ -3414,3 +3414,22 @@ v68.b,16,batch capacity in the price of the final design,S1
 v68.c3r,5.27,packed core-seconds of C3-rule,S1
 v68.thr,16,C3-private attack runs at 25 and 50 ug/m3,S1
 v68.week.de,65,"Filderstadt: share of robust C3-private alerts within seven consecutive days, percent",paper
+v69.bf.10.de,1.3,"Filderstadt, same: percent of the false alerts that carry the bit (1.3)",S1
+v69.bf.10.nl,14,"Hilversum, same: percent of the false alerts that carry the bit (13.8)",S1
+v69.bf.20.de,7.8,"Filderstadt, same: percent of the false alerts that carry the bit (7.8)",S1
+v69.bf.20.nl,22,"Hilversum, same: percent of the false alerts that carry the bit (21.7)",S1
+v69.bf.40.de,21,"Filderstadt, same: percent of the false alerts that carry the bit (20.5)",S1
+v69.bf.40.nl,31,"Hilversum, same: percent of the false alerts that carry the bit (31.2)",S1
+v69.fb.10.de,11,"Filderstadt, top of the band at 10 %: percent of the C3-private alerts with a set bit that are false (10.8)",paper S1
+v69.fb.10.nl,39,"Hilversum, top of the band at 10 %: percent of the C3-private alerts with a set bit that are false (38.7)",paper S1
+v69.fb.20.de,52,"Filderstadt, top of the band at 20 %: percent of the C3-private alerts with a set bit that are false (51.5)",S1
+v69.fb.20.nl,60,"Hilversum, top of the band at 20 %: percent of the C3-private alerts with a set bit that are false (60.3)",S1
+v69.fb.40.de,79,"Filderstadt, top of the band at 40 %: percent of the C3-private alerts with a set bit that are false (79.0)",S1
+v69.fb.40.nl,75,"Hilversum, top of the band at 40 %: percent of the C3-private alerts with a set bit that are false (74.5)",S1
+v69.n2.de,9,"Filderstadt, 40 %, 2 compromised sensors: percent of honest clear decisions that become an alert with the bit (8.6)",S1
+v69.n2.nl,10,"Hilversum, 40 %, 2 compromised sensors: percent of honest clear decisions that become an alert with the bit (9.7)",S1
+v69.n3.de,24,"Filderstadt, 40 %, 3 compromised sensors: percent of honest clear decisions that become an alert with the bit (23.9)",S1
+v69.n3.nl,31,"Hilversum, 40 %, 3 compromised sensors: percent of honest clear decisions that become an alert with the bit (30.8)",S1
+v69.n4.de,51,"Filderstadt, 40 %, 4+ compromised sensors: percent of honest clear decisions that become an alert with the bit (50.9)",S1
+v69.n4.nl,52,"Hilversum, 40 %, 4+ compromised sensors: percent of honest clear decisions that become an alert with the bit (52.0)",S1
+v69.runs,48,C3-private runs of R45,S1

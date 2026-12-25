@@ -311,6 +311,21 @@ for r, reg in TOWN.items():
     same(f'v61.up.{r}', y.raised)
 block('Open band, thresholds, natural faults and presence', 30)
 
+# False alerts that carry the margin bit
+z = pd.read_csv(REC / 'attack_runs' / 'false_alerts_with_bit.csv', dtype={'compromised': str})
+if z[z.compromised.isin(['0', '1'])].false_bit.sum():
+    bad.append('a false alert carries the bit with at most one compromised sensor')
+z = z[z.attack == 'adaptive_top_open_band']
+for r, reg in TOWN.items():
+    for q in (0.1, 0.2, 0.4):
+        x = z[(z.region == reg) & (z.frac == q)][['false', 'bit', 'false_bit']].sum()
+        same(f'v69.fb.{q * 100:.0f}.{r}', 100 * x.false_bit / x.bit)
+        same(f'v69.bf.{q * 100:.0f}.{r}', 100 * x.false_bit / x.false)
+    for c in ('2', '3', '4+'):
+        x = z[(z.region == reg) & (z.frac == 0.4) & (z.compromised == c)][['honest_clear', 'false_bit']].sum()
+        same(f'v69.n{c[0]}.{r}', 100 * x.false_bit / x.honest_clear)
+block('False alerts with the bit', 18)
+
 # Margin and accuracy, alert episodes, the switch by cell and the stations in the later months
 b = pd.read_csv(REC / 'toggle' / 'r35_by_cell.csv')
 for r, reg in TOWN.items():
