@@ -1,0 +1,11 @@
+region,component,item,unit,central
+de-filderstadt,proving,c2_core_s,core-s,2657.2756
+de-filderstadt,proving,c3_core_s,core-s,960.20088
+de-filderstadt,proving,c2_usd,USD,0.070860681
+de-filderstadt,settlement,usd,USD,0.00068658199
+de-filderstadt,storage,usd,USD,0.00014084567
+nl-hilversum-j-gerardtsweg,proving,c2_core_s,core-s,2024.7438
+nl-hilversum-j-gerardtsweg,proving,c3_core_s,core-s,720.55211
+nl-hilversum-j-gerardtsweg,proving,c2_usd,USD,0.053993168
+nl-hilversum-j-gerardtsweg,settlement,usd,USD,0.00051555459
+nl-hilversum-j-gerardtsweg,storage,usd,USD,0.0001056943

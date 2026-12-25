@@ -1,6 +1,6 @@
 """Shared style of the figures.
 
-One sans-serif font, sizes at print scale (>= 7 pt), Okabe-Ito colours fixed per
+One sans-serif font, sizes at print scale (>= 7 pt), petrol and grey colours fixed per
 proof system, and marker shapes so every series also reads in greyscale.
 """
 import os
@@ -27,13 +27,13 @@ INK2 = '#4d4d4d'     # secondary text, axes
 GRID = '#e3e3e3'
 MUTED = '#9a9a9a'
 
-# Fixed colour and marker per proof system (Okabe-Ito); variants: hollow + broken line
+# Fixed colour and marker per proof system ; variants: hollow + broken line
 SYS = {
-    'Groth16':   dict(color='#0072B2', marker='o'),
-    'UltraHonk': dict(color='#D55E00', marker='s'),
-    'Plonky3':   dict(color='#009E73', marker='^'),
-    'ProveKit':  dict(color='#E69F00', marker='D'),
-    'RISC Zero': dict(color='#CC79A7', marker='v'),
+    'Groth16':   dict(color='#09637E', marker='o'),
+    'UltraHonk': dict(color='#5F6670', marker='s'),
+    'Plonky3':   dict(color='#2B2B2B', marker='^'),
+    'ProveKit':  dict(color='#9AA0A8', marker='D'),
+    'RISC Zero': dict(color='#7D838B', marker='v'),
 }
 BACKEND = {  # backend id in the result files -> (system, variant label or None, linestyle)
     'groth16-rapidsnark':        ('Groth16', None, '-'),
@@ -49,10 +49,10 @@ VARIANT_MARKER = {'proven 100-bit': 'p'}
 
 REGION = {'de-filderstadt': 'DE', 'nl-hilversum-j-gerardtsweg': 'NL'}
 REGION_LONG = {'DE': 'Filderstadt (DE)', 'NL': 'Hilversum (NL)'}
-REGION_COL = {'DE': '#3C5488', 'NL': '#8DB3D9'}   # dark / light: separable in greyscale
+REGION_COL = {'DE': '#5F6670', 'NL': '#BCC1C7'}   # dark / light: separable in greyscale
 
 DEADLINE_S = 600.0
-DEADLINE_COL = '#B2182B'
+DEADLINE_COL = '#2B2B2B'
 
 
 def setup():

@@ -1,0 +1,13 @@
+run_id,config,backend,circuit,size_param,workers,proofs_per_worker,rep,wall_s,core_s_per_proof,verify_ok,commit
+0121,g16_c3q,groth16-rapidsnark,C3-private,K=144,1,8,0,37.8127,4.72659,1,48c4bfe8
+0121,g16_c3q,groth16-rapidsnark,C3-private,K=144,1,8,1,37.8213,4.72767,1,48c4bfe8
+0121,g16_c3q,groth16-rapidsnark,C3-private,K=144,1,8,2,37.8685,4.73357,1,48c4bfe8
+0121,g16_c3q,groth16-rapidsnark,C3-private,K=144,56,8,0,46.0199,5.75248,1,48c4bfe8
+0121,g16_c3q,groth16-rapidsnark,C3-private,K=144,56,8,1,46.0898,5.76123,1,48c4bfe8
+0121,g16_c3q,groth16-rapidsnark,C3-private,K=144,56,8,2,47.3192,5.91490,1,48c4bfe8
+0121,g16_c3r,groth16-rapidsnark,C3-rule,K=144,1,8,0,35.4531,4.43164,1,48c4bfe8
+0121,g16_c3r,groth16-rapidsnark,C3-rule,K=144,1,8,1,35.4332,4.42915,1,48c4bfe8
+0121,g16_c3r,groth16-rapidsnark,C3-rule,K=144,1,8,2,35.4377,4.42971,1,48c4bfe8
+0121,g16_c3r,groth16-rapidsnark,C3-rule,K=144,56,8,0,42.0813,5.26016,1,48c4bfe8
+0121,g16_c3r,groth16-rapidsnark,C3-rule,K=144,56,8,1,42.1813,5.27266,1,48c4bfe8
+0121,g16_c3r,groth16-rapidsnark,C3-rule,K=144,56,8,2,42.1369,5.26711,1,48c4bfe8

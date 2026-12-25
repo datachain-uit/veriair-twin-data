@@ -37,6 +37,7 @@ The command recomputes the main margin results from the records in `results/`, o
 | `results/review_checks/` | Linkability of readings, persistence margins, held-out station, bootstrap, local calibration and tariff. `capped` counts flips whose margin and attacker count both exceed the search limit of ten. `persistence_limit24.csv` repeats the persistence runs that held such flips with a limit of 24 |
 | `comparison/` | The re-runs of AVeCQ and HeRZ. Their code belongs to their authors and is not included |
 | `ledger_run/` | The first two-hour replay on four ledger nodes, one row per window and alert with its timings. `second_replay/` holds the two hours with raised alerts. Both ran the anchored band and the mean-rule alert on a history that starts with the replay |
+| `results/proving/` | Inputs of the price and load of the final design: packed core-seconds of C3-private and C3-rule, the ratio of C3-private-m2 to C3-private, the parts of the classical price and the 540 real decisions run through the C3-private-m2 circuit. `python3 reproduce/final_design_load.py` derives the price and the load from them, with the constants that it states |
 | `parameters/` | Region selection, calibration model and coefficients, prices and constants with their sources |
 | `RESULTS.md`, `tables/`, `checks/` | The record of the earlier design and its experiments, written before the collusion margin existed: proving times, costs, nowcast accuracy under attack and robustness checks. The supplement uses parts of it |
 | `MANIFEST.sha256` | Checksum of every file |

@@ -1117,7 +1117,6 @@ rq2.year.cov.rule.nl,0.18,"Hilversum, full year: share of station-hours covered,
 rq2.year.cov.rule.nl.pct,18,"same as rq2.year.cov.rule.nl, percent",paper
 rq2.year.hier.mae.nl,10.9,"Hilversum, full year: nowcast MAE vs EEA of the 7/6 hierarchy (no band), ug/m3",S1
 rq3.busy.cl.max.de,0.0117,"classical path: largest utilisation of a window, Filderstadt (larger region; quantum-safe path 0.0052)",S1
-rq3.busy.cl.max.de.pct,1.2,"same, percent (""at most 1.2 %"")",paper
 rq3.busy.r0.max.de,0.884,"RISC Zero path: largest utilisation of a ten-minute window, Filderstadt (0.8836)",S1
 rq3.busy.r0.max.de.r2,0.88,"same, two decimals (S1)",S1
 rq3.maxcells.de,37,Filderstadt: largest number of published cells in one window over the year,S1
@@ -2720,7 +2719,6 @@ v34.sq3.nl.priv.hi,0.0084,"Hilversum, same, 97.5th percentile",
 v34.sq3.nl.priv.hi.pct,0.84,"Hilversum: same bound, percent",
 v34.sq3.nl.priv.lo,0.0019,"Hilversum, same, 2.5th percentile over 2,000 resamples of days",
 v34.sq3.nl.priv.lo.pct,0.19,"Hilversum: same bound, percent",
-v35.busy.pq.max.de.pct,0.5,"same, percent",paper
 v36.cut.flips.avecq.de,29,Filderstadt: percent fewer decisions changed by the seven value attacks with the reference band than with AVeCQ checks alone,S1
 v36.cut.flips.avecq.nl,30,"Hilversum: same, percent",S1
 v36.loss.avecq.de.eea,3,Filderstadt: points of EEA-exceedance recall that the reference band gives up against AVeCQ checks alone,S1
@@ -2870,7 +2868,7 @@ v48.c3p.cons,62396,C3-private constraints,S1
 v48.eps.year,52560,basic composition of the per-release Laplace epsilon 1 over a year of 144 windows a day,S1
 v48.m2p.cons,123145,C3-private-m2 constraints,S1
 v48.m2p.cons.perwin,422,added constraints per window,S1
-v48.m2p.equiv,"1,148,736",decisions on which the circuit form equals the exact margin bit,S1
+v48.m2p.equiv,"1,148,736","decisions checked, of which 956,954 have support and there the circuit form equals the exact margin bit, while it sets the bit to zero without support",S1
 v48.m2p.equiv.def,"956,954","of these, defined decisions",paper S1
 v48.m2p.floor.diff,5,decisions where the floored C3-private alert differs from exact Eq. 7,S1
 v48.m2p.mut,3214,"mutated circuit inputs, all rejected",S1
@@ -2896,9 +2894,7 @@ v51.eq.pct.nl,61,Hilversum: same,paper
 v51.m2p.extra.pct,42,percent more proving time of C3-private with its margin bit than of the mean-rule alert proof,paper
 v51.tog.cells.de,9,"Filderstadt: cells with a reference station in the toggle attack, year",S1
 v51.tog.cells.nl,4,Hilversum: same,S1
-v52.busy.wit.pct,3.4,"classical path, busiest Filderstadt window with witness generation, percent of the window",paper
 v52.med.gain.nl,9,Hilversum: points of robust share gained by the median,paper
-v53.busy.max.pct,15,"upper bound of the busiest-window share of the final design on the classical path, percent",paper
 v53.busy.packed.de,0.9,"busiest window, one proof per core, percent",S1
 v53.busy.whole.de,13.8,"busiest window, whole server per proof with witness generation, percent",S1
 v53.c2.cores,1.37,"packed core-seconds of C2 at B = 16, Groth16, with witness generation (1.3711)",S1
@@ -3433,3 +3429,27 @@ v69.n3.nl,31,"Hilversum, 40 %, 3 compromised sensors: percent of honest clear de
 v69.n4.de,51,"Filderstadt, 40 %, 4+ compromised sensors: percent of honest clear decisions that become an alert with the bit (50.9)",S1
 v69.n4.nl,52,"Hilversum, 40 %, 4+ compromised sensors: percent of honest clear decisions that become an alert with the bit (52.0)",S1
 v69.runs,48,C3-private runs of R45,S1
+v70.bf3.hi,84,"same, largest (83.5)",S1
+v70.bf3.lo,26,three or more compromised sensors in the cell: smallest percent of false alerts that carry the bit (25.9),S1
+v70.ci.10.de,11,"Filderstadt, constant injection at 10 %: percent of the set bits that are false (10.8)",S1
+v70.ci.10.nl,32,"Hilversum, constant injection at 10 %: percent of the set bits that are false (31.7)",S1
+v70.ci.20.de,51,same at 20 % (51.3),S1
+v70.ci.20.nl,51,same at 20 % (51.1),S1
+v70.ci.40.de,79,same at 40 % (78.9),S1
+v70.ci.40.nl,69,same at 40 % (69.4),S1
+v70.fb.max.de,21,"Filderstadt, same, summer block, the largest (20.5)",S1
+v70.fb.max.nl,86,"Hilversum, 10 % at the top of the band, summer block: percent of the set bits that are false (86.2)",paper S1
+v70.fin.max.pct,25,"upper bound of the share of the final design in the window that closes the hour, percent",paper
+v70.fin.packed.de,1.6,"final design, one proof per core, same window, percent",S1
+v70.fin.whole.de,22.8,"final design, whole server per proof with witness generation, same window, percent",S1
+v70.peak.cl.de,0.027,"classical path, Filderstadt, utilisation of the window that closes the hour",S1
+v70.peak.cl.de.pct,2.7,"classical path, busiest Filderstadt window when it also closes the hour, percent of the window",paper
+v70.peak.cl.nl,0.022,"same, Hilversum",S1
+v70.peak.p3.de,0.009,"Plonky3 path, Filderstadt, same (0.0093)",S1
+v70.peak.p3.nl,0.008,"Plonky3 path, Hilversum, same (0.0076)",S1
+v70.peak.pk.de,1.10,"ProveKit average proofs with RISC Zero alert proofs, Filderstadt, same",S1
+v70.peak.pk.nl,0.89,"same, Hilversum",S1
+v70.peak.pq.de.pct,0.9,"quantum-safe path, same (0.93)",paper
+v70.peak.r0.de,1.78,"RISC Zero path, Filderstadt, same",S1
+v70.peak.r0.nl,1.44,"RISC Zero path, Hilversum, same",S1
+v70.peak.wit.pct,7.9,"classical path with witness generation, Filderstadt, window that closes the hour, percent",paper
