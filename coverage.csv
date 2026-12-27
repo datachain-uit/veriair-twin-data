@@ -39,3 +39,4 @@ tab:s_table1,diagram,,"evidence for the scores, read from the cited papers"
 tab:s_notions,diagram,,"comparison of definitions, from the cited papers"
 tab:final,data,results/decisions/; results/later_months/; results/attack_runs/c3private.csv.gz; results/toggle/r35_all_cells.csv; results/toggle/later_months.csv; reproduce/sensors_and_level.py,"C3-private, files *_c3private_delay1h.parquet and *_c3private.parquet"
 tab:s_drivers,data,results/decisions/; reproduce/sensors_and_level.py,C3-private with the delay of one hour
+tab:s_dp,data,results/private_alert_bits/; reproduce/private_alert_bits.py,the row of the reference alone is in chosen_settings.csv

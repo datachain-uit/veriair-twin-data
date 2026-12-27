@@ -3462,7 +3462,7 @@ v71.d46.hi.de,49,percent robust (48.9),paper
 v71.d46.hi.nl,35,percent robust (34.7),paper
 v71.d46.lo.de,0.4,percent robust,paper
 v71.d46.lo.nl,0.3,percent robust,paper
-v71.dp1,26.8,"percent, eps 1, rounded down (26.89)",paper S1
+v71.dp1,26.8,"percent, eps 1, rounded down (26.89)",S1
 v71.dp5,0.66,"percent, eps 5, rounded down (0.669)",S1
 v71.exp.de,3.9,"expected percent robust, later days",paper S1
 v71.exp.nl,22.7,"same, Hilversum",paper S1
@@ -3702,3 +3702,56 @@ v76.witmod,1.34,"witness time in the load model, s",S1
 v77.c3r,5.39,packed core-seconds of C3-rule behind the published-cell prices,S1
 v77.st.de,0.28,winter station recall,S1
 v77.st.nl,0.27,same,S1
+v78.day.de,18,"R48 or R42, percent unless a count",S1
+v78.day.nl,22,"R48 or R42, percent unless a count",S1
+v78.l.samp.5.de.false,21,"R48 or R42, percent unless a count",S1
+v78.l.samp.5.de.miss,25,"R48 or R42, percent unless a count",S1
+v78.l.samp.5.nl.false,25,"R48 or R42, percent unless a count",S1
+v78.l.samp.5.nl.miss,30,"R48 or R42, percent unless a count",S1
+v78.ref.de.false,58,"R48 or R42, percent unless a count",S1
+v78.ref.de.miss,32,"R48 or R42, percent unless a count",S1
+v78.ref.nl.false,46,"R48 or R42, percent unless a count",S1
+v78.ref.nl.miss,27,"R48 or R42, percent unless a count",S1
+v78.samp.1.de.false,75,"R48 or R42, percent unless a count",S1
+v78.samp.1.de.miss,40,"R48 or R42, percent unless a count",S1
+v78.samp.1.de.tog,0.5,"R48 or R42, percent unless a count",S1
+v78.samp.1.nl.false,71,"R48 or R42, percent unless a count",S1
+v78.samp.1.nl.miss,41,"R48 or R42, percent unless a count",S1
+v78.samp.1.nl.tog,0.3,"R48 or R42, percent unless a count",S1
+v78.samp.5.de.false,30,"R48 or R42, percent unless a count",S1
+v78.samp.5.de.miss,30,"R48 or R42, percent unless a count",paper S1
+v78.samp.5.de.tog,0.8,"R48 or R42, percent unless a count",S1
+v78.samp.5.nl.false,30,"R48 or R42, percent unless a count",S1
+v78.samp.5.nl.miss,35,"R48 or R42, percent unless a count",paper S1
+v78.samp.5.nl.tog,0.5,"R48 or R42, percent unless a count",S1
+v78.sd,1.3,"R48 or R42, percent unless a count",S1
+v78.seeds,50,"R48 or R42, percent unless a count",S1
+v78.set,220,"R48 or R42, percent unless a count",S1
+v78.svt.1.de.false,89,"R48 or R42, percent unless a count",S1
+v78.svt.1.de.miss,13,"R48 or R42, percent unless a count",S1
+v78.svt.1.de.tog,0.0,"R48 or R42, percent unless a count",S1
+v78.svt.1.nl.false,89,"R48 or R42, percent unless a count",S1
+v78.svt.1.nl.miss,20,"R48 or R42, percent unless a count",S1
+v78.svt.1.nl.tog,0.0,"R48 or R42, percent unless a count",S1
+v78.svt.5.de.false,73,"R48 or R42, percent unless a count",S1
+v78.svt.5.de.miss,36,"R48 or R42, percent unless a count",S1
+v78.svt.5.de.tog,0.2,"R48 or R42, percent unless a count",S1
+v78.svt.5.nl.false,77,"R48 or R42, percent unless a count",S1
+v78.svt.5.nl.miss,30,"R48 or R42, percent unless a count",S1
+v78.svt.5.nl.tog,0.2,"R48 or R42, percent unless a count",S1
+v78.uni.1.de.false,87,"R48 or R42, percent unless a count",S1
+v78.uni.1.de.miss,56,"R48 or R42, percent unless a count",S1
+v78.uni.1.de.tog,0.1,"R48 or R42, percent unless a count",S1
+v78.uni.1.nl.false,86,"R48 or R42, percent unless a count",S1
+v78.uni.1.nl.miss,62,"R48 or R42, percent unless a count",S1
+v78.uni.1.nl.tog,0.1,"R48 or R42, percent unless a count",S1
+v78.uni.5.de.false,70,"R48 or R42, percent unless a count",S1
+v78.uni.5.de.miss,60,"R48 or R42, percent unless a count",S1
+v78.uni.5.de.tog,0.4,"R48 or R42, percent unless a count",S1
+v78.uni.5.nl.false,70,"R48 or R42, percent unless a count",S1
+v78.uni.5.nl.miss,49,"R48 or R42, percent unless a count",S1
+v78.uni.5.nl.tog,0.3,"R48 or R42, percent unless a count",S1
+v79.max,1.25,"R48 or R42, percent unless a count",S1
+v79.n,312,"R48 or R42, percent unless a count",S1
+v79.poll,15,"R48 or R42, percent unless a count",S1
+v79.pts,13,"R48 or R42, percent unless a count",S1

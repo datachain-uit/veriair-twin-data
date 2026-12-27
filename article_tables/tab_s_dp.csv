@@ -1,0 +1,45 @@
+key,value,meaning,printed_in
+v78.seeds,50,"R48 or R42, percent unless a count",S1
+v78.sd,1.3,"R48 or R42, percent unless a count",S1
+v78.svt.1.de.miss,13,"R48 or R42, percent unless a count",S1
+v78.svt.1.de.false,89,"R48 or R42, percent unless a count",S1
+v78.svt.1.de.tog,0.0,"R48 or R42, percent unless a count",S1
+v78.svt.1.nl.miss,20,"R48 or R42, percent unless a count",S1
+v78.svt.1.nl.false,89,"R48 or R42, percent unless a count",S1
+v78.svt.1.nl.tog,0.0,"R48 or R42, percent unless a count",S1
+v78.svt.5.de.miss,36,"R48 or R42, percent unless a count",S1
+v78.svt.5.de.false,73,"R48 or R42, percent unless a count",S1
+v78.svt.5.de.tog,0.2,"R48 or R42, percent unless a count",S1
+v78.svt.5.nl.miss,30,"R48 or R42, percent unless a count",S1
+v78.svt.5.nl.false,77,"R48 or R42, percent unless a count",S1
+v78.svt.5.nl.tog,0.2,"R48 or R42, percent unless a count",S1
+v78.uni.1.de.miss,56,"R48 or R42, percent unless a count",S1
+v78.uni.1.de.false,87,"R48 or R42, percent unless a count",S1
+v78.uni.1.de.tog,0.1,"R48 or R42, percent unless a count",S1
+v78.uni.1.nl.miss,62,"R48 or R42, percent unless a count",S1
+v78.uni.1.nl.false,86,"R48 or R42, percent unless a count",S1
+v78.uni.1.nl.tog,0.1,"R48 or R42, percent unless a count",S1
+v78.uni.5.de.miss,60,"R48 or R42, percent unless a count",S1
+v78.uni.5.de.false,70,"R48 or R42, percent unless a count",S1
+v78.uni.5.de.tog,0.4,"R48 or R42, percent unless a count",S1
+v78.uni.5.nl.miss,49,"R48 or R42, percent unless a count",S1
+v78.uni.5.nl.false,70,"R48 or R42, percent unless a count",S1
+v78.uni.5.nl.tog,0.3,"R48 or R42, percent unless a count",S1
+v78.samp.1.de.miss,40,"R48 or R42, percent unless a count",S1
+v78.samp.1.de.false,75,"R48 or R42, percent unless a count",S1
+v78.samp.1.de.tog,0.5,"R48 or R42, percent unless a count",S1
+v78.samp.1.nl.miss,41,"R48 or R42, percent unless a count",S1
+v78.samp.1.nl.false,71,"R48 or R42, percent unless a count",S1
+v78.samp.1.nl.tog,0.3,"R48 or R42, percent unless a count",S1
+v78.samp.5.de.miss,30,"R48 or R42, percent unless a count",paper S1
+v78.samp.5.de.false,30,"R48 or R42, percent unless a count",S1
+v78.samp.5.de.tog,0.8,"R48 or R42, percent unless a count",S1
+v78.samp.5.nl.miss,35,"R48 or R42, percent unless a count",paper S1
+v78.samp.5.nl.false,30,"R48 or R42, percent unless a count",S1
+v78.samp.5.nl.tog,0.5,"R48 or R42, percent unless a count",S1
+v78.ref.de.miss,32,"R48 or R42, percent unless a count",S1
+v78.ref.de.false,58,"R48 or R42, percent unless a count",S1
+v78.ref.nl.miss,27,"R48 or R42, percent unless a count",S1
+v78.ref.nl.false,46,"R48 or R42, percent unless a count",S1
+v61.lost.de,1.3,Filderstadt: percent of honest-supported hours lost to the strongest presence-only device,paper S1
+v61.lost.nl,1.2,Hilversum: percent of honest-supported hours lost to the strongest presence-only device,paper S1

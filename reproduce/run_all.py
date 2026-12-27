@@ -15,6 +15,7 @@ with open(HERE.parent / 'numbers.csv', encoding='utf-8', newline='') as f:
 
 GOT = runpy.run_path(str(HERE / 'from_records.py'), run_name='__main__')['GOT']
 runpy.run_path(str(HERE / 'sensors_and_level.py'), run_name='__main__')
+runpy.run_path(str(HERE / 'private_alert_bits.py'), run_name='__main__')
 
 DESIGNS = [('ref', 'VeriAir-Twin checks, reference band'), ('anc', 'VeriAir-Twin checks, anchored band'),
            ('qcref', 'with FILTER QC, reference band'), ('qcnone', 'with FILTER QC, no band'),
