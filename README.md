@@ -2,7 +2,21 @@
 
 VeriAir-Twin is a verification layer for participatory air-quality digital twins. Zero-knowledge proofs check every anonymous sensor reading, cell average and alert, and each alert carries a collusion margin, a lower bound on the number of compromised sensors that could change it.
 
-This repository holds the measured results, the parameters and the scripts that regenerate the main margin results from them.
+This repository holds the data behind the article "VeriAir-Twin: Verifiable Digital Twins for Participatory Air-Quality Alerts with a Bound on Compromised Sensors": the measured results, the parameters and the scripts that recompute the main margin results from them.
+
+## Where to find what the article shows
+
+| Article | Files |
+|---|---|
+| Table 2, final design | `results/decisions/`, `results/later_months/`, `results/attack_runs/five_seeds.csv.gz`, `results/toggle/`, `reproduce/sensors_and_level.py` |
+| Table 3, module comparison | `results/decisions/`, `results/attack_runs/modules.csv.gz`, `results/attack_runs/bands.csv.gz` |
+| Figure 6, proving load | Panel (a) `figures/figS2_window_demand.json`, panels (b) and (c) `figures/fig05_server_aggregation_and_alert_proofs.json`, with the RISC Zero point of (c) under `s1.alert.rule.prove.r0` in `numbers.csv` |
+| Figure 7, margins | `results/decisions/`, `results/thinning/`, `reproduce/figure7_margins.py` |
+| Figure 8, violations | `results/attack_runs/bands.csv.gz`, `reproduce/figure8_violations.py` |
+| Figure 9, privacy and coverage | `figures/fig04_privacy_utility.json`, `figures/fig04_release_combinations.json` |
+| Price and load of the final design | `results/proving/`, `reproduce/final_design_load.py` |
+
+Table 1 and Figures 1 to 5 hold no measured data. `coverage.csv` gives the same for every table and figure of the supplement. The numbers in the names of the JSON files are those of an earlier version of the article.
 
 ## Reproduce the main margin results
 
@@ -11,14 +25,14 @@ pip install matplotlib pandas pyarrow
 python3 reproduce/run_all.py
 ```
 
-The command recomputes the main margin results from the records in `results/`, one row per alert decision and one per attack run, and compares them with the values in `numbers.csv` that the article prints: the module comparison (Table 3), the margins by sensors and regional level (Table S14), the margins by density, thinning and rule (Figure 7), the violations per attack (Figure 8), the rules and blocks of the supplement, the final design with C3-private, its attack runs and the alerts that they raise and remove, the late reference, the toggle attack, the public bits, the targeted attack, the attacker that posts the edges of an open band, the thresholds of 25 and 50, the differentially private alert bits (Table S25), the readings with natural faults, the accuracy and episodes of the alerts and the months after the study year. Each block states how many values it compared and stops the script if it compared fewer than it should. Once every value agrees it writes the table, taken from `numbers.csv`, and the two figures to `reproduce/out/` and runs the brute-force tests of the printed formulas. The records start from the decisions of the evaluated cells, not from the raw sensor archive. Not recomputed here: the bootstrap intervals of Figure 7(a) and of the tables of the supplement (that of the final design over cells and weeks is), exposure counts, supporter counts, proving times and costs.
+The command recomputes the main margin results from the records in `results/`, one row per alert decision and one per attack run, and compares them with the values in `numbers.csv` that the article prints: the module comparison (Table 3), the margins by sensors and regional level (Table S14), the margins by density, thinning and rule (Figure 7), the violations per attack (Figure 8), the rules and blocks of the supplement, the final design with C3-private, its attack runs and the alerts that they raise and remove, the late reference, the toggle attack, the public bits, the targeted attack, the attacker that posts the edges of an open band, the thresholds of 25 and 50, the differentially private alert bits (Table S25), the readings with natural faults, the accuracy and episodes of the alerts and the months after the study year. Each block states how many values it compared and stops the script if it compared fewer than it should. Once every value agrees it writes Table 3 from the recomputed values and Figures 7 and 8 to `reproduce/out/` and runs the brute-force tests of the printed formulas. The records start from the decisions of the evaluated cells, not from the raw sensor archive. Not recomputed here: the bootstrap intervals of Figure 7(a) and of the tables of the supplement (that of the final design over cells and weeks is), exposure counts, supporter counts, proving times and costs.
 
 ## Contents
 
 | Path | What it holds |
 |---|---|
 | `numbers.csv` | Every measured or computed number that the article and its supplement print from the record of the experiments, with its key, value and meaning |
-| `coverage.csv` | Every figure and table of the article and its supplement, with the files here that hold its data and what is still missing |
+| `coverage.csv` | Every figure and table of the article and its supplement by number, with the files here that hold its data |
 | `article_tables/` | One CSV file per table, with the values it prints |
 | `reproduce/` | The command above and its scripts |
 | `checks/formulas/` | Brute-force tests of the alert decision, the collusion margin, the margin of C3-private, the release rule and Propositions 4, 5 and 6 |
@@ -58,7 +72,7 @@ Section 0.1 of `RESULTS.md` defines the remaining codes.
 ## What is not included
 
 - Raw sensor and reference data, which are public at the sources below. Per-sensor tables are not republished, to protect the contributors of the citizen network.
-- The source code of the circuits, the prover harness and the analysis.
+- The source code of the circuits, the prover harness and the analysis. It goes to the editor and reviewers with the submission and will be released here upon acceptance.
 
 ## Data sources
 
